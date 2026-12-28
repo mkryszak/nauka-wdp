@@ -570,7 +570,7 @@
             html += "</ul>";
             html += '<details><summary style="cursor:pointer;color:#1b4d89;font-weight:bold;font-size:11.5px;">Pokaż klucz i wyjaśnienie</summary>';
             html += '<div class="explanation-box" style="margin-top:8px;margin-bottom:0;">';
-            html += "<div><strong>Poprawne odpowiedzi:</strong> " + (q.correct.length ? escapeHtml(q.correct.join(", ")) : "brak (0 poprawnych)") + "</div>";
+            html += "<div><strong>Poprawna odpowiedź:</strong> " + (q.correct.length ? escapeHtml(q.correct.join(", ")) : "brak") + "</div>";
             if (q.explanation) {
                 html += '<div style="margin-top:4px;"><strong>Komentarz:</strong> ' + escapeHtml(q.explanation) + "</div>";
             }
@@ -599,7 +599,7 @@
         var totalQ = BANK.questions.length;
         var html = consumeFlashHtml();
         html += "<h2>Konfiguracja egzaminu próbnego (WPiA UW)</h2>";
-        html += '<div class="flash"><strong>Zasady egzaminu:</strong> Każde pytanie jest pytaniem wielokrotnego wyboru. Za wskazanie <strong>wszystkich i wyłącznie poprawnych odpowiedzi</strong> otrzymujesz <strong>1 pkt</strong>, w przeciwnym razie <strong>0 pkt</strong>. Wynik i wyjaśnienia zobaczysz dopiero po zakończeniu egzaminu.</div>';
+        html += '<div class="flash"><strong>Zasady egzaminu:</strong> Każde pytanie jest pytaniem <strong>jednokrotnego wyboru</strong> (dokładnie jedna odpowiedź z A–D jest poprawna). Za poprawną odpowiedź otrzymujesz <strong>1 pkt</strong>, za błędną lub brak odpowiedzi — <strong>0 pkt</strong>. Wynik i wyjaśnienia zobaczysz dopiero po zakończeniu egzaminu.</div>';
 
         html += '<form id="exam-config-form">';
         html += '<div class="panel"><div class="panel-header"><span>1. Parametry egzaminu</span></div><div class="panel-body">';
@@ -788,15 +788,15 @@
         if (sess.mode === "exam" || !isChecked) {
             html += '<p class="question-hint">' + (
                 sess.mode === "exam"
-                    ? "Zaznacz wszystkie poprawne odpowiedzi (może być 1, kilka lub wszystkie; pełny punkt tylko za komplet)."
-                    : "Zaznacz wszystkie poprawne odpowiedzi i kliknij „Sprawdź odpowiedź”."
+                    ? "Wybierz jedną poprawną odpowiedź (1 pkt za poprawny wybór, 0 pkt za błąd lub brak wyboru)."
+                    : "Wybierz jedną poprawną odpowiedź i kliknij „Sprawdź odpowiedź”."
             ) + "</p>";
             html += '<div class="option-list">';
             for (var o = 0; o < options.length; o++) {
                 var opt = options[o];
                 var isSel = selected.indexOf(opt.key) !== -1;
                 html += '<label class="option-row">';
-                html += '<input type="checkbox" class="q-opt-cb" value="' + escapeHtml(opt.key) + '"' + (isSel ? " checked" : "") + ">";
+                html += '<input type="radio" name="q-opt" class="q-opt-cb" value="' + escapeHtml(opt.key) + '"' + (isSel ? " checked" : "") + ">";
                 html += '<span class="option-key">' + LETTERS[o] + ".</span>";
                 html += "<span>" + escapeHtml(opt.text) + "</span>";
                 html += "</label>";
@@ -824,9 +824,9 @@
         } else {
             // Sprawdzone pytanie w trybie nauki / powtórki
             if (evalRes.isCorrect) {
-                html += '<div class="verdict-box verdict-ok">[1 PKT] Odpowiedź w pełni poprawna!</div>';
+                html += '<div class="verdict-box verdict-ok">[1 PKT] Poprawna odpowiedź!</div>';
             } else {
-                html += '<div class="verdict-box verdict-bad">[0 PKT] Odpowiedź niepełna lub błędna — do uzyskania 1 pkt wymagane są wszystkie i wyłącznie poprawne odpowiedzi.</div>';
+                html += '<div class="verdict-box verdict-bad">[0 PKT] Odpowiedź błędna — poniżej zaznaczono właściwą odpowiedź.</div>';
             }
 
             html += '<div class="option-list">';
@@ -837,11 +837,11 @@
                 var wasSel = evalRes.selected.indexOf(op.key) !== -1;
                 var tagLabel = "";
                 if (st === "correct_selected") tagLabel = "[+] Poprawna";
-                else if (st === "wrong_selected") tagLabel = "[-] Błędnie zaznaczona";
-                else if (st === "missed") tagLabel = "[!] Pominięta poprawna";
+                else if (st === "wrong_selected") tagLabel = "[-] Błędnie wybrana";
+                else if (st === "missed") tagLabel = "[!] Poprawna odpowiedź";
 
                 html += '<div class="' + rowCls + '">';
-                html += '<input type="checkbox" disabled' + (wasSel ? " checked" : "") + ">";
+                html += '<input type="radio" disabled' + (wasSel ? " checked" : "") + ">";
                 html += '<span class="option-key">' + LETTERS[oi] + ".</span>";
                 html += "<span>" + escapeHtml(op.text) + "</span>";
                 html += '<span class="opt-tag">' + tagLabel + "</span>";
@@ -1045,7 +1045,7 @@
         }
         html += "</div>";
 
-        html += '<p class="muted" style="margin-top:0;">Legenda: <span class="tag tag-ok">[+] Poprawnie zaznaczona</span> <span class="tag tag-bad">[-] Błędnie zaznaczona</span> <span class="tag tag-warn">[!] Pominięta poprawna</span></p>';
+        html += '<p class="muted" style="margin-top:0;">Legenda: <span class="tag tag-ok">[+] Poprawna</span> <span class="tag tag-bad">[-] Błędnie wybrana</span> <span class="tag tag-warn">[!] Poprawna odpowiedź</span></p>';
 
         for (var j = 0; j < items.length; j++) {
             var it = items[j];
@@ -1064,11 +1064,11 @@
                 var wasSel = it.evalRes.selected.indexOf(opt.key) !== -1;
                 var lbl = "";
                 if (st === "correct_selected") lbl = "[+] Poprawna";
-                else if (st === "wrong_selected") lbl = "[-] Błędnie zaznaczona";
-                else if (st === "missed") lbl = "[!] Pominięta poprawna";
+                else if (st === "wrong_selected") lbl = "[-] Błędnie wybrana";
+                else if (st === "missed") lbl = "[!] Poprawna odpowiedź";
 
                 html += '<div class="option-row opt-' + st.replace(/_/g, "-") + '">';
-                html += '<input type="checkbox" disabled' + (wasSel ? " checked" : "") + ">";
+                html += '<input type="radio" disabled' + (wasSel ? " checked" : "") + ">";
                 html += '<span class="option-key">' + LETTERS[k] + ".</span>";
                 html += "<span>" + escapeHtml(opt.text) + "</span>";
                 html += '<span class="opt-tag">' + lbl + "</span>";
@@ -1285,8 +1285,8 @@
         html += '<div class="panel"><div class="panel-header"><span>Podręcznik i punktacja</span></div><div class="panel-body">';
         html += '<ul style="margin-top:0;margin-bottom:0;">';
         html += "<li><strong>Podstawa merytoryczna:</strong> " + escapeHtml(BANK.textbook) + " (" + BANK.chapters.length + " rozdziałów, " + BANK.questions.length + " pytań, program egzaminu na WPiA UW).</li>";
-        html += "<li><strong>Typ pytań:</strong> wyłącznie pytania zamknięte wielokrotnego wyboru.</li>";
-        html += "<li><strong>Punktacja 0/1 („wszystko albo nic”):</strong> 1 punkt przyznawany jest wyłącznie wtedy, gdy zaznaczono <em>wszystkie</em> poprawne odpowiedzi i <em>żadnej</em> błędnej. Brak choćby jednej poprawnej lub zaznaczenie nadmiarowej daje 0 pkt.</li>";
+        html += "<li><strong>Typ pytań:</strong> wyłącznie pytania zamknięte jednokrotnego wyboru (dokładnie 1 poprawna odpowiedź z 4).</li>";
+        html += "<li><strong>Punktacja 0/1:</strong> 1 punkt za wskazanie poprawnej odpowiedzi, 0 punktów za błędną odpowiedź lub jej brak.</li>";
         html += "<li><strong>Powtórka błędów:</strong> każde pytanie, w którym w ostatnim podejściu uzyskano 0 pkt, trafia automatycznie na listę do powtórki aż do momentu poprawnego rozwiązania (1 pkt).</li>";
         html += "</ul></div></div>";
 

@@ -536,7 +536,8 @@ h3 {
     border-color: #7da2ce;
 }
 
-.option-row input[type="checkbox"] {
+.option-row input[type="checkbox"],
+.option-row input[type="radio"] {
     margin-top: 2px;
     width: 15px;
     height: 15px;

@@ -2,80 +2,80 @@
   {
     "id": "r07_001",
     "chapter": 7,
-    "question": "W klasycznym rozróżnieniu Bronisława Wróblewskiego na język prawny i język prawniczy:",
+    "question": "Na czym polega klasyczne rozróżnienie języka prawnego i języka prawniczego wprowadzone przez Bronisława Wróblewskiego?",
     "options": [
-      {"key": "A", "text": "Język prawny to język, w którym sformułowane są teksty aktów normatywnych."},
-      {"key": "B", "text": "Język prawniczy to metajęzyk, w którym prawnicy wypowiadają się o prawie (np. w doktrynie i uzasadnieniach orzeczeń)."},
-      {"key": "C", "text": "Język prawny jest językiem w pełni sztucznym, całkowicie oderwanym od języka naturalnego (etnicznego)."},
-      {"key": "D", "text": "Między językiem prawnym a językiem prawniczym zachodzą wzajemne wpływy — terminy wypracowane w doktrynie lub orzecznictwie bywają następnie przejmowane przez prawodawcę."}
+      {"key": "A", "text": "Język prawny jest językiem w pełni sztucznym (podobnym do zapisu matematycznego), natomiast język prawniczy to potoczna mowa obywateli."},
+      {"key": "B", "text": "Język prawny to język, w którym sformułowane są teksty aktów normatywnych (odmiana języka naturalnego), a język prawniczy to metajęzyk, w którym prawnicy wypowiadają się o prawie (np. w doktrynie i uzasadnieniach orzeczeń)."},
+      {"key": "C", "text": "Język prawniczy to język tekstów ustaw ogłaszanych w Dzienniku Ustaw, natomiast język prawny służy wyłącznie do pisania podręczników i komentarzy."},
+      {"key": "D", "text": "Między językiem prawnym a językiem prawniczym nie zachodzą żadne wzajemne wpływy, ponieważ prawodawca nie może przejmować terminów wypracowanych w doktrynie lub orzecznictwie."}
     ],
-    "correct": ["A", "B", "D"],
-    "explanation": "Język prawny jest odmianą języka naturalnego (etnicznego), a nie językiem w pełni sztucznym (jak np. zapis symboliczny w logice). Język prawniczy stanowi metajęzyk służący do opisu i analizy prawa."
+    "correct": ["B"],
+    "explanation": "W ujęciu B. Wróblewskiego język prawny to język tekstów aktów normatywnych (będący odmianą języka naturalnego, nie zaś językiem sztucznym), a język prawniczy stanowi metajęzyk służący do opisu i analizy prawa. Oba języki wzajemnie na siebie oddziałują."
   },
   {
     "id": "r07_002",
     "chapter": 7,
-    "question": "Które z poniższych stwierdzeń prawidłowo opisują rodzaje wypowiedzi w języku prawa?",
+    "question": "Które z poniższych stwierdzeń prawidłowo opisuje rodzaje wypowiedzi spotykane w języku prawa?",
     "options": [
-      {"key": "A", "text": "Wypowiedzi opisowe (zdania w sensie logicznym) podlegają ocenie w kategoriach prawdy i fałszu."},
-      {"key": "B", "text": "Wypowiedzi dyrektywalne (w tym normy prawne) służą wpływaniu na zachowanie adresatów i nie są zdaniami prawdziwymi ani fałszywymi w klasycznym sensie logicznym."},
-      {"key": "C", "text": "Wypowiedzi performatywne (dokonawcze) polegają na dokonywaniu określonej czynności konwencjonalnej przez samo ich wygłoszenie we właściwych okolicznościach."},
-      {"key": "D", "text": "Wszystkie przepisy w tekstach ustaw są gramatycznie sformułowane wyłącznie w trybie rozkazującym."}
+      {"key": "A", "text": "Wypowiedzi opisowe (zdania w sensie logicznym) podlegają ocenie w kategoriach prawdy i fałszu, natomiast wypowiedzi dyrektywalne (w tym normy prawne) służą wpływaniu na zachowanie adresatów i nie są zdaniami prawdziwymi ani fałszywymi w klasycznym sensie logicznym."},
+      {"key": "B", "text": "Wszystkie przepisy w tekstach ustaw muszą być gramatycznie sformułowane w trybie rozkazującym, ponieważ w przeciwnym razie nie wyrażają treści normatywnej."},
+      {"key": "C", "text": "Wypowiedzi dyrektywalne oraz oceny zasadnicze podlegają weryfikacji w kategoriach prawdy i fałszu dokładnie tak samo jak zdania opisowe."},
+      {"key": "D", "text": "Wypowiedzi performatywne służą wyłącznie do opisywania faktów przyrodniczych i nie prowadzą do dokonania żadnej czynności konwencjonalnej."}
     ],
-    "correct": ["A", "B", "C"],
-    "explanation": "Przepisy prawne bardzo często mają formę gramatyczną zdań w trybie oznajmującym (np. „Kto zabija człowieka, podlega karze...”), mimo że wyrażają treść normatywną (dyrektywalną). Pozostałe twierdzenia trafnie opisują klasyfikację wypowiedzi."
+    "correct": ["A"],
+    "explanation": "Zdania opisowe mają wartość logiczną prawdy lub fałszu, natomiast normy (wypowiedzi dyrektywalne) służą sterowaniu zachowaniem adresatów i nie podlegają klasycznej kwalifikacji prawda/fałsz — mimo że w ustawach zapisuje się je często w trybie oznajmującym (np. „Kto zabija człowieka, podlega karze...”)."
   },
   {
     "id": "r07_003",
     "chapter": 7,
-    "question": "W odniesieniu do definicji legalnych w tekstach prawnych prawdą jest, że:",
+    "question": "Które z poniższych stwierdzeń jest prawdziwe w odniesieniu do definicji legalnych w tekstach prawnych?",
     "options": [
-      {"key": "A", "text": "Są to definicje zamieszczone przez samego prawodawcę w akcie normatywnym w celu ustalenia wiążącego znaczenia określonych terminów."},
-      {"key": "B", "text": "Interpretator co do zasady nie może przełamywać jednoznacznej definicji legalnej na rzecz potocznego rozumienia terminu."},
-      {"key": "C", "text": "Mogą mieć postać m.in. definicji klasycznych, zakresowych (wyliczających) lub nawiasowych."},
-      {"key": "D", "text": "Wiążą wyłącznie studentów i doktrynę, natomiast nie wiążą sądów w procesie stosowania prawa."}
+      {"key": "A", "text": "Definicje legalne wiążą wyłącznie studentów i przedstawicieli doktryny, natomiast sądy mogą je swobodnie zastępować znaczeniem potocznym."},
+      {"key": "B", "text": "Definicja legalna może występować wyłącznie w postaci definicji klasycznej, nigdy zaś w formie wyliczenia zakresowego lub definicji nawiasowej."},
+      {"key": "C", "text": "Definicje legalne tworzone są przez redaktorów słowników języka polskiego, a nie przez samego prawodawcę w aktach normatywnych."},
+      {"key": "D", "text": "Są to definicje zamieszczone przez samego prawodawcę w akcie normatywnym w celu ustalenia wiążącego znaczenia określonych terminów, których jednoznacznej treści interpretator co do zasady nie może przełamywać na rzecz znaczenia potocznego."}
     ],
-    "correct": ["A", "B", "C"],
-    "explanation": "Definicje legalne są wiążące przede wszystkim dla organów stosujących prawo i innych adresatów normy (zakaz wykładni przełamującej definicję legalną). Występują w różnych formach redakcyjnych, np. w tzw. słowniczkach ustawowych lub jako definicje nawiasowe."
+    "correct": ["D"],
+    "explanation": "Definicje legalne są stanowione przez prawodawcę w akcie normatywnym (m.in. jako definicje klasyczne, zakresowe lub nawiasowe) i wiążą organy stosujące prawo oraz pozostałych adresatów (zakaz wykładni przełamującej jednoznaczną definicję legalną)."
   },
   {
     "id": "r07_004",
     "chapter": 7,
-    "question": "Zwroty niedookreślone w tekstach prawnych (np. „ważne powody”, „rażąca niewdzięczność”, „należyta staranność”):",
+    "question": "Jaką rolę pełnią w tekstach prawnych zwroty niedookreślone (np. „ważne powody”, „rażąca niewdzięczność”, „należyta staranność”)?",
     "options": [
-      {"key": "A", "text": "są zawsze wynikiem błędu legislacyjnego, którego można i należy w 100% uniknąć,"},
-      {"key": "B", "text": "bywają celowo wprowadzane przez prawodawcę, aby zapewnić elastyczność regulacji w zróżnicowanych stanach faktycznych,"},
-      {"key": "C", "text": "wymagają konkretyzacji i wartościowania ze strony organu stosującego prawo,"},
-      {"key": "D", "text": "całkowicie znoszą obowiązek uzasadnienia decyzji przez sąd."}
+      {"key": "A", "text": "Są zawsze wynikiem błędu legislacyjnego, którego można i należy w 100% uniknąć przy starannym redagowaniu ustaw."},
+      {"key": "B", "text": "Całkowicie znoszą obowiązek uzasadnienia decyzji przez sąd, ponieważ pozostawiają sprawę niekontrolowanemu uznaniu."},
+      {"key": "C", "text": "Bywają celowo wprowadzane przez prawodawcę w celu zapewnienia elastyczności regulacji w zróżnicowanych stanach faktycznych oraz wymagają konkretyzacji i wartościowania ze strony organu stosującego prawo."},
+      {"key": "D", "text": "Uniemożliwiają zastosowanie przepisu przez sąd do czasu uchwalenia przez parlament szczegółowej definicji legalnej danego zwrotu."}
     ],
-    "correct": ["B", "C"],
-    "explanation": "Zwroty niedookreślone i klauzule generalne są nieusuwalnym, a często celowym elementem języka prawnego — umożliwiają indywidualizację rozstrzygnięcia. Nakładają jednak na sąd szczególny obowiązek rzetelnego uzasadnienia przyjętej oceny."
+    "correct": ["C"],
+    "explanation": "Zwroty niedookreślone są nieusuwalnym i często celowym elementem języka prawnego — umożliwiają indywidualizację rozstrzygnięcia. Nakładają przy tym na organ stosujący prawo szczególny obowiązek rzetelnego uzasadnienia przyjętej konkretyzacji i oceny."
   },
   {
     "id": "r07_005",
     "chapter": 7,
-    "question": "Język prawny, stanowiąc rejestr (odmianę) języka naturalnego, wykazuje względem języka potocznego swoistości, do których należą:",
+    "question": "Na czym polegają swoistości języka prawnego jako odmiany (rejestru) języka naturalnego względem języka potocznego?",
     "options": [
-      {"key": "A", "text": "występowanie terminów swoistych dla prawa, niewystępujących w mowie potocznej (np. „zasiedzenie”, „prokura”, „kontratyp”),"},
-      {"key": "B", "text": "nadawanie wyrazom znanym z języka potocznego odmiennego, ściśle określonego znaczenia prawnego (np. „rzecz”, „posiadanie”, „osoba najbliższa”),"},
-      {"key": "C", "text": "całkowita rezygnacja ze składni i gramatyki języka etnicznego na rzecz zapisu matematycznego,"},
-      {"key": "D", "text": "swobodne stosowanie synonimów na oznaczenie tego samego pojęcia w obrębie jednej ustawy dla urozmaicenia stylu."}
+      {"key": "A", "text": "Na występowaniu terminów swoistych dla prawa, niewystępujących w mowie potocznej (np. „zasiedzenie”, „prokura”, „służebność”), oraz nadawaniu wyrazom znanym z języka potocznego odmiennego, ściśle określonego znaczenia prawnego (np. „rzecz”, „posiadanie”, „osoba najbliższa”)."},
+      {"key": "B", "text": "Na całkowitej rezygnacji ze składni i gramatyki języka etnicznego na rzecz sformalizowanego zapisu matematycznego."},
+      {"key": "C", "text": "Na swobodnym stosowaniu licznych synonimów na oznaczenie tego samego pojęcia w obrębie jednej ustawy dla urozmaicenia stylu."},
+      {"key": "D", "text": "Na zakazie posługiwania się w aktach normatywnych jakimikolwiek wyrazami zaczerpniętymi z języka ogólnego."}
     ],
-    "correct": ["A", "B"],
-    "explanation": "Język prawny korzysta z gramatyki i podstawowego słownictwa języka etnicznego, ale zawiera terminy swoiste oraz terminy o zmodyfikowanym znaczeniu. Ze względów precyzji unika się synonimii — tym samym pojęciom nadaje się jednakowe nazwy."
+    "correct": ["A"],
+    "explanation": "Język prawny korzysta z gramatyki i podstawowego słownictwa języka etnicznego, ale zawiera terminy swoiste oraz terminy o zmodyfikowanym znaczeniu prawnym. Ze względów precyzji unika się synonimii — tym samym pojęciom nadaje się jednakowe nazwy."
   },
   {
     "id": "r07_006",
     "chapter": 7,
-    "question": "W obrębie języka prawniczego (metajęzyka wobec języka prawnego) wyróżnia się w prawoznawstwie m.in.:",
+    "question": "Który z poniższych tekstów sformułowany jest w języku prawnym, a nie w języku prawniczym?",
     "options": [
-      {"key": "A", "text": "język prawniczy orzecznictwa (praktyki sądowej i administracyjnej, np. uzasadnienia wyroków),"},
-      {"key": "B", "text": "język prawniczy nauki prawa (doktryny, np. podręczniki, monografie, komentarze, glosy),"},
-      {"key": "C", "text": "język tekstów ustaw publikowanych w Dzienniku Ustaw,"},
-      {"key": "D", "text": "język prawniczy praktyki prawniczej (np. pisma procesowe pełnomocników, opinie prawne)."}
+      {"key": "A", "text": "Uzasadnienie wyroku Sądu Najwyższego."},
+      {"key": "B", "text": "Tekst ustawy uchwalonej przez parlament i ogłoszonej w Dzienniku Ustaw."},
+      {"key": "C", "text": "Komentarz do Kodeksu cywilnego lub glosa do uchwały sądu."},
+      {"key": "D", "text": "Pozew oraz opinia prawna sporządzona przez profesjonalnego pełnomocnika."}
     ],
-    "correct": ["A", "B", "D"],
-    "explanation": "Teksty ustaw publikowane w Dzienniku Ustaw są sformułowane w języku prawnym, a nie w języku prawniczym. Język prawniczy obejmuje odmiany: orzecznictwa, nauki prawa (doktryny) oraz praktyki prawniczej."
+    "correct": ["B"],
+    "explanation": "Teksty aktów normatywnych (np. ustaw publikowanych w Dzienniku Ustaw) sformułowane są w języku prawnym. Uzasadnienia orzeczeń, publikacje doktryny (podręczniki, komentarze, glosy) oraz pisma procesowe i opinie prawne należą do odmian języka prawniczego (metajęzyka)."
   },
   {
     "id": "r07_007",
@@ -93,28 +93,28 @@
   {
     "id": "r07_008",
     "chapter": 7,
-    "question": "Które z poniższych stwierdzeń prawidłowo charakteryzują wypowiedzi performatywne (dokonawcze) w ujęciu Johna L. Austina?",
+    "question": "Które z poniższych stwierdzeń prawidłowo charakteryzuje wypowiedzi performatywne (dokonawcze) w ujęciu Johna L. Austina?",
     "options": [
-      {"key": "A", "text": "Są to wypowiedzi, których wygłoszenie we właściwych, określonych przez konwencję okolicznościach samo w sobie stanowi dokonanie czynności konwencjonalnej (np. „ogłaszam was małżonkami”, „otwieram rozprawę”, „odwołuję pełnomocnictwo”)."},
-      {"key": "B", "text": "Każda wypowiedź performatywna jest zdaniem w sensie logicznym, ponieważ opisuje zdarzenie przyrodnicze."},
-      {"key": "C", "text": "Wypowiedzi performatywne nie występują w prawie, lecz wyłącznie w literaturze pięknej."},
-      {"key": "D", "text": "Ocenia się je nie w kategoriach prawdy i fałszu, lecz skuteczności (fortunności / ważności) albo bezskuteczności (niefortunności / nieważności)."}
+      {"key": "A", "text": "Każda wypowiedź performatywna jest zdaniem w sensie logicznym, ponieważ opisuje określone zjawisko przyrodnicze i podlega ocenie w kategoriach prawdy i fałszu."},
+      {"key": "B", "text": "Wypowiedzi performatywne nie występują w prawie, lecz wyłącznie w utworach literatury pięknej."},
+      {"key": "C", "text": "Wypowiedzi performatywne wywołują skutek prawny zawsze i automatycznie, niezależnie od konwencji czy kompetencji osoby wypowiadającej."},
+      {"key": "D", "text": "Wygłoszenie wypowiedzi performatywnej we właściwych, określonych przez konwencję okolicznościach stanowi samo w sobie dokonanie czynności konwencjonalnej (np. „otwieram rozprawę”, „odwołuję pełnomocnictwo”) i podlega ocenie w kategoriach skuteczności/ważności (fortunności), a nie prawdy i fałszu."}
     ],
-    "correct": ["A", "D"],
-    "explanation": "Wypowiedzi performatywne (J.L. Austin) nie opisują rzeczywistości, lecz ją współtworzą przez dokonanie czynności konwencjonalnej. Są powszechne w prawie (np. zawarcie małżeństwa, ogłoszenie wyroku, złożenie ślubowania) i podlegają ocenie pod kątem ważności/skuteczności."
+    "correct": ["D"],
+    "explanation": "Wypowiedzi performatywne (J.L. Austin) nie opisują rzeczywistości, lecz ją współtworzą przez dokonanie czynności konwencjonalnej. Są powszechne w prawie (np. zawarcie małżeństwa, ogłoszenie wyroku, złożenie ślubowania) i ocenia się je pod kątem ważności/skuteczności (fortunności), a nie prawdy i fałszu."
   },
   {
     "id": "r07_009",
     "chapter": 7,
-    "question": "W klasyfikacji wypowiedzi pozadeskryptywnych (nienależących do zdań w sensie logicznym):",
+    "question": "Czym w klasyfikacji wypowiedzi pozadeskryptywnych różnią się dyrektywy celowościowe (teleologiczne) od norm postępowania oraz od wypowiedzi optatywnych?",
     "options": [
-      {"key": "A", "text": "Wypowiedzi dyrektywalne podlegają ocenie w kategoriach prawdy i fałszu w klasycznym sensie logicznym."},
-      {"key": "B", "text": "Wypowiedzi optatywne wyrażają życzenie, pragnienie lub postulat mówiącego (np. „oby proces zakończył się szybko”)."},
-      {"key": "C", "text": "W ramach wypowiedzi dyrektywalnych odróżnia się m.in. normy postępowania od dyrektyw celowościowych (teleologicznych), które wskazują środek konieczny do osiągnięcia wybranego celu (np. instrukcja obsługi)."},
-      {"key": "D", "text": "Wypowiedzi optatywne są podstawową formą redagowania przepisów kodeksu karnego."}
+      {"key": "A", "text": "Dyrektywy celowościowe wskazują środek konieczny lub przydatny do osiągnięcia wybranego celu (np. instrukcja obsługi), normy postępowania wyznaczają powinność określonego zachowania, a wypowiedzi optatywne wyrażają życzenie lub pragnienie mówiącego (np. „oby proces zakończył się szybko”)."},
+      {"key": "B", "text": "Wypowiedzi optatywne stanowią podstawową formę redagowania przepisów części szczególnej kodeksu karnego."},
+      {"key": "C", "text": "Dyrektywy celowościowe oraz normy postępowania podlegają ocenie w kategoriach prawdy i fałszu w klasycznym sensie logicznym."},
+      {"key": "D", "text": "Wypowiedzi optatywne są podkategorią zdań opisowych (deskryptywnych), ponieważ zdają sprawę wyłącznie ze zdarzeń z przeszłości."}
     ],
-    "correct": ["B", "C"],
-    "explanation": "Wypowiedzi optatywne wyrażają życzenie (nie są typowe dla przepisów karnych), a dyrektywalne nie mają wartości logicznej prawdy ani fałszu. Wśród dyrektyw wyróżnia się m.in. normy postępowania oraz reguły celowościowe (teleologiczne)."
+    "correct": ["A"],
+    "explanation": "Wypowiedzi dyrektywalne (w tym normy postępowania i reguły celowościowe/teleologiczne) oraz wypowiedzi optatywne (wyrażające życzenie) są wypowiedziami pozadeskryptywnymi i nie podlegają klasycznej ocenie w kategoriach prawdy i fałszu."
   },
   {
     "id": "r07_010",
@@ -127,46 +127,46 @@
       {"key": "D", "text": "„Zgodnie z art. 10 § 1 Kodeksu cywilnego pełnoletnim jest, kto ukończył lat osiemnaście.”"}
     ],
     "correct": ["D"],
-    "explanation": "Opcja D jest zdaniem opisowym (zdaniem o prawie / zdaniem deontycznym) informującym o treści obowiązującego przepisu — można ustalić jego prawdziwość lub fałszywość. A to norma (wypowiedź dyrektywalna), B to performatyw, a C to wypowiedź optatywna."
+    "explanation": "Opcja D jest zdaniem opisowym (zdaniem o treści obowiązującego prawa) informującym o brzmieniu przepisu — można ustalić jego prawdziwość lub fałszywość. A to norma (wypowiedź dyrektywalna), B to performatyw, a C to wypowiedź optatywna."
   },
   {
     "id": "r07_011",
     "chapter": 7,
-    "question": "Porównując wieloznaczność oraz nieostrość jako właściwości języka prawnego:",
+    "question": "Czym różni się wieloznaczność od nieostrości jako właściwości języka prawnego?",
     "options": [
-      {"key": "A", "text": "Wyrażenie jest wieloznaczne, gdy w danym języku ma co najmniej dwa różne znaczenia (np. „powód”, „organ”, „zamek”)."},
-      {"key": "B", "text": "Wieloznaczność i nieostrość są pojęciami całkowicie tożsamymi."},
-      {"key": "C", "text": "Nazwa jest nieostra, gdy obok obiektów niewątpliwie należących do jej zakresu i niewątpliwie nienależących istnieją przypadki graniczne, co do których nie sposób jednoznacznie rozstrzygnąć, czy mieszczą się w jej zakresie (np. „długotrwała choroba”, „znaczna odległość”, „nadmierna trudność”)."},
-      {"key": "D", "text": "Nieostrość w języku prawnym można w całości i bez wyjątku wyeliminować za pomocą reguł ortograficznych."}
+      {"key": "A", "text": "Wieloznaczność i nieostrość są pojęciami całkowicie tożsamymi, oznaczającymi każdą niejasność stylistyczną przepisu."},
+      {"key": "B", "text": "Wieloznaczność dotyczy wyłącznie dat i kwot w ustawach, natomiast nieostrość można w całości i bez wyjątku wyeliminować za pomocą reguł ortograficznych."},
+      {"key": "C", "text": "Wyrażenie jest wieloznaczne, gdy w danym języku ma co najmniej dwa różne znaczenia (np. „powód”, „organ”, „zamek”), natomiast nazwa jest nieostra, gdy obok obiektów niewątpliwie należących i nienależących do jej zakresu istnieją przypadki graniczne (np. „długotrwała choroba”, „znaczna odległość”, „nadmierna trudność”)."},
+      {"key": "D", "text": "Nazwa jest nieostra tylko wtedy, gdy ma dokładnie dwa odrębne znaczenia słownikowe, a wyrażenie jest wieloznaczne, gdy w ogóle nie posiada desygnatów."}
     ],
-    "correct": ["A", "C"],
-    "explanation": "Wieloznaczność (posiadanie więcej niż jednego znaczenia) oraz nieostrość (brak ostro wytyczonej granicy zakresu nazwy) to dwie odmienne właściwości języka naturalnego. Nieostrość jest cechą nieusuwalną całkowicie z języka prawnego."
+    "correct": ["C"],
+    "explanation": "Wieloznaczność (posiadanie więcej niż jednego znaczenia) oraz nieostrość (brak ostro wytyczonej granicy zakresu nazwy, tj. istnienie przypadków granicznych) to dwie odmienne właściwości języka naturalnego. Nieostrości nie da się całkowicie usunąć z języka prawnego."
   },
   {
     "id": "r07_012",
     "chapter": 7,
-    "question": "W koncepcji „otwartej tekstowości” (open texture) języka prawnego Herberta L.A. Harta:",
+    "question": "Na czym polega koncepcja „otwartej tekstowości” (open texture) języka prawnego sformułowana przez Herberta L.A. Harta?",
     "options": [
-      {"key": "A", "text": "Otwarta tekstowość wynika wyłącznie z błędów polskich legislatorów i nie występuje w innych systemach prawnych."},
-      {"key": "B", "text": "Każde ogólne pojęcie języka prawnego posiada tzw. rdzeń znaczeniowy (strefę jasności), w którym zastosowanie terminu nie budzi wątpliwości."},
-      {"key": "C", "text": "Wokół rdzenia znaczeniowego istnieje tzw. strefa cienia (penumbra), obejmująca przypadki graniczne, w których samo znaczenie językowe nie przesądza jednoznacznie rozstrzygnięcia."},
-      {"key": "D", "text": "W przypadkach ze strefy cienia organ stosujący prawo dysponuje pewnym zakresem uznania (dyskrecjonalności) i musi sięgać do ocen lub celów regulacji."}
+      {"key": "A", "text": "Na tezie, że otwarta tekstowość wynika wyłącznie z błędów polskich legislatorów i nie występuje w innych systemach prawnych."},
+      {"key": "B", "text": "Na tym, że każde ogólne pojęcie języka prawnego posiada rdzeń znaczeniowy (strefę jasności) oraz otaczającą go strefę cienia (penumbra) obejmującą przypadki graniczne, w których organ stosujący prawo dysponuje pewnym zakresem uznania i musi sięgać do ocen lub celów regulacji."},
+      {"key": "C", "text": "Na postulacie, aby sądy całkowicie pomijały brzmienie ustawy i orzekały wyłącznie na podstawie prawa natury, nawet w przypadkach objętych rdzeniem znaczeniowym."},
+      {"key": "D", "text": "Na zasadzie legislacyjnej nakazującej publikowanie wszystkich aktów normatywnych w otwartym dostępie internetowym."}
     ],
-    "correct": ["B", "C", "D"],
-    "explanation": "Według H.L.A. Harta otwarta tekstowość (open texture) jest nieuniknioną, naturalną cechą każdego języka prawnego opartego na języku naturalnym — obok rdzenia znaczeniowego zawsze pozostaje strefa cienia (przypadki graniczne)."
+    "correct": ["B"],
+    "explanation": "Według H.L.A. Harta otwarta tekstowość (open texture) jest naturalną i nieuniknioną cechą każdego języka prawnego opartego na języku naturalnym — obok rdzenia znaczeniowego zawsze pozostaje strefa cienia (przypadki graniczne wymagające oceny organu stosującego prawo)."
   },
   {
     "id": "r07_013",
     "chapter": 7,
-    "question": "Które z poniższych stwierdzeń trafnie charakteryzują klauzule generalne (np. „zasady współżycia społecznego”, „dobro dziecka”, „dobre obyczaje”)?",
+    "question": "Które z poniższych stwierdzeń trafnie charakteryzuje klauzule generalne (np. „zasady współżycia społecznego”, „dobro dziecka”, „dobre obyczaje”)?",
     "options": [
-      {"key": "A", "text": "Są to zwroty niedookreślone zamieszczane w przepisach prawnych, które odsyłają podmiot stosujący prawo do pozaprawnych norm, ocen lub wartości (np. moralnych, obyczajowych)."},
-      {"key": "B", "text": "Stanowią definicje legalne wyliczające wyczerpująco wszystkie dopuszczalne zachowania adresata."},
+      {"key": "A", "text": "Są to zwroty niedookreślone zamieszczane w przepisach prawnych, odsyłające podmiot stosujący prawo do pozaprawnych norm, ocen lub wartości w celu uelastycznienia prawa i indywidualizacji rozstrzygnięcia."},
+      {"key": "B", "text": "Stanowią definicje legalne wyliczające wyczerpująco wszystkie dopuszczalne zachowania adresata normy."},
       {"key": "C", "text": "Są tożsame z odesłaniami wewnątrzsystemowymi, ponieważ odsyłają wyłącznie do innych artykułów tej samej ustawy."},
-      {"key": "D", "text": "Umożliwiają uelastycznienie prawa i indywidualizację rozstrzygnięcia, przeciwdziałając nadmiernemu formalizmowi (summum ius summa iniuria)."}
+      {"key": "D", "text": "Zobowiązują sąd do mechanicznego stosowania litery prawa nawet wówczas, gdy prowadzi to do skrajnej niesprawiedliwości (summum ius summa iniuria)."}
     ],
-    "correct": ["A", "D"],
-    "explanation": "Klauzule generalne są odesłaniami pozasystemowymi (w odróżnieniu od odesłań wewnątrzsystemowych do innych przepisów prawnych). Pozwalają dostosować stosowanie ogólnych norm do szczególnych okoliczności sprawy z uwzględnieniem ocen pozaprawnych."
+    "correct": ["A"],
+    "explanation": "Klauzule generalne są odesłaniami pozasystemowymi (w odróżnieniu od odesłań wewnątrzsystemowych do innych przepisów prawnych). Pozwalają dostosować stosowanie ogólnych norm do szczególnych okoliczności sprawy z uwzględnieniem ocen pozaprawnych, przeciwdziałając nadmiernemu formalizmowi."
   },
   {
     "id": "r07_014",
@@ -184,15 +184,15 @@
   {
     "id": "r07_015",
     "chapter": 7,
-    "question": "W technice legislacyjnej i prawoznawstwie wyróżnia się następujące rodzaje definicji legalnych:",
+    "question": "Czym w technice legislacyjnej i prawoznawstwie charakteryzuje się definicja nawiasowa?",
     "options": [
-      {"key": "A", "text": "Definicja klasyczna określa znaczenie terminu przez wskazanie rodzaju najbliższego (genus proximum) oraz różnicy gatunkowej (differentia specifica)."},
-      {"key": "B", "text": "Definicja legalna może zostać zamieszczona wyłącznie w Konstytucji RP, nigdy w ustawie zwykłej ani rozporządzeniu."},
-      {"key": "C", "text": "Definicja zakresowa (wyliczająca) podaje znaczenie terminu przez wyliczenie elementów należących do jego zakresu — w sposób zamknięty (pełny) albo otwarty (przykładowy, np. „w szczególności”)."},
-      {"key": "D", "text": "Definicja nawiasowa polega na wprowadzeniu definiowanego pojęcia w nawiasie bezpośrednio w tekście przepisu merytorycznego po jego charakterystyce (np. opisanie cech oświadczenia woli zawarcia umowy z dopisaniem w nawiasie terminu „oferta”)."}
+      {"key": "A", "text": "Określa znaczenie terminu przez wskazanie rodzaju najbliższego (genus proximum) oraz różnicy gatunkowej (differentia specifica) w odrębnym słowniczku ustawowym."},
+      {"key": "B", "text": "Podaje znaczenie terminu przez zamknięte lub otwarte wyliczenie elementów należących do jego zakresu (np. z użyciem zwrotu „w szczególności”)."},
+      {"key": "C", "text": "Może zostać zamieszczona wyłącznie w Konstytucji RP i ma charakter jedynie informacyjny, niewiążący sądów ani organów administracji."},
+      {"key": "D", "text": "Polega na wprowadzeniu definiowanego pojęcia w nawiasie bezpośrednio w tekście przepisu merytorycznego po jego charakterystyce (np. wskazanie w art. 509 § 1 KC przeniesienia wierzytelności przez wierzyciela na osobę trzecią z dopisaniem w nawiasie terminu „przelew”)."}
     ],
-    "correct": ["A", "C", "D"],
-    "explanation": "Definicje legalne występują powszechnie w ustawach i aktach wykonawczych (nie tylko w konstytucji). W praktyce legislacyjnej spotyka się zwłaszcza definicje klasyczne, zakresowe (pełne i niepełne) oraz nawiasowe."
+    "correct": ["D"],
+    "explanation": "Definicja nawiasowa wprowadza definiowany termin w nawiasie bezpośrednio w przepisie merytorycznym po jego opisie (np. art. 509 § 1 KC dla pojęcia „przelew” czy art. 483 § 1 KC dla pojęcia „kara umowna”). Opcja A opisuje definicję klasyczną, a opcja B — definicję zakresową (wyliczającą). Definicje legalne występują powszechnie w ustawach i aktach wykonawczych."
   },
   {
     "id": "r07_016",
@@ -210,27 +210,27 @@
   {
     "id": "r07_017",
     "chapter": 7,
-    "question": "Zgodnie z zasadami techniki prawodawczej oraz wymogami precyzji języka prawnego:",
+    "question": "Które z poniższych stwierdzeń jest zgodne z zasadami techniki prawodawczej oraz wymogami precyzji języka prawnego?",
     "options": [
-      {"key": "A", "text": "Zaleca się używanie wielu synonimów i metafor literackich, aby tekst ustawy był barwny stylistycznie."},
-      {"key": "B", "text": "Do oznaczania jednakowych pojęć należy używać jednakowych określeń, a różnych pojęć nie powinno się oznaczać tymi samymi określeniami."},
-      {"key": "C", "text": "Każdy wyraz użyty w ustawie musi otrzymać własną definicję legalną w słowniczku ustawowym."},
-      {"key": "D", "text": "Prawodawca powinien zdefiniować dany termin w akcie normatywnym m.in. wtedy, gdy jest on wieloznaczny, nieostry (a pożądane jest ograniczenie nieostrości) albo gdy nadaje mu znaczenie odbiegające od potocznego."}
+      {"key": "A", "text": "Zaleca się używanie wielu synonimów i metafor literackich w obrębie jednej ustawy, aby tekst był barwny stylistycznie."},
+      {"key": "B", "text": "Każdy wyraz użyty w ustawie musi otrzymać własną definicję legalną w słowniczku ustawowym."},
+      {"key": "C", "text": "Do oznaczania jednakowych pojęć należy używać jednakowych określeń (a różnych pojęć nie oznaczać tymi samymi określeniami), a definicję legalną wprowadza się m.in. wtedy, gdy termin jest wieloznaczny, nieostry (a pożądane jest ograniczenie nieostrości) albo nadaje mu się znaczenie odbiegające od potocznego."},
+      {"key": "D", "text": "Prawodawca może swobodnie oznaczać dwa zupełnie różne pojęcia tym samym terminem w sąsiadujących artykułach tej samej ustawy."}
     ],
-    "correct": ["B", "D"],
-    "explanation": "Technika prawodawcza wymaga konsekwencji terminologicznej (jednakowe pojęcia – jednakowe nazwy) oraz definiowania tylko wtedy, gdy jest to potrzebne (nie definiuje się terminów jednoznacznych używanych w ich zwykłym znaczeniu)."
+    "correct": ["C"],
+    "explanation": "Zasady techniki prawodawczej wymagają konsekwencji terminologicznej (jednakowe pojęcia – jednakowe określenia) oraz formułowania definicji legalnych tylko wtedy, gdy jest to potrzebne (m.in. wieloznaczność, nieostrość, znaczenie odmienne od potocznego), bez definiowania wyrazów jednoznacznych użytych w zwykłym znaczeniu."
   },
   {
     "id": "r07_018",
     "chapter": 7,
-    "question": "Do podstawowych cech (postulatów) poprawnej redakcji tekstów prawnych omawianych w prawoznawstwie należą:",
+    "question": "Jakie cztery klasyczne postulaty (cechy) poprawnej redakcji tekstów prawnych wyróżnia się w prawoznawstwie?",
     "options": [
-      {"key": "A", "text": "adekwatność — dokładne oddanie w tekście zamierzonej przez prawodawcę treści normatywnej,"},
-      {"key": "B", "text": "precyzja (jednoznaczność) — minimalizowanie zbędnych wątpliwości interpretacyjnych,"},
-      {"key": "C", "text": "zwięzłość (syntetyczność) — unikanie nadmiernej kazuistyki i wielosłowia,"},
-      {"key": "D", "text": "komunikatywność (zrozumiałość) — czytelność tekstu nie tylko dla profesjonalnych prawników, lecz w miarę możliwości także dla adresatów norm."}
+      {"key": "A", "text": "Kazuistyka, wielosłowie, metaforyczność oraz maksymalna liczba odesłań wielostopniowych."},
+      {"key": "B", "text": "Adekwatność (dokładne oddanie zamierzonej treści), precyzja (jednoznaczność), zwięzłość (syntetyczność) oraz komunikatywność (zrozumiałość)."},
+      {"key": "C", "text": "Tajność, dowolność terminologiczna, synonimiczność oraz brak podziału na jednostki redakcyjne."},
+      {"key": "D", "text": "Używanie wyłącznie języka łacińskiego, tryb rozkazujący wszystkich przepisów, forma rymowana oraz zakaz definicji legalnych."}
     ],
-    "correct": ["A", "B", "C", "D"],
+    "correct": ["B"],
     "explanation": "Adekwatność, precyzja, zwięzłość oraz komunikatywność to cztery klasyczne postulaty redagowania tekstów aktów normatywnych, między którymi prawodawca musi szukać rozsądnego kompromisu."
   },
   {
@@ -249,14 +249,14 @@
   {
     "id": "r07_020",
     "chapter": 7,
-    "question": "W semiotycznej analizie języka prawnego:",
+    "question": "Które z poniższych stwierdzeń prawidłowo przedstawia płaszczyzny semiotycznej analizy języka prawnego?",
     "options": [
-      {"key": "A", "text": "Syntaktyka (składnia) bada relacje między samymi znakami językowymi oraz reguły poprawnego budowania wyrażeń."},
-      {"key": "B", "text": "Semantyka bada relacje między wyrażeniami językowymi a rzeczywistością (ich znaczenie i oznaczanie)."},
-      {"key": "C", "text": "Pragmatyka bada relacje między wyrażeniami językowymi a ich użytkownikami (nadawcą, odbiorcą, funkcją wypowiedzi w komunikacji)."},
-      {"key": "D", "text": "Wszystkie trzy płaszczyzny mają doniosłość dla wykładni prawa — np. rozróżnienie funkcji opisowej i dyrektywalnej wypowiedzi należy do pragmatyki."}
+      {"key": "A", "text": "Syntaktyka bada wyłącznie relacje między wypowiedzią a jej użytkownikami, natomiast pragmatyka zajmuje się wyłącznie regułami gramatycznymi i interpunkcją."},
+      {"key": "B", "text": "Semantyka bada wyłącznie składnię zdań niezależnie od ich znaczenia, natomiast syntaktyka bada relacje między znakami a rzeczywistością."},
+      {"key": "C", "text": "Dla wykładni prawa doniosłość ma wyłącznie syntaktyka, gdyż semantyka i pragmatyka nie znajdują zastosowania do tekstów aktów normatywnych."},
+      {"key": "D", "text": "Syntaktyka (składnia) bada relacje między znakami i reguły budowania wyrażeń, semantyka — relacje między wyrażeniami a rzeczywistością (znaczenie i oznaczanie), a pragmatyka — relacje między wyrażeniami a ich użytkownikami (np. funkcję opisową i dyrektywalną wypowiedzi)."}
     ],
-    "correct": ["A", "B", "C", "D"],
-    "explanation": "Semiotyka dzieli badanie języka na syntaktykę (relacje znak–znak), semantykę (znak–rzeczywistość) i pragmatykę (znak–użytkownik). Każda z tych płaszczyzn odgrywa rolę w analizie i wykładni tekstów prawnych."
+    "correct": ["D"],
+    "explanation": "Semiotyka dzieli badanie języka na syntaktykę (relacje znak–znak), semantykę (znak–rzeczywistość) i pragmatykę (znak–użytkownik, w tym funkcje wypowiedzi w komunikacji). Wszystkie trzy płaszczyzny odgrywają ważną rolę w analizie i wykładni tekstów prawnych."
   }
 ]

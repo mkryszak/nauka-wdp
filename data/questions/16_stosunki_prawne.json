@@ -2,93 +2,93 @@
   {
     "id": "r16_001",
     "chapter": 16,
-    "question": "W odniesieniu do pojęcia i elementów stosunku prawnego prawdą jest, że:",
+    "question": "W odniesieniu do pojęcia i cech stosunku prawnego prawdą jest, że:",
     "options": [
-      {"key": "A", "text": "Stosunek prawny to wyznaczona przez normę prawną relacja między co najmniej dwoma podmiotami prawa."},
-      {"key": "B", "text": "Treść stosunku prawnego stanowią skorelowane uprawnienia i obowiązki jego podmiotów."},
-      {"key": "C", "text": "Stosunek prawny może powstać wyłącznie pomiędzy dwiema osobami fizycznymi — państwo i osoby prawne nie mogą być jego stroną."},
-      {"key": "D", "text": "Stosunki prawne mogą mieć charakter m.in. cywilnoprawny (oparty na równorzędności stron) albo administracyjnoprawny (oparty na podporządkowaniu)."}
+      {"key": "A", "text": "Jest to wyznaczona przez normę prawną relacja między co najmniej dwoma podmiotami prawa (osobami fizycznymi, prawnymi lub tzw. ułomnymi osobami prawnymi), której treść stanowią skorelowane uprawnienia i obowiązki — mogąca mieć m.in. charakter cywilnoprawny albo administracyjnoprawny."},
+      {"key": "B", "text": "Stosunek prawny może powstać wyłącznie pomiędzy dwiema osobami fizycznymi — państwo i osoby prawne nie mogą być jego stroną."},
+      {"key": "C", "text": "Treść stosunku prawnego tworzą wyłącznie nieformalne reguły grzecznościowe, bez jakichkolwiek uprawnień lub obowiązków prawnych."},
+      {"key": "D", "text": "Stosunek prawny może istnieć z udziałem tylko jednego podmiotu prawa, bez relacji z jakimkolwiek innym podmiotem."}
     ],
-    "correct": ["A", "B", "D"],
-    "explanation": "Podmiotami stosunków prawnych mogą być osoby fizyczne, osoby prawne (w tym Skarb Państwa, jednostki samorządu terytorialnego, spółki kapitałowe) oraz jednostki organizacyjne niemające osobowości prawnej, którym ustawa przyznaje zdolność prawną."
+    "correct": ["A"],
+    "explanation": "Stosunek prawny jest wyznaczoną przez normę prawną relacją między co najmniej dwoma podmiotami prawa (osobami fizycznymi, osobami prawnymi — w tym Skarbem Państwa i jednostkami samorządu terytorialnego — oraz jednostkami organizacyjnymi z art. 33¹ KC), której treścią są skorelowane uprawnienia i obowiązki."
   },
   {
     "id": "r16_002",
     "chapter": 16,
-    "question": "W klasyfikacji faktów prawnych (powodujących powstanie, zmianę lub ustanie stosunku prawnego):",
+    "question": "W klasyfikacji faktów prawnych powodujących powstanie, zmianę lub ustanie stosunku prawnego prawdą jest, że:",
     "options": [
-      {"key": "A", "text": "Zdarzenia prawne są niezależne od woli człowieka (np. upływ czasu, narodziny, śmierć, klęska żywiołowa)."},
-      {"key": "B", "text": "Czynności prawne (np. zawarcie umowy, sporządzenie testamentu) to czynności konwencjonalne oparte na oświadczeniu woli zmierzającym do wywołania skutków prawnych."},
-      {"key": "C", "text": "Czyny niedozwolone (delikty) są przykładem zdarzeń prawnych całkowicie niezależnych od ludzkiego zachowania."},
-      {"key": "D", "text": "Akty stosowania prawa (np. konstytutywny wyrok rozwodowy lub decyzja administracyjna) mogą być faktami prawnymi kształtującymi stosunki prawne."}
+      {"key": "A", "text": "Czyny niedozwolone (delikty) są przykładem zdarzeń prawnych całkowicie niezależnych od ludzkiego zachowania."},
+      {"key": "B", "text": "Zdarzenia prawne są niezależne od woli człowieka (np. upływ czasu, narodziny, śmierć, klęska żywiołowa), czynności prawne (np. umowa, testament) to czynności konwencjonalne oparte na oświadczeniu woli, a stosunki prawne mogą kształtować również akty stosowania prawa (np. konstytutywny wyrok rozwodowy)."},
+      {"key": "C", "text": "Wyrok sądowy ani decyzja administracyjna nigdy nie mogą być faktem prawnym prowadzącym do powstania lub ustania stosunku prawnego."},
+      {"key": "D", "text": "Zawarcie umowy sprzedaży oraz sporządzenie testamentu zalicza się do zdarzeń prawnych niezależnych od woli człowieka."}
     ],
-    "correct": ["A", "B", "D"],
-    "explanation": "Czyny niedozwolone należą do zachowań (działań ludzkich), a nie do zdarzeń niezależnych od woli człowieka. Zdarzenia to m.in. upływ czasu czy zjawiska przyrodnicze."
+    "correct": ["B"],
+    "explanation": "Zdarzenia prawne są niezależne od woli człowieka (np. upływ czasu, zjawiska przyrodnicze), natomiast zachowania obejmują czyny (w tym delikty) oraz czynności konwencjonalne — m.in. czynności prawne (umowy, testamenty) i akty stosowania prawa (np. wyrok rozwodowy, decyzja administracyjna)."
   },
   {
     "id": "r16_003",
     "chapter": 16,
-    "question": "W prawie polskim w odniesieniu do zdolności prawnej i zdolności do czynności prawnych osoby fizycznej:",
+    "question": "W polskim prawie cywilnym w odniesieniu do zdolności prawnej i zdolności do czynności prawnych osoby fizycznej prawdą jest, że:",
     "options": [
-      {"key": "A", "text": "Zdolność prawną (możność bycia podmiotem praw i obowiązków) ma każdy człowiek od chwili urodzenia aż do śmierci."},
-      {"key": "B", "text": "Zdolność do czynności prawnych to możność nabywania praw i zaciągania zobowiązań własnym działaniem."},
-      {"key": "C", "text": "Osoba poniżej 13. roku życia nie posiada w ogóle zdolności prawnej."},
-      {"key": "D", "text": "Ograniczoną zdolność do czynności prawnych mają m.in. małoletni, którzy ukończyli 13 lat, oraz osoby częściowo ubezwłasnowolnione."}
+      {"key": "A", "text": "Osoba poniżej 13. roku życia nie posiada zdolności prawnej i nie może być właścicielem rzeczy ani spadkobiercą."},
+      {"key": "B", "text": "Zdolność prawna i zdolność do czynności prawnych są pojęciami tożsamymi — obie nabywa się dopiero po ukończeniu 18. roku życia."},
+      {"key": "C", "text": "Zdolność prawną (możność bycia podmiotem praw i obowiązków) ma każdy człowiek od chwili urodzenia aż do śmierci, natomiast zdolność do czynności prawnych (możność nabywania praw i zaciągania zobowiązań własnym działaniem) jest stopniowalna i zależy m.in. od wieku oraz ewentualnego ubezwłasnowolnienia."},
+      {"key": "D", "text": "Osoba częściowo ubezwłasnowolniona zostaje pozbawiona zdolności prawnej i traci prawo do własnego majątku."}
     ],
-    "correct": ["A", "B", "D"],
-    "explanation": "Osoba poniżej 13. roku życia nie ma zdolności do czynności prawnych, ale posiada zdolność prawną od chwili urodzenia (może np. dziedziczyć lub być właścicielem nieruchomości)."
+    "correct": ["C"],
+    "explanation": "Każdy człowiek posiada zdolność prawną od chwili urodzenia do śmierci (art. 8 KC) i nie można jej utracić ani ograniczyć za życia. Zdolność do czynności prawnych podlega natomiast stopniowaniu (brak, ograniczona, pełna) w zależności od wieku i ewentualnego ubezwłasnowolnienia."
   },
   {
     "id": "r16_004",
     "chapter": 16,
-    "question": "Tak zwane „ułomne osoby prawne” (jednostki organizacyjne niebędące osobami prawnymi, którym ustawa przyznaje zdolność prawną):",
+    "question": "Tak zwane „ułomne osoby prawne” (jednostki organizacyjne niebędące osobami prawnymi, którym ustawa przyznaje zdolność prawną — art. 33¹ KC):",
     "options": [
-      {"key": "A", "text": "mogą we własnym imieniu nabywać prawa, zaciągać zobowiązania, pozywać i być pozywane,"},
-      {"key": "B", "text": "obejmują w prawie polskim m.in. handlowe spółki osobowe (np. spółkę jawną) oraz wspólnoty mieszkaniowe,"},
-      {"key": "C", "text": "są tożsame z osobami fizycznymi ubezwłasnowolnionymi częściowo,"},
-      {"key": "D", "text": "stanowią trzecią kategorię podmiotów stosunków cywilnoprawnych obok osób fizycznych i osób prawnych."}
+      {"key": "A", "text": "są tożsame z osobami fizycznymi ubezwłasnowolnionymi częściowo,"},
+      {"key": "B", "text": "nie mogą we własnym imieniu nabywać praw, zaciągać zobowiązań ani pozywać przed sądem,"},
+      {"key": "C", "text": "obejmują wyłącznie Skarb Państwa oraz spółki akcyjne i spółki z ograniczoną odpowiedzialnością,"},
+      {"key": "D", "text": "stanowią trzecią kategorię podmiotów stosunków cywilnoprawnych (obok osób fizycznych i osób prawnych), mogą we własnym imieniu nabywać prawa, zaciągać zobowiązania, pozywać i być pozywane, a zalicza się do nich m.in. handlowe spółki osobowe (np. spółkę jawną) oraz wspólnoty mieszkaniowe."}
     ],
-    "correct": ["A", "B", "D"],
-    "explanation": "Art. 33¹ Kodeksu cywilnego wyróżnia tzw. ułomne osoby prawne (np. spółka jawna, partnerska, komandytowa, wspólnota mieszkaniowa). Nie mają one nic wspólnego z ubezwłasnowolnieniem osób fizycznych."
+    "correct": ["D"],
+    "explanation": "Art. 33¹ KC wyróżnia jednostki organizacyjne niebędące osobami prawnymi, którym ustawa przyznaje zdolność prawną (tzw. ułomne osoby prawne, np. spółki osobowe prawa handlowego, wspólnoty mieszkaniowe). Skarb Państwa i spółki kapitałowe są osobami prawnymi, a ubezwłasnowolnienie dotyczy wyłącznie osób fizycznych."
   },
   {
     "id": "r16_005",
     "chapter": 16,
-    "question": "Do podstawowych elementów i przesłanek stosunku prawnego omawianych w prawoznawstwie należą:",
+    "question": "Który zestaw prawidłowo wymienia podstawowe elementy struktury stosunku prawnego oraz przesłanki jego aktualizacji?",
     "options": [
-      {"key": "A", "text": "podmioty stosunku prawnego (co najmniej dwie strony),"},
-      {"key": "B", "text": "przedmiot stosunku prawnego (określone zachowanie się podmiotów, a w szerszym ujęciu także rzeczy lub inne dobra, których to zachowanie dotyczy),"},
-      {"key": "C", "text": "treść stosunku prawnego (skorelowane uprawnienia i obowiązki stron),"},
-      {"key": "D", "text": "podstawa normatywna (obowiązująca norma prawna) oraz fakt prawny powodujący aktualizację tego stosunku."}
+      {"key": "A", "text": "Podmioty (co najmniej dwie strony), przedmiot (określone zachowanie podmiotów, a w szerszym ujęciu także rzeczy lub inne dobra, których ono dotyczy) oraz treść (skorelowane uprawnienia i obowiązki), a jako przesłanki aktualizacji — obowiązująca norma prawna i fakt prawny."},
+      {"key": "B", "text": "Wyłącznie podmiot uprawniony oraz tekst Dziennika Ustaw, bez potrzeby istnienia obowiązku drugiej strony ani faktu prawnego."},
+      {"key": "C", "text": "Wyłącznie rzecz materialna (ruchomość lub nieruchomość), ponieważ stosunki prawne nie mogą dotyczyć świadczenia usług ani dóbr niematerialnych."},
+      {"key": "D", "text": "Wyłącznie oświadczenie woli organu podatkowego oraz wpis do Krajowego Rejestru Sądowego."}
     ],
-    "correct": ["A", "B", "C", "D"],
-    "explanation": "Strukturę stosunku prawnego tworzą jego podmioty, przedmiot oraz treść (uprawnienia i obowiązki), a do jego powstania (aktualizacji) konieczna jest obowiązująca norma prawna i zaistnienie faktu prawnego z jej hipotezy."
+    "correct": ["A"],
+    "explanation": "Strukturę stosunku prawnego tworzą jego podmioty, przedmiot oraz treść (uprawnienia i obowiązki), a do jego powstania (aktualizacji) konieczna jest obowiązująca norma prawna i zaistnienie faktu prawnego przewidzianego w jej hipotezie."
   },
   {
     "id": "r16_006",
     "chapter": 16,
-    "question": "W odniesieniu do aktualizacji stosunku prawnego prawdą jest, że:",
+    "question": "W odniesieniu do aktualizacji, zmiany i ustania stosunku prawnego prawdą jest, że:",
     "options": [
-      {"key": "A", "text": "Samo obowiązywanie normy generalnej i abstrakcyjnej nie wystarcza do powstania konkretnego stosunku prawnego — aktualizuje się on dopiero wraz z zajściem określonego faktu prawnego przewidzianego w hipotezie normy."},
-      {"key": "B", "text": "Konkretny stosunek sprzedaży między dwoma obywatelami powstaje automatycznie z chwilą ogłoszenia Kodeksu cywilnego, jeszcze przed zawarciem umowy."},
-      {"key": "C", "text": "Fakty prawne mogą wywoływać nie tylko powstanie stosunku prawnego, ale także jego zmianę (modyfikację) lub ustanie (wygaśnięcie)."},
-      {"key": "D", "text": "Raz powstały stosunek prawny nigdy nie może ulec zmianie ani wygasnąć."}
+      {"key": "A", "text": "Konkretny stosunek sprzedaży między dwoma obywatelami powstaje automatycznie z chwilą ogłoszenia Kodeksu cywilnego, jeszcze przed zawarciem umowy."},
+      {"key": "B", "text": "Samo obowiązywanie normy generalnej i abstrakcyjnej nie wystarcza do powstania konkretnego stosunku prawnego — aktualizuje się on dopiero wraz z zajściem określonego faktu prawnego z hipotezy normy, a kolejne fakty prawne mogą wywoływać jego zmianę lub ustanie."},
+      {"key": "C", "text": "Raz powstały stosunek prawny nigdy nie może ulec zmianie ani wygasnąć, nawet po wykonaniu zobowiązania lub śmierci strony."},
+      {"key": "D", "text": "Fakty prawne mogą wywoływać wyłącznie powstanie stosunku prawnego, natomiast nigdy jego modyfikację ani wygaśnięcie."}
     ],
-    "correct": ["A", "C"],
-    "explanation": "Aktualizacja stosunku prawnego następuje dopiero w momencie zaistnienia faktu prawnego z hipotezy normy (np. zawarcia umowy, wyrządzenia szkody). Kolejne fakty prawne (np. aneks, wykonanie zobowiązania, przedawnienie, śmierć) mogą stosunek zmienić lub zakończyć."
+    "correct": ["B"],
+    "explanation": "Aktualizacja stosunku prawnego następuje dopiero w momencie zaistnienia faktu prawnego przewidzianego w hipotezie normy (np. zawarcia umowy, wyrządzenia szkody). Kolejne fakty prawne (np. aneks, wykonanie zobowiązania, przedawnienie, śmierć) mogą stosunek zmienić lub zakończyć."
   },
   {
     "id": "r16_007",
     "chapter": 16,
-    "question": "W ramach klasyfikacji zachowań ludzkich (jako kategorii faktów prawnych) prawdą jest, że:",
+    "question": "W ramach klasyfikacji zachowań ludzkich jako kategorii faktów prawnych prawdą jest, że:",
     "options": [
-      {"key": "A", "text": "Zachowania dzielą się na czyny (faktyczne zachowania psychofizyczne: zgodne z prawem oraz niezgodne z prawem — delikty, przestępstwa) oraz czynności konwencjonalne (czynności prawne, akty stosowania prawa, akty stanowienia prawa)."},
-      {"key": "B", "text": "Czynnością konwencjonalną jest każde zjawisko przyrodnicze, takie jak burza czy powódź."},
-      {"key": "C", "text": "Czyn niedozwolony (np. zniszczenie cudzej rzeczy) stanowi zawsze czynność prawną opartą na zgodnym oświadczeniu woli stron."},
-      {"key": "D", "text": "Dla ważności czynności konwencjonalnej (np. zawarcia małżeństwa lub sporządzenia testamentu) konieczne jest spełnienie określonych przez prawo reguł sensu (m.in. co do formy i kompetencji)."}
+      {"key": "A", "text": "Czynnością konwencjonalną jest każde zjawisko przyrodnicze, takie jak burza, powódź czy upływ czasu."},
+      {"key": "B", "text": "Czyn niedozwolony (np. zniszczenie cudzej rzeczy) stanowi zawsze czynność prawną opartą na zgodnym oświadczeniu woli stron."},
+      {"key": "C", "text": "Zachowania dzielą się na czyny (faktyczne zachowania zgodne z prawem oraz niezgodne z prawem — delikty, przestępstwa) oraz czynności konwencjonalne (czynności prawne, akty stosowania i stanowienia prawa), których ważność wymaga spełnienia określonych przez prawo reguł sensu (m.in. co do formy i kompetencji)."},
+      {"key": "D", "text": "Dla ważności czynności konwencjonalnej (np. zawarcia małżeństwa lub sporządzenia testamentu) nie mają znaczenia reguły formalne ani kompetencje określone przez prawo."}
     ],
-    "correct": ["A", "D"],
-    "explanation": "Zjawiska przyrodnicze to zdarzenia niezależne od woli, a delikt to czyn niezgodny z prawem (nie czynność prawna). Czynności konwencjonalne wymagają zachowania ustanowionych przez prawo reguł dokonywania danej czynności."
+    "correct": ["C"],
+    "explanation": "Zjawiska przyrodnicze i upływ czasu to zdarzenia niezależne od woli człowieka, a delikt to czyn niezgodny z prawem (nie czynność prawna). Czynności konwencjonalne wymagają spełnienia ustanowionych przez prawo reguł sensu (m.in. formy i kompetencji)."
   },
   {
     "id": "r16_008",
@@ -106,15 +106,15 @@
   {
     "id": "r16_009",
     "chapter": 16,
-    "question": "W odniesieniu do braku oraz pełni zdolności do czynności prawnych osoby fizycznej w Polsce (art. 10–14 KC) prawdą jest, że:",
+    "question": "W odniesieniu do braku oraz pełnej zdolności do czynności prawnych osoby fizycznej w Polsce (art. 10–14 KC) prawdą jest, że:",
     "options": [
       {"key": "A", "text": "Pełną zdolność do czynności prawnych nabywa się w Polsce dopiero z chwilą ukończenia 21. roku życia."},
-      {"key": "B", "text": "Brak zdolności do czynności prawnych dotyczy osób poniżej 13. roku życia oraz osób ubezwłasnowolnionych całkowicie; dokonana przez nie czynność prawna jest co do zasady nieważna (z wyjątkiem umów w drobnych bieżących sprawach życia codziennego z chwilą ich wykonania, bez rażącego pokrzywdzenia)."},
-      {"key": "C", "text": "Pełną zdolność do czynności prawnych nabywa się z chwilą uzyskania pełnoletności (ukończenie 18 lat albo zawarcie małżeństwa przez małoletnią kobietę po ukończeniu 16 lat za zezwoleniem sądu opiekuńczego); pełnoletności nie traci się w razie unieważnienia małżeństwa."},
-      {"key": "D", "text": "Osoba ubezwłasnowolniona całkowicie traci zdolność prawną i nie może już być właścicielem rzeczy."}
+      {"key": "B", "text": "Osoba ubezwłasnowolniona całkowicie traci zdolność prawną i nie może już być właścicielem rzeczy."},
+      {"key": "C", "text": "Każda umowa zawarta przez osobę poniżej 13. roku życia — w tym drobny zakup w sprawach bieżących wykonany bez rażącego pokrzywdzenia — jest bezwzględnie nieważna."},
+      {"key": "D", "text": "Brak zdolności do czynności prawnych dotyczy osób poniżej 13. roku życia oraz ubezwłasnowolnionych całkowicie (ich czynności są co do zasady nieważne, z wyjątkiem drobnych bieżących umów z art. 14 § 2 KC), natomiast pełną zdolność do czynności prawnych nabywa się z pełnoletnością (ukończenie 18 lat albo zawarcie małżeństwa przez małoletnią kobietę po ukończeniu 16 lat za zezwoleniem sądu opiekuńczego; unieważnienie małżeństwa nie powoduje utraty pełnoletności)."}
     ],
-    "correct": ["B", "C"],
-    "explanation": "Pełnoletność (i pełną zdolność do czynności prawnych) uzyskuje się w wieku 18 lat lub przez zawarcie małżeństwa za zgodą sądu (kobieta po ukończeniu 16 lat). Ubezwłasnowolnienie całkowite odbiera wyłącznie zdolność do czynności prawnych, nigdy zdolność prawną."
+    "correct": ["D"],
+    "explanation": "Zgodnie z art. 10–14 KC brak zdolności do czynności prawnych dotyczy małoletnich poniżej 13 lat i osób ubezwłasnowolnionych całkowicie (z wyjątkiem z art. 14 § 2 KC dla drobnych bieżących umów), zaś pełnoletność (i pełną zdolność do czynności prawnych) uzyskuje się w wieku 18 lat lub przez zawarcie małżeństwa przez kobietę po ukończeniu 16 lat za zezwoleniem sądu. Ubezwłasnowolnienie nigdy nie odbiera zdolności prawnej."
   },
   {
     "id": "r16_010",
@@ -134,39 +134,39 @@
     "chapter": 16,
     "question": "W odniesieniu do osób prawnych w polskim systemie prawnym (art. 33–38 KC) prawdą jest, że:",
     "options": [
-      {"key": "A", "text": "Osobami prawnymi są Skarb Państwa oraz jednostki organizacyjne, którym przepisy szczególne przyznają osobowość prawną (np. spółki kapitałowe, gminy, powiaty, województwa, fundacje, stowarzyszenia rejestrowe)."},
-      {"key": "B", "text": "Osoba prawna działa przez swoje organy (np. zarząd spółki) w sposób przewidziany w ustawie i opartym na niej statucie."},
-      {"key": "C", "text": "Skarb Państwa nie jest osobą prawną, lecz zwykłą spółką cywilną."},
-      {"key": "D", "text": "Osoba prawna nabywa zdolność prawną i jednocześnie pełną zdolność do czynności prawnych z chwilą jej powstania (najczęściej wpisu do właściwego rejestru), z wyłączeniem praw i obowiązków właściwych wyłącznie osobom fizycznym."}
+      {"key": "A", "text": "Osobami prawnymi są Skarb Państwa oraz jednostki organizacyjne wyposażone w osobowość prawną przez przepisy szczególne (np. spółki kapitałowe, gminy, fundacje); działają one przez swoje organy (art. 38 KC) i z chwilą powstania nabywają zdolność prawną oraz zdolność do czynności prawnych w zakresie odpowiadającym ich naturze."},
+      {"key": "B", "text": "Skarb Państwa nie jest osobą prawną, lecz zwykłą spółką cywilną."},
+      {"key": "C", "text": "Osoba prawna nie może działać przez swoje organy — wszystkie czynności prawne musi wykonywać za nią bezpośrednio sąd rejestrowy."},
+      {"key": "D", "text": "Osoba prawna przez pierwsze 13 lat od wpisu do rejestru nie posiada zdolności do czynności prawnych, analogicznie do małoletniego."}
     ],
-    "correct": ["A", "B", "D"],
-    "explanation": "Art. 33 KC wymienia wprost Skarb Państwa oraz jednostki organizacyjne wyposażone w osobowość prawną przez przepisy szczególne. Osoby prawne działają przez swoje organy (art. 38 KC) i mają zdolność prawną oraz do czynności prawnych w zakresie odpowiadającym ich naturze."
+    "correct": ["A"],
+    "explanation": "Art. 33 KC wymienia Skarb Państwa oraz jednostki organizacyjne wyposażone w osobowość prawną przez przepisy szczególne. Osoba prawna działa przez swoje organy (art. 38 KC) i z chwilą powstania (zwykle wpisu do rejestru) uzyskuje zdolność prawną oraz zdolność do czynności prawnych, z wyłączeniem praw i obowiązków właściwych wyłącznie osobom fizycznym."
   },
   {
     "id": "r16_012",
     "chapter": 16,
-    "question": "Porównując różne rodzaje zdolności podmiotów w prawie polskim, należy stwierdzić, że:",
+    "question": "Porównując różne rodzaje zdolności i granic wiekowych podmiotów w prawie polskim, należy stwierdzić, że:",
     "options": [
-      {"key": "A", "text": "Zdolność prawną posiada każdy człowiek od urodzenia do śmierci, natomiast zakres zdolności do czynności prawnych zależy m.in. od wieku (uzyskania pełnoletności) oraz ewentualnego ubezwłasnowolnienia."},
-      {"key": "B", "text": "W prawie cywilnym małoletni poniżej 13. roku życia nie ponosi odpowiedzialności na zasadzie winy za wyrządzoną szkodę (art. 426 KC), natomiast w prawie karnym zasadniczą granicą wieku odpowiedzialności jest ukończenie 17 lat (z ustawowymi wyjątkami dotyczącymi najcięższych przestępstw)."},
-      {"key": "C", "text": "Osoba prawna może zostać skazana przez sąd karny na karę dożywotniego pozbawienia wolności."},
-      {"key": "D", "text": "Niemowlę nie może odziedziczyć nieruchomości, ponieważ nie posiada zdolności prawnej."}
+      {"key": "A", "text": "Osoba prawna może zostać skazana przez sąd karny na karę dożywotniego pozbawienia wolności."},
+      {"key": "B", "text": "Niemowlę nie może odziedziczyć nieruchomości, ponieważ nie posiada zdolności prawnej."},
+      {"key": "C", "text": "Małoletni poniżej 13. roku życia ponosi pełną odpowiedzialność deliktową na zasadzie winy za wyrządzoną szkodę, natomiast odpowiedzialność karną ponosi się od ukończenia 13 lat."},
+      {"key": "D", "text": "Każdy człowiek ma zdolność prawną od urodzenia do śmierci, w prawie cywilnym małoletni poniżej 13. roku życia nie ponosi odpowiedzialności na zasadzie winy za wyrządzoną szkodę (art. 426 KC), a w prawie karnym zasadniczą granicą wieku odpowiedzialności jest ukończenie 17 lat (z ustawowymi wyjątkami dla najcięższych przestępstw)."}
     ],
-    "correct": ["A", "B"],
-    "explanation": "Niemowlę ma zdolność prawną od chwili urodzenia i może dziedziczyć (choć zarząd jego majątkiem sprawują rodzice/przedstawiciele ustawowi). Osoba prawna nie może oczywiście odbywać kary pozbawienia wolności (odpowiedzialność podmiotów zbiorowych ma inny, głównie majątkowy charakter)."
+    "correct": ["D"],
+    "explanation": "Niemowlę posiada zdolność prawną od urodzenia i może dziedziczyć (zarząd jego majątkiem sprawują przedstawiciele ustawowi), osoba prawna nie może odbywać kary pozbawienia wolności, małoletni do lat 13 nie odpowiada deliktowo na zasadzie winy (art. 426 KC), a w prawie karnym zasadnicza granica wieku odpowiedzialności wynosi 17 lat (art. 10 KK)."
   },
   {
     "id": "r16_013",
     "chapter": 16,
-    "question": "W treści stosunku prawnego teoria prawa wyróżnia następujące podstawowe rodzaje uprawnień (modalności prawnych):",
+    "question": "Które ze stwierdzeń prawidłowo charakteryzuje podstawowe rodzaje uprawnień (modalności prawnych) w treści stosunku prawnego?",
     "options": [
-      {"key": "A", "text": "roszczenie — uprawnienie, któremu odpowiada skonkretyzowany obowiązek określonego zachowania innego podmiotu (np. zapłaty ceny),"},
-      {"key": "B", "text": "wolność prawnie chronioną — sferę zachowań dozwolonych uprawnionemu, powiązaną z zakazem ingerencji ze strony innych podmiotów (np. wolność słowa lub wyznania),"},
-      {"key": "C", "text": "uprawnienie kształtujące — możność jednostronnego wywołania skutku prawnego (powstania, zmiany lub ustania stosunku prawnego) własnym oświadczeniem woli (np. wypowiedzenie lub odstąpienie od umowy),"},
-      {"key": "D", "text": "kompetencję (upoważnienie) — możność dokonania ważnej czynności konwencjonalnej, której skutkom inne podmioty mają obowiązek się podporządkować."}
+      {"key": "A", "text": "Roszczenie oznacza możność jednostronnego rozwiązania umowy oświadczeniem woli, bez istnienia skorelowanego obowiązku drugiej strony."},
+      {"key": "B", "text": "Uprawnienie kształtujące to sfera zachowań dozwolonych (np. wolność słowa), której odpowiada wyłącznie powszechny zakaz ingerencji innych podmiotów."},
+      {"key": "C", "text": "Roszczeniu odpowiada skonkretyzowany obowiązek innego podmiotu, wolność prawnie chroniona to sfera dozwolonych zachowań powiązana z zakazem ingerencji, uprawnienie kształtujące pozwala jednostronnym oświadczeniem woli wywołać skutek prawny (np. wypowiedzenie umowy), a kompetencja to upoważnienie do dokonania ważnej czynności konwencjonalnej."},
+      {"key": "D", "text": "Kompetencja oznacza wyłącznie cywilnoprawne uprawnienie sprzedawcy do żądania zapłaty ceny."}
     ],
-    "correct": ["A", "B", "C", "D"],
-    "explanation": "Wszystkie cztery kategorie (roszczenie, wolność prawnie chroniona, uprawnienie kształtujące oraz kompetencja) są klasycznymi postaciami uprawnień analizowanymi w teorii stosunku prawnego."
+    "correct": ["C"],
+    "explanation": "W teorii stosunku prawnego wyróżnia się cztery główne rodzaje uprawnień: roszczenie (ze skonkretyzowanym obowiązkiem drugiej strony), wolność prawnie chronioną (z zakazem ingerencji), uprawnienie kształtujące (jednostronne wywołanie skutku prawnego) oraz kompetencję (możność dokonania ważnej czynności konwencjonalnej)."
   },
   {
     "id": "r16_014",
@@ -186,26 +186,26 @@
     "chapter": 16,
     "question": "Porównując stosunki cywilnoprawne, administracyjnoprawne i karnoprawne, należy stwierdzić, że:",
     "options": [
-      {"key": "A", "text": "Stosunek cywilnoprawny cechuje się co do zasady równorzędnością (autonomią woli) stron oraz brakiem władczego podporządkowania jednej strony drugiej."},
-      {"key": "B", "text": "W stosunku administracyjnoprawnym obie strony są całkowicie równorzędne i ustalają wysokość podatków w drodze dobrowolnej umowy."},
-      {"key": "C", "text": "Stosunek administracyjnoprawny opiera się na nierównorzędności — jedną stroną jest organ władzy publicznej władczo i jednostronnie kształtujący sytuację prawną obywatela (np. w drodze decyzji administracyjnej)."},
-      {"key": "D", "text": "Stosunek karnoprawny powstaje wyłącznie na podstawie dobrowolnej umowy zawartej między sprawcą a pokrzywdzonym, bez udziału państwa."}
+      {"key": "A", "text": "W stosunku administracyjnoprawnym obie strony są całkowicie równorzędne i ustalają wysokość podatków w drodze dobrowolnej umowy."},
+      {"key": "B", "text": "Stosunek cywilnoprawny cechuje się co do zasady równorzędnością i autonomią woli stron, natomiast stosunki administracyjnoprawne i karnoprawne należą do sfery prawa publicznego i cechują się nierównorzędnością (władczą pozycją organu państwa wobec jednostki)."},
+      {"key": "C", "text": "Stosunek karnoprawny powstaje wyłącznie na podstawie dobrowolnej umowy zawartej między sprawcą a pokrzywdzonym, bez udziału organów państwa."},
+      {"key": "D", "text": "Stosunek cywilnoprawny opiera się zawsze na władczym podporządkowaniu kupującego sprzedawcy w drodze decyzji administracyjnej."}
     ],
-    "correct": ["A", "C"],
-    "explanation": "Równorzędność cechuje stosunki cywilnoprawne, natomiast stosunki administracyjnoprawne i karnoprawne należą do sfery prawa publicznego i cechują się władczą pozycją państwa (organu władzy publicznej) wobec jednostki."
+    "correct": ["B"],
+    "explanation": "Równorzędność i brak władczego podporządkowania cechują stosunki cywilnoprawne, natomiast stosunki administracyjnoprawne (np. kształtowane decyzją administracyjną) i karnoprawne należą do prawa publicznego i opierają się na władczej pozycji państwa wobec jednostki."
   },
   {
     "id": "r16_016",
     "chapter": 16,
-    "question": "W odniesieniu do podziału stosunków prawnych na jednostronnie zindywidualizowane (bezwzględne) i dwustronnie zindywidualizowane (względne) prawdą jest, że:",
+    "question": "W odniesieniu do podziału stosunków prawnych na bezwzględne (jednostronnie zindywidualizowane) i względne (dwustronnie zindywidualizowane) prawdą jest, że:",
     "options": [
       {"key": "A", "text": "Stosunek najmu mieszkania jest stosunkiem jednostronnie zindywidualizowanym, ponieważ obowiązek płacenia czynszu obciąża wszystkich obywateli."},
-      {"key": "B", "text": "W stosunku jednostronnie zindywidualizowanym (bezwzględnym, skutecznym erga omnes — np. własność lub ochrona dóbr osobistych) skonkretyzowany jest wyłącznie podmiot uprawniony, podczas gdy obowiązek nieingerencji spoczywa na wszystkich pozostałych podmiotach."},
-      {"key": "C", "text": "Prawo własności jest klasycznym przykładem stosunku dwustronnie zindywidualizowanego, skutecznego wyłącznie wobec jednej osoby."},
-      {"key": "D", "text": "W stosunku dwustronnie zindywidualizowanym (względnym, skutecznym inter partes — np. z umowy pożyczki lub sprzedaży) dokładnie określone są obie strony: uprawniony i zobowiązany."}
+      {"key": "B", "text": "Prawo własności jest klasycznym przykładem stosunku dwustronnie zindywidualizowanego, skutecznego wyłącznie wobec jednej osoby."},
+      {"key": "C", "text": "W stosunku względnym (inter partes) skonkretyzowany jest wyłącznie podmiot uprawniony, a zobowiązani są wszyscy pozostali ludzie."},
+      {"key": "D", "text": "W stosunku bezwzględnym (jednostronnie zindywidualizowanym, skutecznym erga omnes — np. własność lub ochrona dóbr osobistych) skonkretyzowany jest wyłącznie podmiot uprawniony (obowiązek nieingerencji obciąża wszystkich pozostałych), natomiast w stosunku względnym (dwustronnie zindywidualizowanym, skutecznym inter partes — np. z umowy pożyczki lub sprzedaży) dokładnie określone są obie strony."}
     ],
-    "correct": ["B", "D"],
-    "explanation": "Stosunki bezwzględne (erga omnes, jednostronnie zindywidualizowane, np. własność) chronią uprawnionego wobec wszystkich innych podmiotów, natomiast stosunki względne (inter partes, dwustronnie zindywidualizowane, np. najem, sprzedaż) wiążą konkretne strony."
+    "correct": ["D"],
+    "explanation": "Stosunki bezwzględne (erga omnes, jednostronnie zindywidualizowane, np. własność) chronią uprawnionego wobec wszystkich innych podmiotów, natomiast stosunki względne (inter partes, dwustronnie zindywidualizowane, np. najem, sprzedaż, pożyczka) wiążą dokładnie określone strony."
   },
   {
     "id": "r16_017",
@@ -225,13 +225,13 @@
     "chapter": 16,
     "question": "Porównując stosunki zobowiązaniowe i stosunki prawnorzeczowe w prawie cywilnym, należy stwierdzić, że:",
     "options": [
-      {"key": "A", "text": "Stosunki zobowiązaniowe mają charakter względny (inter partes) i wiążą konkretnego wierzyciela z dłużnikiem, a w zakresie umów (np. sprzedaży, zlecenia, najmu) opierają się na zasadzie swobody umów (art. 353¹ KC)."},
+      {"key": "A", "text": "Stosunki zobowiązaniowe mają charakter względny (inter partes) i w zakresie umów opierają się na zasadzie swobody umów (art. 353¹ KC), natomiast stosunki prawnorzeczowe (np. własność, użytkowanie wieczyste, służebność, hipoteka) mają charakter bezwzględny (erga omnes), a katalog praw rzeczowych jest ustawowo zamknięty (numerus clausus)."},
       {"key": "B", "text": "Katalog praw rzeczowych jest w Polsce całkowicie otwarty — strony mogą umową dowolnie tworzyć nowe, nieznane ustawie typy praw rzeczowych skutecznych erga omnes."},
-      {"key": "C", "text": "Stosunki prawnorzeczowe (dotyczące m.in. własności, użytkowania wieczystego, służebności, hipoteki) mają charakter bezwzględny (erga omnes), a katalog praw rzeczowych jest ustawowo zamknięty (numerus clausus)."},
-      {"key": "D", "text": "Stosunki zobowiązaniowe mogą powstawać wyłącznie na skutek popełnienia przestępstwa."}
+      {"key": "C", "text": "Stosunki zobowiązaniowe mogą powstawać wyłącznie na skutek popełnienia przestępstwa i nigdy nie wynikają z umów."},
+      {"key": "D", "text": "Stosunki prawnorzeczowe są skuteczne wyłącznie między dwiema stronami umowy (inter partes), natomiast stosunki zobowiązaniowe zawsze wiążą wszystkich obywateli (erga omnes)."}
     ],
-    "correct": ["A", "C"],
-    "explanation": "Prawo zobowiązań opiera się na swobodzie umów i skuteczności względnej (inter partes), natomiast prawo rzeczowe cechuje się skutecznością bezwzględną (erga omnes) oraz zasadą zamkniętego katalogu praw rzeczowych (numerus clausus)."
+    "correct": ["A"],
+    "explanation": "Prawo zobowiązań cechuje się skutecznością względną (inter partes) i zasadą swobody umów (art. 353¹ KC), natomiast prawo rzeczowe opiera się na skuteczności bezwzględnej (erga omnes) oraz zasadzie zamkniętego katalogu praw rzeczowych (numerus clausus)."
   },
   {
     "id": "r16_019",
@@ -249,14 +249,14 @@
   {
     "id": "r16_020",
     "chapter": 16,
-    "question": "W odniesieniu do szczególnych kategorii faktów prawnych oraz aktów kształtujących stosunki prawne prawdą jest, że:",
+    "question": "W odniesieniu do szczególnych kategorii faktów prawnych kształtujących stosunki prawne prawdą jest, że:",
     "options": [
-      {"key": "A", "text": "Akty stosowania prawa o charakterze konstytutywnym (np. wyrok rozwodowy) tworzą, zmieniają lub znoszą stosunek prawny, natomiast akty deklaratoryjne (np. postanowienie o stwierdzeniu nabycia spadku) jedynie potwierdzają stan prawny istniejący już wcześniej z mocy prawa."},
-      {"key": "B", "text": "Do faktów prawnych zalicza się także czyny zgodne z prawem niebędące czynnościami prawnymi (np. stworzenie utworu lub znalezienie rzeczy), z którymi ustawa wiąże skutki prawne niezależnie od zamiaru wywołania tych skutków."},
-      {"key": "C", "text": "Wyjątkowo faktem prawnym bezpośrednio powodującym powstanie, zmianę lub ustanie stosunku prawnego może być sam akt stanowienia prawa (np. ustawa dokonująca uwłaszczenia z mocy prawa)."},
-      {"key": "D", "text": "Skutek prawny może wynikać wyłącznie z pojedynczego, odosobnionego faktu prawnego — prawo nie zna złożonych stanów faktycznych wymagających łącznego spełnienia kilku przesłanek (np. zasiedzenia wymagającego posiadania samoistnego i upływu czasu)."}
+      {"key": "A", "text": "Wyrok rozwodowy jest aktem wyłącznie deklaratoryjnym (potwierdzającym wcześniej istniejący stan prawny), a postanowienie o stwierdzeniu nabycia spadku — aktem konstytutywnym."},
+      {"key": "B", "text": "Skutek prawny może wynikać wyłącznie z pojedynczego, odosobnionego faktu prawnego — prawo nie zna złożonych stanów faktycznych (takich jak zasiedzenie)."},
+      {"key": "C", "text": "Akty konstytutywne (np. wyrok rozwodowy) tworzą, zmieniają lub znoszą stosunek prawny, a deklaratoryjne (np. stwierdzenie nabycia spadku) potwierdzają stan już istniejący; ponadto skutki prawne wywołują też czyny zgodne z prawem niebędące czynnościami prawnymi (np. stworzenie utworu), złożone stany faktyczne (np. zasiedzenie) i wyjątkowo sam akt stanowienia prawa (np. ustawa uwłaszczeniowa)."},
+      {"key": "D", "text": "Stworzenie utworu ani znalezienie rzeczy nie może nigdy wywołać skutków prawnych, ponieważ nie jest oświadczeniem woli zmierzającym do zawarcia umowy."}
     ],
-    "correct": ["A", "B", "C"],
-    "explanation": "Oprócz typowych zdarzeń, czynności prawnych i deliktów w prawie wyróżnia się m.in. konstytutywne i deklaratoryjne akty stosowania prawa, czyny zgodne z prawem niebędące czynnościami prawnymi, bezpośrednie skutki aktów stanowienia prawa oraz złożone stany faktyczne (np. zasiedzenie)."
+    "correct": ["C"],
+    "explanation": "Oprócz typowych zdarzeń, czynności prawnych i deliktów stosunki prawne kształtują m.in. konstytutywne akty stosowania prawa (odróżniane od deklaratoryjnych, jedynie potwierdzających istniejący stan), czyny zgodne z prawem niebędące czynnościami prawnymi (stworzenie utworu, znalezienie rzeczy), złożone stany faktyczne (np. zasiedzenie) oraz wyjątkowo bezpośrednio akt stanowienia prawa."
   }
 ]

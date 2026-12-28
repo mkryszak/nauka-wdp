@@ -2,74 +2,74 @@
   {
     "id": "r08_001",
     "chapter": 8,
-    "question": "Cechy generalności i abstrakcyjności normy prawnej oznaczają, że:",
+    "question": "Które z poniższych stwierdzeń prawidłowo charakteryzuje cechy generalności i abstrakcyjności normy prawnej?",
     "options": [
-      {"key": "A", "text": "Norma generalna wskazuje adresata za pomocą cech rodzajowych (klasy podmiotów), a nie imiennie."},
-      {"key": "B", "text": "Norma abstrakcyjna określa zachowanie jako wzorzec powtarzalny, który nie wyczerpuje się w jednorazowym zastosowaniu."},
-      {"key": "C", "text": "Norma skierowana do „Prezydenta Rzeczypospolitej Polskiej” jest zawsze normą indywidualną, ponieważ w danej chwili urząd pełni jedna osoba."},
-      {"key": "D", "text": "Wyrok sądowy lub decyzja administracyjna zawierają co do zasady normy indywidualne i konkretne."}
+      {"key": "A", "text": "Norma skierowana do „Prezydenta Rzeczypospolitej Polskiej” jest zawsze normą indywidualną, ponieważ w danej chwili urząd pełni tylko jedna osoba fizyczna."},
+      {"key": "B", "text": "Norma abstrakcyjna określa jednorazowe, skonkretyzowane zachowanie, które wyczerpuje się po pojedynczym wykonaniu."},
+      {"key": "C", "text": "Wyrok sądowy zasądzający określoną kwotę od oznaczonego pozwanego zawiera co do zasady normę generalną i abstrakcyjną."},
+      {"key": "D", "text": "Norma generalna wskazuje adresata za pomocą cech rodzajowych (w tym nazwy urzędu, np. „Prezydent RP”), a norma abstrakcyjna określa powtarzalny wzorzec zachowania; natomiast wyrok sądowy lub decyzja administracyjna zawierają co do zasady normy indywidualne i konkretne."}
     ],
-    "correct": ["A", "B", "D"],
-    "explanation": "W prawoznawstwie norma określająca adresata przez nazwę urzędu/funkcji (np. „Prezydent RP”, „Rzecznik Praw Obywatelskich”) jest uznawana za normę generalną (określenie rodzajowe, niezależne od konkretnej osoby fizycznej), mimo że w danym momencie funkcję pełni jedna osoba."
+    "correct": ["D"],
+    "explanation": "W prawoznawstwie norma określająca adresata przez nazwę urzędu lub funkcji (np. „Prezydent RP”, „Rzecznik Praw Obywatelskich”) jest normą generalną (określenie rodzajowe, niezależne od konkretnej osoby fizycznej). Abstrakcyjność oznacza powtarzalny wzorzec zachowania, a wyroki i decyzje wyrażają z zasady normy indywidualne i konkretne."
   },
   {
     "id": "r08_002",
     "chapter": 8,
-    "question": "W trójelementowej koncepcji budowy normy prawnej (hipoteza – dyspozycja – sankcja):",
+    "question": "Które z poniższych stwierdzeń prawidłowo opisuje trójelementową koncepcję budowy normy prawnej (hipoteza – dyspozycja – sankcja)?",
     "options": [
-      {"key": "A", "text": "Hipoteza określa adresata normy oraz okoliczności, w jakich norma znajduje zastosowanie."},
-      {"key": "B", "text": "Dyspozycja wyznacza treść nakazanego, zakazanego lub dozwolonego zachowania adresata."},
-      {"key": "C", "text": "Sankcja wskazuje ujemne konsekwencje przewidziane w razie naruszenia dyspozycji."},
-      {"key": "D", "text": "Wszystkie trzy elementy muszą być zawsze zapisane w jednym zdaniu tego samego artykułu ustawy."}
+      {"key": "A", "text": "Hipoteza określa adresata i okoliczności zastosowania normy, dyspozycja wyznacza nakazane, zakazane lub dozwolone zachowanie, a sankcja wskazuje ujemne konsekwencje naruszenia dyspozycji — przy czym elementy te rzadko mieszczą się w jednym przepisie i zwykle rekonstruuje się je z wielu przepisów."},
+      {"key": "B", "text": "Wszystkie trzy elementy normy (hipoteza, dyspozycja i sankcja) muszą być pod rygorem nieważności zapisane w jednym zdaniu tego samego artykułu ustawy."},
+      {"key": "C", "text": "Hipoteza określa wyłącznie wymiar kary za naruszenie przepisu, natomiast dyspozycja wskazuje okoliczności zastosowania normy."},
+      {"key": "D", "text": "Sankcja wyznacza adresata pierwotnego oraz dozwolone zachowanie, jakie powinien on podjąć w typowych okolicznościach."}
     ],
-    "correct": ["A", "B", "C"],
-    "explanation": "Jedna norma prawna (wraz z hipotezą, dyspozycją i sankcją) niezwykle rzadko mieści się w jednym przepisie — najczęściej rekonstruuje się ją z wielu przepisów rozsianych w różnych miejscach tego samego lub nawet kilku aktów normatywnych."
+    "correct": ["A"],
+    "explanation": "W trójelementowej budowie normy prawnej hipoteza określa adresata i okoliczności zastosowania, dyspozycja — treść nakazanego, zakazanego lub dozwolonego zachowania, a sankcja — ujemne następstwa naruszenia dyspozycji. Jedna pełna norma niezwykle rzadko mieści się w pojedynczym przepisie."
   },
   {
     "id": "r08_003",
     "chapter": 8,
-    "question": "W koncepcji norm sprzężonych (Jerzego Landego):",
+    "question": "Na czym polega koncepcja norm sprzężonych sformułowana przez Jerzego Landego?",
     "options": [
-      {"key": "A", "text": "Wyodrębnia się dwie odrębne, lecz powiązane ze sobą normy: normę sankcjonowaną i normę sankcjonującą."},
-      {"key": "B", "text": "Adresatem normy sankcjonowanej jest podmiot (np. obywatel), od którego wymaga się określonego zachowania."},
-      {"key": "C", "text": "Adresatem normy sankcjonującej jest co do zasady organ władzy publicznej uprawniony i zobowiązany do wymierzenia sankcji w razie naruszenia normy sankcjonowanej."},
-      {"key": "D", "text": "Każda z norm sprzężonych ma budowę dwuelementową (hipoteza i dyspozycja)."}
+      {"key": "A", "text": "Na uznaniu, że każda norma prawna składa się wyłącznie z jednego elementu, bez wyodrębniania hipotezy i dyspozycji."},
+      {"key": "B", "text": "Na założeniu, że zarówno norma sankcjonowana, jak i norma sankcjonująca skierowane są wyłącznie do zwykłego obywatela, nigdy do organu władzy publicznej."},
+      {"key": "C", "text": "Na wyodrębnieniu dwóch powiązanych ze sobą norm o budowie dwuelementowej (hipoteza i dyspozycja): normy sankcjonowanej (skierowanej do adresata pierwotnego) oraz normy sankcjonującej (skierowanej co do zasady do organu władzy publicznej, uruchamianej w razie naruszenia normy sankcjonowanej)."},
+      {"key": "D", "text": "Na przyjęciu, że norma sankcjonująca znajduje zastosowanie również wówczas, gdy adresat w pełni i terminowo wykonał normę sankcjonowaną."}
     ],
-    "correct": ["A", "B", "C", "D"],
-    "explanation": "Koncepcja norm sprzężonych rozbija klasyczną normę trójelementową na dwie normy dwuelementowe (H+D): sankcjonowaną (skierowaną do adresata pierwotnego) oraz sankcjonującą (skierowaną do organu państwa, uruchamianą po naruszeniu pierwszej)."
+    "correct": ["C"],
+    "explanation": "Koncepcja norm sprzężonych J. Landego rozbija klasyczną normę trójelementową na dwie powiązane normy dwuelementowe (H+D): sankcjonowaną (adresat pierwotny) i sankcjonującą (organ państwa, uruchamianą po naruszeniu dyspozycji normy sankcjonowanej)."
   },
   {
     "id": "r08_004",
     "chapter": 8,
-    "question": "Do podstawowych rodzajów sankcji prawnych wyróżnianych w podręczniku należą:",
+    "question": "Jakie trzy zasadnicze rodzaje sankcji prawnych wyróżnia się w prawoznawstwie?",
     "options": [
-      {"key": "A", "text": "sankcja karna (represyjna) — polegająca na wyrządzeniu sprawcy określonej dolegliwości,"},
-      {"key": "B", "text": "sankcja egzekucyjna — zmierzająca do przymusowego doprowadzenia do stanu zgodnego z prawem (wykonania obowiązku),"},
-      {"key": "C", "text": "sankcja nieważności (bezskuteczności) — polegająca na pozbawieniu czynności konwencjonalnej zamierzonych skutków prawnych,"},
-      {"key": "D", "text": "sankcja wyrzutów sumienia — jako główna sankcja prawa administracyjnego."}
+      {"key": "A", "text": "Sankcję moralną (wyrzuty sumienia), sankcję obyczajową (bojkot towarzyski) oraz sankcję religijną."},
+      {"key": "B", "text": "Sankcję karną (represyjną), sankcję egzekucyjną oraz sankcję nieważności (bezskuteczności)."},
+      {"key": "C", "text": "Wyłącznie sankcję kary pozbawienia wolności, sankcję grzywny oraz sankcję nagany."},
+      {"key": "D", "text": "Sankcję legislacyjną, sankcję interpretacyjną oraz sankcję doktrynalną."}
     ],
-    "correct": ["A", "B", "C"],
-    "explanation": "Wyróżnia się trzy zasadnicze typy sankcji prawnych: karną (represyjną), egzekucyjną oraz nieważności (bezskuteczności). Wyrzuty sumienia to wewnętrzna sankcja moralna, a nie sankcja prawna."
+    "correct": ["B"],
+    "explanation": "W prawoznawstwie wyróżnia się trzy podstawowe typy sankcji prawnych: karną (represyjną — wyrządzenie dolegliwości), egzekucyjną (przymusowe wykonanie obowiązku) oraz nieważności/bezskuteczności (pozbawienie czynności konwencjonalnej zamierzonych skutków prawnych). Wyrzuty sumienia to wewnętrzna sankcja moralna."
   },
   {
     "id": "r08_005",
     "chapter": 8,
-    "question": "Które z poniższych stwierdzeń prawidłowo opisują pojęcie normy postępowania i normy prawnej?",
+    "question": "Które z poniższych stwierdzeń prawidłowo opisuje pojęcie normy postępowania i normy prawnej?",
     "options": [
-      {"key": "A", "text": "Norma postępowania to wypowiedź dyrektywalna wyznaczająca określonemu adresatowi w określonych okolicznościach powinność określonego zachowania."},
-      {"key": "B", "text": "Norma prawna jest zawsze tożsama z pojedynczym artykułem lub paragrafem tekstu ustawy."},
-      {"key": "C", "text": "Norma prawna różni się od innych norm społecznych (np. moralnych) przede wszystkim ustanowieniem lub uznaniem przez państwo oraz zabezpieczeniem zinstytucjonalizowanym przymusem państwowym."},
-      {"key": "D", "text": "Normy postępowania opisują wyłącznie prawidłowości przyrodnicze, takie jak prawo grawitacji."}
+      {"key": "A", "text": "Norma prawna jest zawsze tożsama z pojedynczym artykułem lub paragrafem tekstu ustawy."},
+      {"key": "B", "text": "Normy postępowania opisują prawidłowości przyrodnicze (takie jak prawo grawitacji) i podlegają ocenie w kategoriach prawdy i fałszu."},
+      {"key": "C", "text": "Norma prawna nie różni się od normy moralnej ani sposobem ustanowienia, ani charakterem zabezpieczającego ją przymusu."},
+      {"key": "D", "text": "Norma postępowania to wypowiedź dyrektywalna wyznaczająca określonemu adresatowi w określonych okolicznościach powinność zachowania, a norma prawna wyróżnia się wśród norm społecznych ustanowieniem lub uznaniem przez państwo oraz zabezpieczeniem zinstytucjonalizowanym przymusem państwowym."}
     ],
-    "correct": ["A", "C"],
-    "explanation": "Norma postępowania jest regułą powinności (w odróżnieniu od praw przyrody będących zdaniami opisowymi). Normę prawną (regułę postępowania) należy odróżniać od przepisu prawnego (jednostki redakcyjnej tekstu)."
+    "correct": ["D"],
+    "explanation": "Norma postępowania jest regułą powinności (odmienną od opisowych praw przyrody), a normę prawną (regułę postępowania) należy odróżniać od przepisu prawnego (jednostki redakcyjnej). Od innych norm społecznych odróżnia ją ustanowienie lub uznanie przez państwo oraz zabezpieczenie zinstytucjonalizowanym przymusem."
   },
   {
     "id": "r08_006",
     "chapter": 8,
     "question": "Który z poniższych przykładów ilustruje normę indywidualną i konkretną?",
     "options": [
-      {"key": "A", "text": "„Każdy obywatel jest obowiązany do ponoszenia ciężarów i świadczeń publicznych, w tym podatków, określonych w ustawie.”"},
+      {"key": "A", "text": "„Każdy jest obowiązany do ponoszenia ciężarów i świadczeń publicznych, w tym podatków, określonych w ustawie.”"},
       {"key": "B", "text": "„Prezydent Rzeczypospolitej Polskiej zwołuje pierwsze posiedzenie nowo wybranego Sejmu.”"},
       {"key": "C", "text": "„Sąd zasądza od Jana Kowalskiego na rzecz Anny Nowak kwotę 5000 zł z tytułu faktury nr 12/2025 w terminie 14 dni od uprawomocnienia się wyroku.”"},
       {"key": "D", "text": "„Kierujący pojazdem zbliżający się do przejścia dla pieszych jest obowiązany zachować szczególną ostrożność.”"}
@@ -80,15 +80,15 @@
   {
     "id": "r08_007",
     "chapter": 8,
-    "question": "W terminologii prawoznawstwa pojęcia „zakres zastosowania” i „zakres normowania” normy prawnej oznaczają odpowiednio:",
+    "question": "Co oznaczają w terminologii prawoznawstwa pojęcia „zakres zastosowania” i „zakres normowania” normy prawnej?",
     "options": [
-      {"key": "A", "text": "Zakres zastosowania to wyłącznie wysokość kary grzywny przewidzianej za naruszenie przepisu."},
-      {"key": "B", "text": "Zakres zastosowania to klasa możliwych przyszłych sytuacji (okoliczności wraz z cechami adresata), w których norma znajduje zastosowanie — odpowiada on hipotezie normy."},
-      {"key": "C", "text": "Zakres normowania oznacza obszar geograficzny (terytorium), na którym obowiązuje ustawa."},
-      {"key": "D", "text": "Zakres normowania to klasa przyszłych zachowań adresata, które są przez normę nakazane, zakazane albo dozwolone — odpowiada on dyspozycji normy."}
+      {"key": "A", "text": "Zakres zastosowania to klasa możliwych przyszłych sytuacji (okoliczności wraz z cechami adresata), w których norma znajduje zastosowanie (odpowiada hipotezie), natomiast zakres normowania to klasa przyszłych zachowań adresata nakazanych, zakazanych albo dozwolonych przez normę (odpowiada dyspozycji)."},
+      {"key": "B", "text": "Zakres zastosowania oznacza terytorium państwa, na którym obowiązuje ustawa, natomiast zakres normowania — okres jej obowiązywania w czasie."},
+      {"key": "C", "text": "Zakres zastosowania odpowiada sankcji normy (wysokości przewidzianej kary), natomiast zakres normowania odpowiada jej hipotezie."},
+      {"key": "D", "text": "Zakres zastosowania i zakres normowania są pojęciami synonimicznymi, oznaczającymi wyłącznie katalog przepisów zawartych w danej ustawie."}
     ],
-    "correct": ["B", "D"],
-    "explanation": "Zakres zastosowania normy wyznacza jej hipoteza (kto i w jakich okolicznościach), natomiast zakres normowania wyznacza jej dyspozycja (jakie zachowanie jest nakazane, zakazane lub dozwolone)."
+    "correct": ["A"],
+    "explanation": "Zakres zastosowania normy wyznacza jej hipoteza (kto i w jakich okolicznościach), natomiast zakres normowania wyznacza jej dyspozycja (jakie zachowanie jest nakazane, zakazane albo dozwolone)."
   },
   {
     "id": "r08_008",
@@ -106,41 +106,41 @@
   {
     "id": "r08_009",
     "chapter": 8,
-    "question": "W klasyfikacji sposobów wyznaczania zachowania adresata w dyspozycji normy prawnej:",
+    "question": "Które z poniższych stwierdzeń prawidłowo opisuje sposoby wyznaczania zachowania adresata w dyspozycji normy prawnej?",
     "options": [
-      {"key": "A", "text": "Nakaz zobowiązuje adresata do podjęcia określonego działania, natomiast zakaz zobowiązuje do powstrzymania się od określonego działania (zaniechania)."},
-      {"key": "B", "text": "W prawie nie występują dozwolenia, ponieważ każda norma prawna może ustanawiać wyłącznie nakaz albo zakaz."},
-      {"key": "C", "text": "Uprawnienie polega na bezwzględnym przymusie prawnym zobowiązującym uprawnionego do wykonania czynności pod groźbą kary pozbawienia wolności."},
-      {"key": "D", "text": "Dozwolenie (w sensie fakultatywności / dozwolenia dwustronnego) oznacza, że określone zachowanie nie jest ani nakazane, ani zakazane — adresat może je podjąć albo go zaniechać."}
+      {"key": "A", "text": "W prawie nie występują dozwolenia, ponieważ każda norma prawna może ustanawiać wyłącznie nakaz albo zakaz."},
+      {"key": "B", "text": "Uprawnienie polega na bezwzględnym przymusie prawnym zobowiązującym uprawnionego do wykonania czynności pod groźbą kary pozbawienia wolności."},
+      {"key": "C", "text": "Nakaz zobowiązuje adresata do powstrzymania się od określonego działania (zaniechania), natomiast zakaz zobowiązuje do podjęcia określonego czynnego działania."},
+      {"key": "D", "text": "Nakaz zobowiązuje adresata do podjęcia określonego działania, zakaz zobowiązuje do powstrzymania się od działania (zaniechania), a dozwolenie (w sensie fakultatywności / dozwolenia dwustronnego) oznacza, że dane zachowanie nie jest ani nakazane, ani zakazane — adresat może je podjąć albo go zaniechać."}
     ],
-    "correct": ["A", "D"],
-    "explanation": "Dyspozycja może wyznaczać zachowanie poprzez nakaz (obowiązek działania), zakaz (obowiązek zaniechania) albo dozwolenie (możność działania lub zaniechania, obejmującą m.in. wolności, uprawnienia i upoważnienia)."
+    "correct": ["D"],
+    "explanation": "Dyspozycja może wyznaczać zachowanie poprzez nakaz (obowiązek działania), zakaz (obowiązek zaniechania) albo dozwolenie (w sensie dozwolenia dwustronnego / fakultatywności — wolność podjęcia albo zaniechania zachowania)."
   },
   {
     "id": "r08_010",
     "chapter": 8,
-    "question": "Rozróżniając uprawnienie i upoważnienie (kompetencję) w obrębie dozwolonych zachowań adresata normy:",
+    "question": "Czym w prawoznawstwie odróżnia się uprawnienie od upoważnienia (kompetencji)?",
     "options": [
-      {"key": "A", "text": "Uprawnienie wiąże się z korelatywnym obowiązkiem innego podmiotu (np. wierzyciel ma uprawnienie do żądania zapłaty, a dłużnik obowiązek spełnienia świadczenia)."},
-      {"key": "B", "text": "Upoważnienie (kompetencja) przyznaje podmiotowi zdolność do dokonania czynności konwencjonalnej doniosłej prawnie (np. wydania decyzji, uchwalenia ustawy, zawarcia umowy), z której skorzystanie wywołuje skutki prawne (aktualizuje obowiązki adresata podległego kompetencji)."},
-      {"key": "C", "text": "Każda dozwolona czynność faktyczna (np. spacer w parku) stanowi wykonywanie kompetencji prawnej."},
-      {"key": "D", "text": "Upoważnienie (kompetencja) może przysługiwać wyłącznie osobom fizycznym, nigdy organom władzy publicznej."}
+      {"key": "A", "text": "Upoważnienie (kompetencja) może przysługiwać wyłącznie osobom fizycznym, nigdy organom władzy publicznej."},
+      {"key": "B", "text": "Każda dozwolona czynność faktyczna (np. spacer w parku) stanowi wykonywanie kompetencji prawnej."},
+      {"key": "C", "text": "Uprawnienie wiąże się z korelatywnym obowiązkiem innego podmiotu (np. wierzyciel może żądać zapłaty od zobowiązanego dłużnika), natomiast upoważnienie (kompetencja) przyznaje zdolność do dokonania czynności konwencjonalnej doniosłej prawnie (np. wydania decyzji, uchwalenia ustawy, zawarcia umowy), wywołującej skutki prawne."},
+      {"key": "D", "text": "Uprawnienie dotyczy wyłącznie organów państwa w prawie publicznym, natomiast upoważnienie występuje jedynie w prawie karnym."}
     ],
-    "correct": ["A", "B"],
-    "explanation": "Uprawnieniu odpowiada obowiązek innego podmiotu, natomiast upoważnienie (kompetencja) dotyczy dokonywania czynności konwencjonalnych doniosłych prawnie i przysługuje zarówno organom państwa, jak i podmiotom prywatnym. Czynność psychofizyczna (np. spacer) nie jest wykonywaniem kompetencji."
+    "correct": ["C"],
+    "explanation": "Uprawnieniu odpowiada obowiązek innego podmiotu, natomiast upoważnienie (kompetencja) dotyczy dokonywania czynności konwencjonalnych doniosłych prawnie i przysługuje zarówno organom państwa, jak i podmiotom prywatnym. Zwykła czynność psychofizyczna (np. spacer) nie jest wykonywaniem kompetencji."
   },
   {
     "id": "r08_011",
     "chapter": 8,
-    "question": "W podziale na normy merytoryczne oraz normy kompetencyjne (upoważniające):",
+    "question": "Które z poniższych stwierdzeń jest prawdziwe w odniesieniu do podziału na normy merytoryczne i normy kompetencyjne (upoważniające)?",
     "options": [
-      {"key": "A", "text": "Normy merytoryczne bezpośrednio nakazują, zakazują lub dozwalają określone zachowania w stosunkach społecznych."},
-      {"key": "B", "text": "Normy kompetencyjne przyznają określonemu podmiotowi upoważnienie do dokonania czynności konwencjonalnej doniosłej prawnie (np. stanowienia prawa, wydania wyroku, sporządzenia testamentu)."},
-      {"key": "C", "text": "W przypadku organów władzy publicznej przyznanie kompetencji wiąże się co do zasady z obowiązkiem czynienia z niej użytku, gdy zajdą przewidziane prawem okoliczności (tzw. prawo-obowiązek)."},
-      {"key": "D", "text": "Dokonanie czynności konwencjonalnej bez kompetencji zawsze wywołuje pełne skutki prawne i pociąga za sobą wyłącznie sankcję karną."}
+      {"key": "A", "text": "Normy merytoryczne bezpośrednio nakazują, zakazują lub dozwalają określone zachowania, natomiast normy kompetencyjne przyznają upoważnienie do dokonania czynności konwencjonalnej doniosłej prawnie — przy czym w przypadku organów władzy publicznej kompetencja wiąże się co do zasady z obowiązkiem czynienia z niej użytku w przewidzianych prawem sytuacjach (tzw. prawo-obowiązek)."},
+      {"key": "B", "text": "Dokonanie czynności konwencjonalnej bez posiadania kompetencji zawsze wywołuje pełne skutki prawne i pociąga za sobą wyłącznie sankcję karną."},
+      {"key": "C", "text": "Organy władzy publicznej mogą korzystać ze swoich kompetencji całkowicie dowolnie, ponieważ przyznanie kompetencji organowi nigdy nie łączy się z obowiązkiem działania."},
+      {"key": "D", "text": "Normy kompetencyjne nie występują w prawie prywatnym, gdyż zdolność do zawarcia umowy lub sporządzenia testamentu nie ma charakteru kompetencji."}
     ],
-    "correct": ["A", "B", "C"],
-    "explanation": "Brak kompetencji do dokonania czynności konwencjonalnej (np. wydanie decyzji przez organ niewłaściwy lub zawarcie umowy przez osobę nieumocowaną) prowadzi zasadniczo do jej nieważności albo bezskuteczności, a nie do pełnej skuteczności."
+    "correct": ["A"],
+    "explanation": "Normy merytoryczne bezpośrednio regulują zachowania w stosunkach społecznych, a normy kompetencyjne upoważniają do dokonywania czynności konwencjonalnych (zarówno organy państwa — jako tzw. prawo-obowiązek — jak i podmioty prywatne). Brak kompetencji prowadzi co do zasady do nieważności albo bezskuteczności czynności."
   },
   {
     "id": "r08_012",
@@ -158,28 +158,28 @@
   {
     "id": "r08_013",
     "chapter": 8,
-    "question": "Które z poniższych stwierdzeń prawidłowo opisują sankcję egzekucyjną?",
+    "question": "Które z poniższych stwierdzeń prawidłowo opisuje sankcję egzekucyjną?",
     "options": [
-      {"key": "A", "text": "Polega wyłącznie na wymierzeniu dłużnikowi kary pozbawienia wolności za niezapłacony dług cywilny."},
-      {"key": "B", "text": "Jej celem jest przymusowe doprowadzenie do wykonania obowiązku lub usunięcia stanu niezgodnego z prawem (np. egzekucja komornicza świadczenia pieniężnego, eksmisja, rozbiórka samowoli budowlanej)."},
-      {"key": "C", "text": "Może przybrać postać wykonania bezpośredniego (np. odebranie rzeczy) albo wykonania zastępczego na koszt zobowiązanego."},
-      {"key": "D", "text": "Występuje wyłącznie w prawie międzynarodowym publicznym i nie jest stosowana w prawie krajowym."}
+      {"key": "A", "text": "Polega na wymierzeniu dłużnikowi kary pozbawienia wolności za niezapłacony dług cywilny."},
+      {"key": "B", "text": "Jej celem jest przymusowe doprowadzenie do wykonania obowiązku lub usunięcia stanu niezgodnego z prawem — bezpośrednio (np. egzekucja komornicza, odebranie rzeczy, eksmisja) albo przez wykonanie zastępcze na koszt zobowiązanego (np. rozbiórka samowoli budowlanej)."},
+      {"key": "C", "text": "Występuje wyłącznie w prawie międzynarodowym publicznym i nie jest stosowana w prawie cywilnym ani administracyjnym."},
+      {"key": "D", "text": "Polega wyłącznie na pozbawieniu wadliwej umowy cywilnoprawnej skutków prawnych od chwili jej zawarcia."}
     ],
-    "correct": ["B", "C"],
-    "explanation": "Sankcja egzekucyjna zmierza do przymusowego zrealizowania treści naruszonej normy (bezpośrednio albo przez wykonanie zastępcze na koszt dłużnika) i jest szeroko stosowana w prawie cywilnym oraz administracyjnym."
+    "correct": ["B"],
+    "explanation": "Sankcja egzekucyjna zmierza do przymusowego zrealizowania treści naruszonej normy (bezpośrednio albo przez wykonanie zastępcze na koszt zobowiązanego) i jest szeroko stosowana w prawie cywilnym oraz administracyjnym."
   },
   {
     "id": "r08_014",
     "chapter": 8,
-    "question": "W odniesieniu do sankcji nieważności (bezskuteczności) oraz jej szczegółowych postaci w prawie (zwłaszcza cywilnym) prawdą jest, że:",
+    "question": "Które z poniższych stwierdzeń prawidłowo opisuje postaci sankcji nieważności (bezskuteczności) w prawie cywilnym?",
     "options": [
-      {"key": "A", "text": "Nieważność bezwzględna oznacza, że czynność prawna nie wywołuje skutków prawnych od samego początku (ex tunc) z mocy samego prawa (np. sprzedaż nieruchomości bez formy aktu notarialnego)."},
-      {"key": "B", "text": "Nieważność bezwzględna może zostać usunięta dowolnym jednostronnym, ustnym oświadczeniem jednej ze stron potwierdzającym wadliwą umowę."},
-      {"key": "C", "text": "Wzruszalność (nieważność względna) oznacza, że czynność wywołuje skutki prawne, lecz może zostać ich pozbawiona na skutek działania uprawnionego podmiotu (np. uchylenia się od oświadczenia woli złożonego pod wpływem błędu lub groźby)."},
-      {"key": "D", "text": "Bezskuteczność zawieszona występuje wtedy, gdy skuteczność czynności zależy od potwierdzenia przez inny podmiot (np. przedstawiciela ustawowego małoletniego mającego ograniczoną zdolność do czynności prawnych), a bezskuteczność względna oznacza, że czynność jest skuteczna wobec ogółu, lecz bezskuteczna wobec określonej osoby (np. wierzyciela w skardze pauliańskiej)."}
+      {"key": "A", "text": "Nieważność bezwzględna oznacza, że czynność prawna wywołuje pełne skutki aż do jej uchylenia wyrokiem sądu, a ponadto można ją usunąć dowolnym jednostronnym, ustnym oświadczeniem jednej ze stron."},
+      {"key": "B", "text": "Wzruszalność (nieważność względna) oznacza, że czynność nie wywołuje żadnych skutków od początku z mocy samego prawa i nie wymaga podjęcia żadnego działania przez uprawnionego (np. uchylenia się od skutków błędu lub groźby)."},
+      {"key": "C", "text": "Bezskuteczność względna (np. w skardze pauliańskiej) oznacza, że czynność prawna jest bezwzględnie nieważna wobec ogółu i nie wywołuje skutków między samymi stronami umowy."},
+      {"key": "D", "text": "Bezskuteczność zawieszona występuje wtedy, gdy skuteczność czynności zależy od potwierdzenia przez inny podmiot (np. przedstawiciela ustawowego małoletniego o ograniczonej zdolności do czynności prawnych — art. 18 KC), natomiast nieważność bezwzględna oznacza brak skutków prawnych od samego początku (ex tunc) z mocy prawa."}
     ],
-    "correct": ["A", "C", "D"],
-    "explanation": "Czynność bezwzględnie nieważna nie wywołuje skutków ex tunc i nie można jej konwalidować dowolnym oświadczeniem strony. Pozostałe trzy opcje prawidłowo opisują nieważność bezwzględną, wzruszalność oraz bezskuteczność zawieszoną i względną."
+    "correct": ["D"],
+    "explanation": "Nieważność bezwzględna (np. art. 14 § 1 KC lub niezachowanie formy aktu notarialnego przy zbyciu nieruchomości) oznacza brak skutków ex tunc z mocy prawa i nie może być konwalidowana dowolnym oświadczeniem strony. Wzruszalność pozwala pozbawić skutków czynność dotąd ważną (np. przy błędzie lub groźbie), bezskuteczność zawieszona (art. 18 KC) uzależnia skuteczność od potwierdzenia, a bezskuteczność względna (skarga pauliańska) czyni czynność bezskuteczną wyłącznie wobec określonej osoby (wierzyciela)."
   },
   {
     "id": "r08_015",
@@ -197,28 +197,28 @@
   {
     "id": "r08_016",
     "chapter": 8,
-    "question": "W podziale norm prawnych ze względu na stopień związania adresatów (szczególnie doniosłym w prawie prywatnym):",
+    "question": "Które z poniższych stwierdzeń prawidłowo charakteryzuje podział norm prawnych ze względu na stopień związania adresatów?",
     "options": [
-      {"key": "A", "text": "Normy bezwzględnie wiążące (ius cogens) nie mogą zostać wyłączone ani zmodyfikowane wolą stron (np. wymóg aktu notarialnego przy przeniesieniu własności nieruchomości)."},
-      {"key": "B", "text": "Normy semiimperatywne (jednostronnie bezwzględnie wiążące) pozwalają stronom wyłącznie na pogarszanie sytuacji prawnej strony słabszej (np. pracownika lub konsumenta)."},
-      {"key": "C", "text": "Normy względnie wiążące (ius dispositivum) znajdują zastosowanie wówczas, gdy strony w umowie nie uregulowały danej kwestii w sposób odmienny."},
-      {"key": "D", "text": "W prawie karnym przeważają normy dyspozytywne, które sprawca i pokrzywdzony mogą swobodnie zmieniać umową."}
+      {"key": "A", "text": "Normy semiimperatywne (jednostronnie bezwzględnie wiążące) pozwalają stronom wyłącznie na pogarszanie sytuacji prawnej strony słabszej (np. pracownika lub konsumenta)."},
+      {"key": "B", "text": "W prawie karnym przeważają normy względnie wiążące (ius dispositivum), które sprawca i pokrzywdzony mogą swobodnie modyfikować w drodze umowy."},
+      {"key": "C", "text": "Normy bezwzględnie wiążące (ius cogens) nie mogą zostać wyłączone ani zmienione wolą stron, normy względnie wiążące (ius dispositivum) znajdują zastosowanie w braku odmiennej regulacji umownej, a normy semiimperatywne dopuszczają odstępstwo wyłącznie na korzyść chronionej strony słabszej."},
+      {"key": "D", "text": "Normy bezwzględnie wiążące (ius cogens) znajdują zastosowanie wyłącznie wtedy, gdy strony nie uregulowały danej kwestii w umowie w sposób odmienny."}
     ],
-    "correct": ["A", "C"],
-    "explanation": "Normy semiimperatywne wyznaczają minimum ochrony strony słabszej (odstępstwo jest dopuszczalne wyłącznie na korzyść pracownika lub konsumenta). W prawie karnym i szerzej w prawie publicznym dominują normy bezwzględnie wiążące (ius cogens)."
+    "correct": ["C"],
+    "explanation": "Normy ius cogens wiążą bezwzględnie (dominują w prawie publicznym, w tym karnym, a w prawie prywatnym dotyczą m.in. formy przeniesienia własności nieruchomości), normy ius dispositivum uzupełniają wolę stron, a normy semiimperatywne wyznaczają minimum ochrony strony słabszej (np. pracownika lub konsumenta)."
   },
   {
     "id": "r08_017",
     "chapter": 8,
-    "question": "W głośnym rozróżnieniu reguł i zasad prawa sformułowanym przez Ronalda Dworkina:",
+    "question": "Na czym polega głośne rozróżnienie reguł i zasad prawa sformułowane przez Ronalda Dworkina?",
     "options": [
-      {"key": "A", "text": "Zasady prawa są jedynie niewiążącymi postulatami filozoficznymi, nienależącymi do systemu prawa i niemogącymi stanowić podstawy argumentacji sądowej."},
-      {"key": "B", "text": "Reguły prawa działają na zasadzie „wszystko albo nic” (all-or-nothing) — jeśli spełnią się warunki reguły i jest ona ważna, jej skutek musi zostać zastosowany (chyba że zachodzi przewidziany wyjątek)."},
-      {"key": "C", "text": "Zasady prawa mają wymiar „wagi” (doniosłości) — nie przesądzają rozstrzygnięcia mechanicznie, lecz dostarczają racji przemawiających za określonym kierunkiem decyzji."},
-      {"key": "D", "text": "W razie kolizji dwóch reguł jedna musi zostać uznana za nieważną lub ograniczona wyjątkiem, natomiast przy kolizji dwóch zasad sąd waży je w danej sprawie, nie pozbawiając zasady ustępującej mocy obowiązującej."}
+      {"key": "A", "text": "Zasady prawa są wyłącznie niewiążącymi postulatami filozoficznymi, nienależącymi do systemu prawa i niemogącymi stanowić podstawy argumentacji sądowej."},
+      {"key": "B", "text": "Reguły działają na zasadzie „wszystko albo nic” (w razie kolizji jedna musi zostać uznana za nieważną lub ograniczona wyjątkiem), natomiast zasady mają wymiar „wagi” i w razie kolizji podlegają ważeniu w danej sprawie bez pozbawiania zasady ustępującej mocy obowiązującej."},
+      {"key": "C", "text": "Reguły prawa mają charakter wyłącznie stopniowalny i zawsze podlegają ważeniu, podczas gdy zasady działają mechanicznie w schemacie „wszystko albo nic”."},
+      {"key": "D", "text": "W razie kolizji dwóch zasad prawa zasada, która ustąpiła w konkretnej sprawie, zostaje trwale wyeliminowana (derogowana) z systemu prawnego."}
     ],
-    "correct": ["B", "C", "D"],
-    "explanation": "Ronald Dworkin (w polemice z pozytywizmem H.L.A. Harta) dowodził, że zasady prawa są wiążącym elementem systemu prawa i są stosowane przez sądy w drodze ważenia, w odróżnieniu od reguł działających w trybie „wszystko albo nic”."
+    "correct": ["B"],
+    "explanation": "Ronald Dworkin (w polemice z pozytywizmem H.L.A. Harta) dowodził, że zasady prawa są wiążącym elementem systemu prawa i są stosowane przez sądy w drodze ważenia (bez utraty mocy obowiązującej przez zasadę ustępującą), w odróżnieniu od reguł działających w trybie „wszystko albo nic”."
   },
   {
     "id": "r08_018",
@@ -236,15 +236,15 @@
   {
     "id": "r08_019",
     "chapter": 8,
-    "question": "W odniesieniu do rozstrzygania kolizji zasad prawa oraz stosowania zasady proporcjonalności:",
+    "question": "Jak w teorii prawa i orzecznictwie konstytucyjnym (m.in. w ujęciu Roberta Alexy’ego) rozstrzyga się kolizje między zasadami prawa?",
     "options": [
       {"key": "A", "text": "Zasada prawa, która w danej sprawie ustąpiła przed inną zasadą, zostaje na stałe uchylona (derogowana) z porządku prawnego."},
-      {"key": "B", "text": "W demokratycznym państwie prawnym kolizje między zasadami (np. wolnością słowa a ochroną prywatności) nigdy nie występują."},
-      {"key": "C", "text": "Rozstrzyganie kolizji zasad polega na ich ważeniu (wyważaniu) w okolicznościach konkretnego przypadku, tak aby w jak najmniejszym stopniu ograniczyć każdą z kolidujących wartości."},
-      {"key": "D", "text": "Test proporcjonalności (stosowany m.in. przez sądy konstytucyjne i analizowany przez R. Alexy’ego) obejmuje badanie przydatności środka, jego konieczności oraz proporcjonalności w ścisłym znaczeniu (sensu stricto)."}
+      {"key": "B", "text": "W demokratycznym państwie prawnym kolizje między zasadami (np. wolnością słowa a ochroną prywatności) w ogóle nie występują."},
+      {"key": "C", "text": "Kolizje zasad rozstrzyga się mechanicznie według kolejności zamieszczenia poszczególnych przepisów w tekście konstytucji."},
+      {"key": "D", "text": "Poprzez ważenie kolidujących zasad w okolicznościach konkretnego przypadku oraz stosowanie testu proporcjonalności (obejmującego przydatność, konieczność i proporcjonalność w ścisłym znaczeniu — sensu stricto), przy zachowaniu obowiązywania obu zasad."}
     ],
-    "correct": ["C", "D"],
-    "explanation": "Zasady prawa często ze sobą kolidują (np. wolność prasy vs ochrona czci). Ich kolizję rozwiązuje się przez ważenie i test proporcjonalności (przydatność, konieczność, proporcjonalność sensu stricto), przy czym obie zasady nadal obowiązują w systemie prawa."
+    "correct": ["D"],
+    "explanation": "Zasady prawa często ze sobą kolidują (np. wolność prasy vs ochrona czci). Kolizję rozwiązuje się przez ważenie i test proporcjonalności (przydatność, konieczność, proporcjonalność sensu stricto), tak aby jak najmniej ograniczyć każdą z wartości, przy czym obie zasady nadal obowiązują w systemie prawa."
   },
   {
     "id": "r08_020",
@@ -262,27 +262,27 @@
   {
     "id": "r08_021",
     "chapter": 8,
-    "question": "Które z poniższych stwierdzeń prawidłowo opisują relację między przepisem prawnym a normą prawną?",
+    "question": "Które z poniższych stwierdzeń prawidłowo opisuje relację między przepisem prawnym a normą prawną?",
     "options": [
-      {"key": "A", "text": "Przepis prawny jest jednostką redakcyjną tekstu aktu normatywnego (np. artykułem, paragrafem, ustępem) wyodrębnioną w postaci zdania lub grupy zdań."},
-      {"key": "B", "text": "Norma prawna jest regułą postępowania (wypowiedzią dyrektywalną) wyinterpretowaną (zrekonstruowaną) z przepisów prawnych."},
-      {"key": "C", "text": "Z jednego przepisu prawnego można niekiedy wyinterpretować więcej niż jedną normę, jak również jedna pełna norma prawna bywa rekonstruowana z wielu przepisów rozsianych w różnych aktach normatywnych."},
-      {"key": "D", "text": "Istnieją przepisy (np. definicje legalne, przepisy derogacyjne, przepisy o wejściu ustawy w życie), które nie wyrażają samodzielnie pełnej normy postępowania, lecz współwyznaczają treść lub obowiązywanie innych norm."}
+      {"key": "A", "text": "Między przepisami prawnymi a normami prawnymi zachodzi zawsze ścisła relacja jeden do jednego — każdy artykuł ustawy wyraża dokładnie jedną kompletną normę postępowania."},
+      {"key": "B", "text": "Przepis prawny to wyinterpretowana reguła postępowania, natomiast norma prawna jest jedynie techniczną jednostką redakcyjną tekstu aktu normatywnego (np. artykułem lub paragrafem)."},
+      {"key": "C", "text": "Przepis prawny jest jednostką redakcyjną tekstu aktu normatywnego, a norma prawna — wyinterpretowaną regułą postępowania; z jednego przepisu można czasem wyprowadzić kilka norm, jedną normę często rekonstruuje się z wielu przepisów, a niektóre przepisy (np. definicje legalne, przepisy derogacyjne) nie wyrażają samodzielnie pełnej normy."},
+      {"key": "D", "text": "Wszystkie przepisy zamieszczane w ustawach — w tym definicje legalne, przepisy derogacyjne i przepisy o wejściu ustawy w życie — wyrażają samodzielnie pełną normę postępowania z własną sankcją."}
     ],
-    "correct": ["A", "B", "C", "D"],
-    "explanation": "Odróżnienie przepisu prawnego (elementu tekstu) od normy prawnej (reguły postępowania rekonstruowanej w wykładni) jest fundamentalne dla prawoznawstwa — między przepisami a normami nie zachodzi prosta relacja jeden do jednego."
+    "correct": ["C"],
+    "explanation": "Odróżnienie przepisu prawnego (jednostki redakcyjnej tekstu prawnego) od normy prawnej (reguły postępowania rekonstruowanej w wykładni) jest fundamentalne dla prawoznawstwa — między przepisami a normami nie zachodzi prosta relacja jeden do jednego."
   },
   {
     "id": "r08_022",
     "chapter": 8,
-    "question": "W odniesieniu do norm programowych (zadaniowych) zamieszczanych zwłaszcza w konstytucjach (np. nakazujących władzom publicznym prowadzenie polityki sprzyjającej ochronie środowiska lub pełnemu zatrudnieniu):",
+    "question": "Które z poniższych stwierdzeń prawidłowo charakteryzuje normy programowe (zadaniowe) zamieszczane zwłaszcza w konstytucjach (np. nakazujące władzom publicznym prowadzenie polityki sprzyjającej ochronie środowiska lub pełnemu zatrudnieniu)?",
     "options": [
-      {"key": "A", "text": "Wyznaczają one organom władzy publicznej określony cel (kierunek działania), pozostawiając ustawodawcy pewien margines swobody w doborze środków jego realizacji."},
-      {"key": "B", "text": "Co do zasady nie stanowią samodzielnej podstawy do bezpośredniego dochodzenia przez jednostkę konkretnych roszczeń materialnych przed sądem bez uprzedniej konkretyzacji ustawowej."},
-      {"key": "C", "text": "Mają jednak realne znaczenie prawne — wyznaczają granice swobody ustawodawcy, zakazują działań oczywiście sprzecznych z celem konstytucyjnym oraz służą jako wskazówka interpretacyjna."},
-      {"key": "D", "text": "Różnią się od klasycznych reguł postępowania tym, że wskazują przede wszystkim stan docelowy do osiągnięcia, a nie zamknięte, szczegółowo opisane zachowanie."}
+      {"key": "A", "text": "Wyznaczają organom władzy publicznej określony cel (stan docelowy), pozostawiając ustawodawcy pewien margines w doborze środków; co do zasady nie stanowią samodzielnej podstawy konkretnych roszczeń jednostek przed sądem bez konkretyzacji ustawowej, lecz wiążą ustawodawcę, zakazują działań oczywiście sprzecznych z celem i służą jako wskazówka interpretacyjna."},
+      {"key": "B", "text": "Stanowią wyłącznie niewiążące deklaracje polityczne pozbawione jakiegokolwiek znaczenia prawnego w kontroli konstytucyjności ustaw oraz w procesie wykładni prawa."},
+      {"key": "C", "text": "Stanowią dla każdego obywatela samodzielną podstawę do bezpośredniego dochodzenia przed sądem cywilnym konkretnego świadczenia pieniężnego od Skarbu Państwa bez potrzeby konkretyzacji ustawowej."},
+      {"key": "D", "text": "Nie różnią się konstrukcyjnie od klasycznych reguł prawa karnego, ponieważ zawsze szczegółowo opisują zamknięte zachowanie jednostki i bezpośrednią sankcję represyjną."}
     ],
-    "correct": ["A", "B", "C", "D"],
-    "explanation": "Normy programowe (zadaniowe) zobowiązują władze publiczne do dążenia do określonych celów społecznych lub gospodarczych; choć co do zasady wymagają konkretyzacji w ustawach, są wiążącymi normami konstytucyjnymi wyznaczającymi kierunek ustawodawstwa i wykładni."
+    "correct": ["A"],
+    "explanation": "Normy programowe (zadaniowe) zobowiązują władze publiczne do dążenia do określonych celów społecznych lub gospodarczych; choć co do zasady wymagają konkretyzacji w ustawach, są wiążącymi normami konstytucyjnymi wyznaczającymi granice swobody ustawodawcy i kierunek wykładni."
   }
 ]

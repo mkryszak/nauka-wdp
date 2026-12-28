@@ -70,12 +70,12 @@
         </div>
         <div class="panel-body">
             <p class="question-text">{{ question.question }}</p>
-            <p class="question-hint">Zaznacz wszystkie poprawne odpowiedzi (może być 1, kilka lub wszystkie; pełny punkt tylko za komplet).</p>
+            <p class="question-hint">Wybierz jedną poprawną odpowiedź (1 pkt za poprawny wybór, 0 pkt za błąd lub brak wyboru).</p>
 
             <div class="option-list">
                 {% for opt in options %}
                     <label class="option-row">
-                        <input type="checkbox"
+                        <input type="radio"
                                name="selected"
                                value="{{ opt.key }}"
                                {% if opt.key in selected %}checked{% endif %}>
@@ -175,13 +175,13 @@
         <p class="question-text">{{ question.question }}</p>
 
         {% if not is_checked %}
-            <p class="question-hint">Zaznacz wszystkie poprawne odpowiedzi i kliknij „Sprawdź odpowiedź”.</p>
+            <p class="question-hint">Wybierz jedną poprawną odpowiedź i kliknij „Sprawdź odpowiedź”.</p>
             <form action="{{ url_for('main.submit_answer', session_id=sess.id) }}" method="post">
                 <input type="hidden" name="q_index" value="{{ q_index }}">
                 <div class="option-list">
                     {% for opt in options %}
                         <label class="option-row">
-                            <input type="checkbox" name="selected" value="{{ opt.key }}">
+                            <input type="radio" name="selected" value="{{ opt.key }}">
                             <span class="option-key">{{ letters[loop.index0] }}.</span>
                             <span>{{ opt.text }}</span>
                         </label>
@@ -201,11 +201,11 @@
         {% else %}
             {% if eval_result.is_correct %}
                 <div class="verdict-box verdict-ok">
-                    [1 PKT] Odpowiedź w pełni poprawna!
+                    [1 PKT] Poprawna odpowiedź!
                 </div>
             {% else %}
                 <div class="verdict-box verdict-bad">
-                    [0 PKT] Odpowiedź niepełna lub błędna — do uzyskania 1 pkt wymagane są wszystkie i wyłącznie poprawne odpowiedzi.
+                    [0 PKT] Odpowiedź błędna — poniżej zaznaczono właściwą odpowiedź.
                 </div>
             {% endif %}
 
@@ -213,13 +213,13 @@
                 {% for opt in options %}
                     {% set st = eval_result.option_states[opt.key] %}
                     <div class="option-row opt-{{ st.replace('_', '-') }}">
-                        <input type="checkbox" disabled {% if opt.key in eval_result.selected %}checked{% endif %}>
+                        <input type="radio" disabled {% if opt.key in eval_result.selected %}checked{% endif %}>
                         <span class="option-key">{{ letters[loop.index0] }}.</span>
                         <span>{{ opt.text }}</span>
                         <span class="opt-tag">
                             {% if st == 'correct_selected' %}[+] Poprawna
-                            {% elif st == 'wrong_selected' %}[-] Błędnie zaznaczona
-                            {% elif st == 'missed' %}[!] Pominięta poprawna
+                            {% elif st == 'wrong_selected' %}[-] Błędnie wybrana
+                            {% elif st == 'missed' %}[!] Poprawna odpowiedź
                             {% endif %}
                         </span>
                     </div>

@@ -2,80 +2,80 @@
   {
     "id": "r13_001",
     "chapter": 13,
-    "question": "Zgodnie z art. 87 Konstytucji RP do źródeł powszechnie obowiązującego prawa Rzeczypospolitej Polskiej należą:",
+    "question": "Który z poniższych zestawów obejmuje wyłącznie źródła powszechnie obowiązującego prawa Rzeczypospolitej Polskiej wskazane w art. 87 Konstytucji RP?",
     "options": [
-      {"key": "A", "text": "Konstytucja, ustawy, ratyfikowane umowy międzynarodowe oraz rozporządzenia,"},
-      {"key": "B", "text": "akty prawa miejscowego (na obszarze działania organów, które je ustanowiły),"},
-      {"key": "C", "text": "uchwały Rady Ministrów oraz zarządzenia Prezesa Rady Ministrów i ministrów,"},
-      {"key": "D", "text": "komentarze naukowe profesorów prawa oraz uchwały rad wydziałów."}
+      {"key": "A", "text": "Konstytucja, ustawy, ratyfikowane umowy międzynarodowe, rozporządzenia oraz — na obszarze działania organów, które je ustanowiły — akty prawa miejscowego."},
+      {"key": "B", "text": "Konstytucja, ustawy, uchwały Rady Ministrów oraz zarządzenia Prezesa Rady Ministrów i ministrów."},
+      {"key": "C", "text": "Konstytucja, ustawy, rozporządzenia, precedensy sądowe oraz prawo zwyczajowe."},
+      {"key": "D", "text": "Konstytucja, ustawy, ratyfikowane umowy międzynarodowe, regulamin Sejmu oraz uchwały Senatu."}
     ],
-    "correct": ["A", "B"],
-    "explanation": "Art. 87 Konstytucji RP tworzy zamknięty katalog źródeł prawa powszechnie obowiązującego: Konstytucja, ustawy, ratyfikowane umowy międzynarodowe, rozporządzenia oraz — lokalnie — akty prawa miejscowego (ponadto w stanie wojennym rozporządzenia z mocą ustawy z art. 234). Uchwały RM i zarządzenia ministrów (art. 93) to źródła prawa wewnętrznego."
+    "correct": ["A"],
+    "explanation": "Art. 87 Konstytucji RP ustanawia zamknięty katalog źródeł prawa powszechnie obowiązującego: Konstytucja, ustawy, ratyfikowane umowy międzynarodowe, rozporządzenia oraz — lokalnie — akty prawa miejscowego (ponadto w stanie wojennym rozporządzenia z mocą ustawy z art. 234). Uchwały RM, zarządzenia ministrów oraz regulaminy izb należą do prawa wewnętrznego, a precedensy i zwyczaj nie zostały wymienione w art. 87."
   },
   {
     "id": "r13_002",
     "chapter": 13,
     "question": "W odniesieniu do aktów prawa wewnętrznego (art. 93 Konstytucji RP, np. uchwał Rady Ministrów i zarządzeń ministrów) prawdą jest, że:",
     "options": [
-      {"key": "A", "text": "Obowiązują wyłącznie jednostki organizacyjnie podległe organowi wydającemu te akty."},
-      {"key": "B", "text": "Nie mogą stanowić podstawy decyzji wobec obywateli, osób prawnych oraz innych podmiotów."},
-      {"key": "C", "text": "Zarządzenia są wydawane wyłącznie na podstawie ustawy."},
-      {"key": "D", "text": "Mają wyższą moc prawną niż rozporządzenia wykonawcze, a równą ustawom zwykłym."}
+      {"key": "A", "text": "Mają moc prawną wyższą niż rozporządzenia wykonawcze, a równą ustawom zwykłym."},
+      {"key": "B", "text": "Obowiązują wyłącznie jednostki organizacyjnie podległe organowi wydającemu te akty i nie mogą stanowić podstawy decyzji wobec obywateli, osób prawnych oraz innych podmiotów."},
+      {"key": "C", "text": "Zarządzenia Prezesa Rady Ministrów i ministrów mogą być wydawane samoistnie, bez jakiejkolwiek podstawy ustawowej."},
+      {"key": "D", "text": "Nie podlegają żadnej kontroli co do ich zgodności z powszechnie obowiązującym prawem."}
     ],
-    "correct": ["A", "B", "C"],
-    "explanation": "Akty prawa wewnętrznego wiążą jedynie podmioty organizacyjnie podległe, podlegają kontroli zgodności z prawem powszechnie obowiązującym i nie mogą stanowić podstawy decyzji wobec obywateli. Zarządzenia wymagają podstawy ustawowej."
+    "correct": ["B"],
+    "explanation": "Zgodnie z art. 93 Konstytucji RP akty prawa wewnętrznego obowiązują tylko jednostki organizacyjnie podległe organowi wydającemu te akty, nie mogą stanowić podstawy decyzji wobec obywateli, osób prawnych oraz innych podmiotów, podlegają kontroli zgodności z prawem powszechnie obowiązującym, a zarządzenia wydawane są wyłącznie na podstawie ustawy."
   },
   {
     "id": "r13_003",
     "chapter": 13,
-    "question": "W polskim porządku konstytucyjnym rozporządzenie (art. 92 Konstytucji RP):",
+    "question": "W polskim porządku konstytucyjnym w odniesieniu do rozporządzenia (art. 92 Konstytucji RP) prawdą jest, że:",
     "options": [
-      {"key": "A", "text": "jest wydawane wyłącznie przez organy wskazane w Konstytucji,"},
-      {"key": "B", "text": "wymaga szczegółowego upoważnienia zawartego w ustawie i jest wydawane w celu wykonania ustawy,"},
-      {"key": "C", "text": "może zostać dowolnie subdelegowane (przekazane do wydania innemu organowi) bez żadnego ograniczenia,"},
-      {"key": "D", "text": "nie może być rozporządzeniem samoistnym (wydanym bez upoważnienia ustawowego)."}
+      {"key": "A", "text": "Organ upoważniony w ustawie do wydania rozporządzenia może dowolnie przekazać tę kompetencję (subdelegować ją) innemu organowi."},
+      {"key": "B", "text": "Rozporządzenie może zostać wydane jako akt samoistny bez upoważnienia ustawowego, jeżeli wymaga tego ważny interes publiczny."},
+      {"key": "C", "text": "Jest wydawane wyłącznie przez organy wskazane w Konstytucji na podstawie szczegółowego upoważnienia zawartego w ustawie i w celu jej wykonania, przy czym zakazana jest subdelegacja tej kompetencji."},
+      {"key": "D", "text": "Rozporządzenie wykonawcze może uchylać lub merytorycznie zmieniać przepisy ustawy, na podstawie której zostało wydane."}
     ],
-    "correct": ["A", "B", "D"],
-    "explanation": "Art. 92 ust. 2 Konstytucji RP wyraźnie zakazuje subdelegacji (organ upoważniony do wydania rozporządzenia nie może przekazać swoich kompetencji innemu organowi). Rozporządzenie ma charakter ściśle wykonawczy wobec ustawy."
+    "correct": ["C"],
+    "explanation": "Art. 92 Konstytucji RP przewiduje wyłącznie rozporządzenia wykonawcze wydawane przez organy wskazane w Konstytucji na podstawie szczegółowego upoważnienia ustawowego oraz wyraźnie zakazuje subdelegacji (ust. 2). Rozporządzenie jest aktem podustawowym i nie może zmieniać ani uchylać ustawy."
   },
   {
     "id": "r13_004",
     "chapter": 13,
-    "question": "Porównując kodyfikację, inkorporację i nowelizację prawa, można poprawnie stwierdzić, że:",
+    "question": "Porównując kodyfikację, inkorporację i nowelizację prawa, należy stwierdzić, że:",
     "options": [
-      {"key": "A", "text": "Kodyfikacja polega na stworzeniu jednego, spójnego i całościowego aktu normatywnego (kodeksu) regulującego w sposób wyczerpujący określoną gałąź lub dziedzinę prawa, często z wprowadzeniem nowych rozwiązań merytorycznych."},
-      {"key": "B", "text": "Inkorporacja to zebranie i uporządkowanie dotychczas obowiązujących przepisów z danej dziedziny bez wprowadzania merytorycznych zmian w ich treści."},
-      {"key": "C", "text": "Nowelizacja oznacza zmianę (dodanie, uchylenie lub modyfikację brzmienia) przepisów w już obowiązującym akcie normatywnym."},
-      {"key": "D", "text": "Kodeks w polskim systemie prawnym ma zawsze wyższą moc prawną niż zwykła ustawa (stoi na równi z Konstytucją)."}
+      {"key": "A", "text": "Kodeks uchwalony w drodze kodyfikacji ma w polskim systemie prawnym formalną moc prawną wyższą od zwykłej ustawy i równą Konstytucji RP."},
+      {"key": "B", "text": "Inkorporacja polega na wprowadzeniu głębokich zmian merytorycznych w treści obowiązujących przepisów i zastąpieniu ich nowym systemem norm."},
+      {"key": "C", "text": "Nowelizacja oznacza wyłącznie uporządkowanie tekstów obowiązujących ustaw w jednym zbiorze bez wprowadzania jakichkolwiek zmian w ich brzmieniu."},
+      {"key": "D", "text": "Kodyfikacja tworzy jeden spójny akt (kodeks) regulujący całościowo określoną dziedzinę prawa (często z nowymi rozwiązaniami), inkorporacja porządkuje obowiązujące przepisy bez zmian merytorycznych, a nowelizacja zmienia brzmienie obowiązującego aktu."}
     ],
-    "correct": ["A", "B", "C"],
-    "explanation": "W polskim systemie źródeł prawa kodeks pod względem formalnej mocy prawnej jest ustawą zwykłą (nie stoi ponad innymi ustawami ani na równi z Konstytucją), choć w praktyce pełni szczególną, systematyzującą rolę w danej gałęzi prawa."
+    "correct": ["D"],
+    "explanation": "Kodyfikacja polega na całościowym, spójnym uregulowaniu gałęzi lub dziedziny prawa (przy czym kodeks ma formalną moc prawną ustawy zwykłej), inkorporacja zbiera i porządkuje istniejące przepisy bez ingerencji merytorycznej, a nowelizacja dodaje, uchyla lub modyfikuje przepisy już obowiązującego aktu."
   },
   {
     "id": "r13_005",
     "chapter": 13,
-    "question": "W teorii prawa pojęcie „źródeł prawa” występuje w kilku znaczeniach. Które ze stwierdzeń są prawdziwe?",
+    "question": "Które ze stwierdzeń prawidłowo rozróżnia podstawowe znaczenia pojęcia „źródeł prawa” w prawoznawstwie?",
     "options": [
-      {"key": "A", "text": "W znaczeniu formalnym źródła prawa to fakty prawotwórcze (np. stanowienie) oraz ich wytwory (akty normatywne, precedensy, zwyczaje), z których wyprowadza się obowiązujące normy prawne."},
-      {"key": "B", "text": "Źródła poznania prawa (fontes iuris cognoscendi) to wyłącznie czynniki ekonomiczne i demograficzne skłaniające ustawodawcę do wydania ustawy."},
-      {"key": "C", "text": "W znaczeniu materialnym źródłami prawa są czynniki społeczne, gospodarcze, polityczne i kulturowe kształtujące treść prawa."},
-      {"key": "D", "text": "Dziennik Ustaw RP jest źródłem prawa w znaczeniu materialnym, a nie źródłem poznania prawa (fontes iuris cognoscendi)."}
+      {"key": "A", "text": "Źródła powstania prawa (fontes iuris oriundi) ujmuje się w znaczeniu formalnym (fakty prawotwórcze i ich wytwory, np. akty normatywne) oraz materialnym (czynniki społeczne, gospodarcze i polityczne kształtujące treść prawa), natomiast źródła poznania prawa (fontes iuris cognoscendi) to m.in. Dziennik Ustaw RP i zbiory aktów."},
+      {"key": "B", "text": "Źródła poznania prawa (fontes iuris cognoscendi) to wyłącznie czynniki ekonomiczne, demograficzne i polityczne skłaniające ustawodawcę do uchwalenia ustawy."},
+      {"key": "C", "text": "Dziennik Ustaw RP jest źródłem prawa w znaczeniu materialnym, natomiast interesy gospodarcze i konflikty społeczne stanowią źródła poznania prawa."},
+      {"key": "D", "text": "W znaczeniu formalnym źródłami prawa są wyłącznie poglądy doktryny prawniczej, komentarze naukowe oraz prywatne opinie prawne."}
     ],
-    "correct": ["A", "C"],
-    "explanation": "Źródła powstania prawa (fontes iuris oriundi) ujmuje się w znaczeniu formalnym (fakty prawotwórcze i ich wytwory) oraz materialnym (czynniki społeczno-ekonomiczne i polityczne wpływające na treść prawa), natomiast Dziennik Ustaw i zbiory aktów to źródła poznania prawa (fontes iuris cognoscendi)."
+    "correct": ["A"],
+    "explanation": "W teorii prawa odróżnia się źródła powstania prawa (fontes iuris oriundi) — w ujęciu formalnym (fakty prawotwórcze i ich wytwory) oraz materialnym (czynniki społeczno-ekonomiczne, polityczne i kulturowe) — od źródeł poznania prawa (fontes iuris cognoscendi), czyli publikatorów i nośników informacji o treści prawa (np. Dziennik Ustaw RP)."
   },
   {
     "id": "r13_006",
     "chapter": 13,
-    "question": "Do podstawowych faktów prawotwórczych (sposobów tworzenia prawa) wyróżnianych w prawoznawstwie należą:",
+    "question": "Które ze stwierdzeń prawidłowo charakteryzuje podstawowe fakty prawotwórcze wyróżniane w prawoznawstwie?",
     "options": [
-      {"key": "A", "text": "stanowienie prawa — jednostronna czynność konwencjonalna kompetentnego organu władzy publicznej, dominująca w kulturze prawa stanowionego (civil law),"},
-      {"key": "B", "text": "umowa prawotwórcza — dwu- lub wielostronne porozumienie podmiotów tworzące normy generalne i abstrakcyjne (np. umowy międzynarodowe, układy zbiorowe pracy),"},
-      {"key": "C", "text": "uznanie praktyki społecznej za prawo, prowadzące do powstania prawa zwyczajowego,"},
-      {"key": "D", "text": "prawotwórcze orzecznictwo sądowe (precedens prawotwórczy), charakterystyczne zwłaszcza dla kultury prawnej common law."}
+      {"key": "A", "text": "Stanowienie prawa jest dwustronną umową cywilnoprawną zawieraną między równorzędnymi obywatelami w obrocie prywatnym."},
+      {"key": "B", "text": "Do podstawowych faktów prawotwórczych należą stanowienie prawa (dominujące w kulturze civil law), umowa prawotwórcza, kształtowanie prawa zwyczajowego oraz prawotwórczy precedens sądowy (charakterystyczny dla common law)."},
+      {"key": "C", "text": "Precedens prawotwórczy stanowi główny i wyłączny fakt prawotwórczy w kontynentalnej kulturze prawa stanowionego (civil law)."},
+      {"key": "D", "text": "W teorii prawa jedynym faktem prawotwórczym jest uchwalenie ustawy przez parlament — umowy międzynarodowe ani zwyczaj nigdy nie tworzą prawa."}
     ],
-    "correct": ["A", "B", "C", "D"],
-    "explanation": "Wszystkie cztery kategorie — stanowienie, umowa prawotwórcza, kształtowanie prawa zwyczajowego oraz precedens prawotwórczy (obok omawianej też recepcji prawa) — stanowią klasyczne fakty prawotwórcze w podręczniku Chauvin, Staweckiego i Winczorka."
+    "correct": ["B"],
+    "explanation": "Klasycznymi faktami prawotwórczymi omawianymi w podręczniku Chauvin, Staweckiego i Winczorka są stanowienie prawa, umowa prawotwórcza, uznanie praktyki za prawo zwyczajowe oraz prawotwórcze orzecznictwo sądowe (precedens), obok których analizuje się też recepcję prawa."
   },
   {
     "id": "r13_007",
@@ -93,41 +93,41 @@
   {
     "id": "r13_008",
     "chapter": 13,
-    "question": "W odniesieniu do prawa zwyczajowego prawdziwe są twierdzenia, że:",
+    "question": "W odniesieniu do prawa zwyczajowego prawdziwe jest twierdzenie, że:",
     "options": [
-      {"key": "A", "text": "Do ukształtowania normy prawa zwyczajowego wymagane są łącznie długotrwała, utrwalona praktyka (usus / longa consuetudo) oraz przekonanie o jej prawnie wiążącym charakterze (opinio iuris sive necessitatis), w powiązaniu z sankcjonowaniem przez organy władzy."},
-      {"key": "B", "text": "Art. 87 Konstytucji RP wymienia wprost prawo zwyczajowe jako główne źródło polskiego prawa karnego materialnego."},
-      {"key": "C", "text": "Każda norma obyczajowa lub grzecznościowa automatycznie staje się normą prawa zwyczajowego, nawet bez uznania i sankcjonowania przez organy państwa."},
-      {"key": "D", "text": "Prawo zwyczajowe zachowuje współcześnie istotne znaczenie m.in. w prawie międzynarodowym publicznym."}
+      {"key": "A", "text": "Art. 87 Konstytucji RP wymienia wprost prawo zwyczajowe jako główne źródło polskiego prawa karnego materialnego."},
+      {"key": "B", "text": "Każda norma obyczajowa lub grzecznościowa staje się automatycznie normą prawa zwyczajowego, nawet bez przekonania o jej wiążącej mocy i bez sankcjonowania przez organy władzy."},
+      {"key": "C", "text": "Do ukształtowania normy prawa zwyczajowego wymagane są łącznie długotrwała, utrwalona praktyka (usus / longa consuetudo) oraz przekonanie o jej prawnie wiążącym charakterze (opinio iuris sive necessitatis) w powiązaniu z sankcjonowaniem przez organy władzy; zwyczaj zachowuje dziś istotne znaczenie m.in. w prawie międzynarodowym publicznym."},
+      {"key": "D", "text": "Prawo zwyczajowe zostało całkowicie wyeliminowane z prawa międzynarodowego publicznego i nie może wiązać państw."}
     ],
-    "correct": ["A", "D"],
-    "explanation": "Prawo zwyczajowe wymaga zarówno długotrwałej praktyki (usus), jak i przekonania o jej mocy prawnej (opinio iuris), oraz uznania/sankcjonowania. Art. 87 Konstytucji RP nie wymienia prawa zwyczajowego, a w prawie karnym obowiązuje zasada nullum crimen sine lege; zwyczaj pozostaje jednak kluczowy w prawie międzynarodowym publicznym."
+    "correct": ["C"],
+    "explanation": "Prawo zwyczajowe wymaga łącznie elementu obiektywnego (usus / longa consuetudo), subiektywnego (opinio iuris sive necessitatis) oraz sankcjonowania przez organy władzy. Art. 87 Konstytucji RP nie wymienia go (w prawie karnym obowiązuje zasada nullum crimen sine lege), lecz pozostaje ono kluczowe w prawie międzynarodowym publicznym."
   },
   {
     "id": "r13_009",
     "chapter": 13,
     "question": "Porównując umowę prawotwórczą ze zwykłą umową cywilnoprawną (np. sprzedaży samochodu), należy stwierdzić, że:",
     "options": [
-      {"key": "A", "text": "Zwykła umowa sprzedaży zawarta między dwoma obywatelami stanowi akt stanowienia prawa powszechnie obowiązującego."},
-      {"key": "B", "text": "Umowa prawotwórcza ustanawia normy o charakterze generalnym i abstrakcyjnym (a nie jedynie indywidualne i konkretne zobowiązania stron pojedynczej transakcji)."},
-      {"key": "C", "text": "W prawie polskim przykładem porozumienia o charakterze prawotwórczym (zaliczanego w art. 9 Kodeksu pracy do źródeł prawa pracy) są układy zbiorowe pracy."},
-      {"key": "D", "text": "Umowy międzynarodowe nie mogą być traktowane jako umowy prawotwórcze, ponieważ ich stronami są państwa lub organizacje międzynarodowe."}
+      {"key": "A", "text": "Zwykła umowa sprzedaży zawarta między dwoma obywatelami stanowi źródło powszechnie obowiązującego prawa stanowionego."},
+      {"key": "B", "text": "Umowy międzynarodowe nie mogą być traktowane jako umowy prawotwórcze, ponieważ ich stronami są państwa lub organizacje międzynarodowe."},
+      {"key": "C", "text": "Układy zbiorowe pracy stanowią akt jednostronnego stanowienia prawa przez Sejm i nie mają charakteru porozumienia prawotwórczego."},
+      {"key": "D", "text": "Umowa prawotwórcza (np. umowa międzynarodowa albo układ zbiorowy pracy zaliczany w art. 9 KP do źródeł prawa pracy) ustanawia normy generalne i abstrakcyjne, natomiast zwykła umowa cywilnoprawna kreuje indywidualne i konkretne zobowiązania stron pojedynczej transakcji."}
     ],
-    "correct": ["B", "C"],
-    "explanation": "Umowa prawotwórcza (np. umowa międzynarodowa lub układ zbiorowy pracy) kreuje normy generalne i abstrakcyjne. Zwykła umowa cywilnoprawna (np. sprzedaży) jest faktem prawnym tworzącym indywidualny stosunek zobowiązaniowy między stronami, a nie źródłem prawa powszechnie obowiązującego."
+    "correct": ["D"],
+    "explanation": "Umowa prawotwórcza (np. umowa międzynarodowa lub układ zbiorowy pracy) tworzy normy generalne i abstrakcyjne, natomiast zwykła umowa cywilnoprawna (np. sprzedaży) jest faktem prawnym kształtującym indywidualny stosunek zobowiązaniowy między konkretnymi stronami."
   },
   {
     "id": "r13_010",
     "chapter": 13,
     "question": "Zgodnie z art. 89 i art. 91 Konstytucji RP w odniesieniu do ratyfikowanych umów międzynarodowych prawdą jest, że:",
     "options": [
-      {"key": "A", "text": "Ratyfikowana umowa międzynarodowa, po jej ogłoszeniu w Dzienniku Ustaw RP, stanowi część krajowego porządku prawnego i jest bezpośrednio stosowana, chyba że jej stosowanie jest uzależnione od wydania ustawy."},
-      {"key": "B", "text": "Umowa międzynarodowa ratyfikowana za uprzednią zgodą wyrażoną w ustawie ma pierwszeństwo przed ustawą, jeżeli ustawy tej nie da się pogodzić z umową."},
-      {"key": "C", "text": "Umowa międzynarodowa ratyfikowana bez zgody wyrażonej w ustawie ma pierwszeństwo przed Konstytucją RP i ustawami zwykłymi."},
-      {"key": "D", "text": "Uprzedniej zgody wyrażonej w ustawie wymaga ratyfikacja umów dotyczących m.in. wolności, praw lub obowiązków obywatelskich określonych w Konstytucji, członkostwa w organizacji międzynarodowej oraz spraw uregulowanych w ustawie."}
+      {"key": "A", "text": "Po ogłoszeniu w Dzienniku Ustaw RP ratyfikowana umowa międzynarodowa stanowi część krajowego porządku prawnego i jest bezpośrednio stosowana (chyba że wymaga wydania ustawy), a umowa ratyfikowana za uprzednią zgodą wyrażoną w ustawie ma pierwszeństwo przed ustawą, jeżeli ustawy nie da się z nią pogodzić."},
+      {"key": "B", "text": "Każda ratyfikowana umowa międzynarodowa ma w polskim porządku prawnym pierwszeństwo zarówno przed ustawami, jak i przed Konstytucją RP."},
+      {"key": "C", "text": "Umowa międzynarodowa ratyfikowana bez zgody wyrażonej w ustawie ma pierwszeństwo przed ustawami zwykłymi i kodeksami."},
+      {"key": "D", "text": "Ratyfikacja umowy dotyczącej wolności, praw lub obowiązków obywatelskich określonych w Konstytucji albo członkostwa w organizacji międzynarodowej nigdy nie wymaga uprzedniej zgody wyrażonej w ustawie."}
     ],
-    "correct": ["A", "B", "D"],
-    "explanation": "Art. 91 ust. 2 Konstytucji RP przyznaje pierwszeństwo przed ustawą wyłącznie umowom ratyfikowanym za uprzednią zgodą wyrażoną w ustawie (wymaganą w sprawach z art. 89 ust. 1). Żadna umowa międzynarodowa nie ma w polskim porządku prawnym pierwszeństwa przed Konstytucją RP (art. 8 ust. 1)."
+    "correct": ["A"],
+    "explanation": "Zgodnie z art. 91 ust. 1–2 Konstytucji RP ratyfikowana umowa po ogłoszeniu w Dz.U. stanowi część krajowego porządku prawnego i co do zasady jest bezpośrednio stosowana, a pierwszeństwo przed ustawą przysługuje wyłącznie umowie ratyfikowanej za uprzednią zgodą wyrażoną w ustawie (wymaganą m.in. w sprawach z art. 89 ust. 1). Żadna umowa nie stoi ponad Konstytucją RP (art. 8 ust. 1)."
   },
   {
     "id": "r13_011",
@@ -147,13 +147,13 @@
     "chapter": 13,
     "question": "W odniesieniu do aktów prawa miejscowego w Rzeczypospolitej Polskiej (art. 87 ust. 2 i art. 94 Konstytucji RP) prawdą jest, że:",
     "options": [
-      {"key": "A", "text": "Są źródłami powszechnie obowiązującego prawa wyłącznie na obszarze działania organów, które je ustanowiły."},
-      {"key": "B", "text": "Są ustanawiane przez organy samorządu terytorialnego oraz terenowe organy administracji rządowej na podstawie i w granicach upoważnień zawartych w ustawie."},
-      {"key": "C", "text": "Obowiązują na całym terytorium Rzeczypospolitej Polskiej i mają moc prawną równą ustawie."},
-      {"key": "D", "text": "Mogą być wydawane przez rady gmin całkowicie samoistnie, bez żadnego upoważnienia ustawowego i wbrew przepisom ustaw."}
+      {"key": "A", "text": "Obowiązują na całym terytorium Rzeczypospolitej Polskiej i mają moc prawną równą ustawie."},
+      {"key": "B", "text": "Są ustanawiane przez organy samorządu terytorialnego oraz terenowe organy administracji rządowej na podstawie i w granicach upoważnień zawartych w ustawie i obowiązują powszechnie wyłącznie na obszarze działania tych organów."},
+      {"key": "C", "text": "Mogą być wydawane przez rady gmin całkowicie samoistnie, bez żadnego upoważnienia ustawowego i wbrew przepisom ustaw."},
+      {"key": "D", "text": "Należą wyłącznie do katalogu aktów prawa wewnętrznego i nie mogą nakładać obowiązków na mieszkańców gminy."}
     ],
-    "correct": ["A", "B"],
-    "explanation": "Akty prawa miejscowego (art. 87 ust. 2 i art. 94 Konstytucji RP) są aktami podustawowymi o lokalnym zasięgu terytorialnym, wydawanymi wyłącznie na podstawie i w granicach upoważnień ustawowych przez organy samorządu terytorialnego i terenowe organy administracji rządowej."
+    "correct": ["B"],
+    "explanation": "Akty prawa miejscowego (art. 87 ust. 2 i art. 94 Konstytucji RP) są podustawowymi źródłami prawa powszechnie obowiązującego o lokalnym zasięgu terytorialnym, wydawanymi wyłącznie na podstawie i w granicach upoważnień ustawowych przez organy samorządu terytorialnego oraz terenowe organy administracji rządowej."
   },
   {
     "id": "r13_013",
@@ -171,41 +171,41 @@
   {
     "id": "r13_014",
     "chapter": 13,
-    "question": "Zgodnie z art. 92 Konstytucji RP w odniesieniu do upoważnienia ustawowego do wydania rozporządzenia wykonawczego:",
+    "question": "Zgodnie z art. 92 ust. 1 Konstytucji RP szczegółowe upoważnienie ustawowe do wydania rozporządzenia wykonawczego:",
     "options": [
-      {"key": "A", "text": "Upoważnienie ustawowe musi określać organ właściwy do wydania rozporządzenia oraz zakres spraw przekazanych do uregulowania."},
-      {"key": "B", "text": "Upoważnienie ustawowe nie musi zawierać wytycznych dotyczących treści aktu, pozostawiając organowi pełną dowolność merytoryczną."},
-      {"key": "C", "text": "Upoważnienie ustawowe powinno określać wytyczne dotyczące treści rozporządzenia."},
-      {"key": "D", "text": "Organami uprawnionymi do wydawania rozporządzeń są wyłącznie organy wskazane w Konstytucji RP (m.in. Prezydent RP, Rada Ministrów, Prezes Rady Ministrów, ministrowie kierujący działem administracji rządowej, KRRiT)."}
+      {"key": "A", "text": "powinno określać organ właściwy do wydania rozporządzenia (spośród organów wskazanych w Konstytucji), zakres spraw przekazanych do uregulowania oraz wytyczne dotyczące treści aktu,"},
+      {"key": "B", "text": "nie musi zawierać wytycznych dotyczących treści rozporządzenia, pozostawiając organowi wykonawczemu pełną dowolność merytoryczną,"},
+      {"key": "C", "text": "może upoważniać do wydania rozporządzenia dowolny organ administracji, nawet jeśli organ ten nie został wymieniony w Konstytucji RP,"},
+      {"key": "D", "text": "może mieć charakter blankietowy i nie określać zakresu spraw przekazanych do uregulowania."}
     ],
-    "correct": ["A", "C", "D"],
-    "explanation": "Art. 92 ust. 1 Konstytucji RP stawia ustawowemu upoważnieniu trzy wyraźne wymogi: wskazanie organu właściwego (spośród organów wymienionych w Konstytucji), określenie zakresu spraw przekazanych do uregulowania oraz określenie wytycznych dotyczących treści aktu."
+    "correct": ["A"],
+    "explanation": "Art. 92 ust. 1 Konstytucji RP stawia upoważnieniu ustawowemu trzy konstytucyjne wymogi: wskazanie organu właściwego (spośród organów wymienionych w Konstytucji, np. Prezydenta RP, RM, Prezesa RM, ministrów kierujących działem, KRRiT), określenie zakresu spraw przekazanych do uregulowania oraz wytycznych dotyczących treści aktu."
   },
   {
     "id": "r13_015",
     "chapter": 13,
-    "question": "Zgodnie z art. 118 Konstytucji RP inicjatywa ustawodawcza w Polsce przysługuje:",
+    "question": "Komu zgodnie z art. 118 Konstytucji RP przysługuje inicjatywa ustawodawcza w Rzeczypospolitej Polskiej?",
     "options": [
-      {"key": "A", "text": "posłom (według Regulaminu Sejmu: komisji sejmowej albo grupie co najmniej 15 posłów),"},
-      {"key": "B", "text": "Senatowi oraz Prezydentowi Rzeczypospolitej Polskiej,"},
-      {"key": "C", "text": "Radzie Ministrów,"},
-      {"key": "D", "text": "grupie co najmniej 100 000 obywateli mających prawo wybierania do Sejmu (obywatelska inicjatywa ustawodawcza)."}
+      {"key": "A", "text": "Wyłącznie posłom, Senatowi oraz Radzie Ministrów — Prezydent RP i obywatele nie dysponują inicjatywą ustawodawczą."},
+      {"key": "B", "text": "Posłom, Senatowi, Prezydentowi RP, Radzie Ministrów, Sądowi Najwyższemu oraz Trybunałowi Konstytucyjnemu."},
+      {"key": "C", "text": "Posłom, Radzie Ministrów oraz grupie co najmniej 500 000 obywateli, z wyłączeniem Senatu i Prezydenta RP."},
+      {"key": "D", "text": "Posłom, Senatowi, Prezydentowi RP, Radzie Ministrów oraz grupie co najmniej 100 000 obywateli mających prawo wybierania do Sejmu."}
     ],
-    "correct": ["A", "B", "C", "D"],
-    "explanation": "Art. 118 ust. 1 i 2 Konstytucji RP przyznaje inicjatywę ustawodawczą dokładnie pięciu podmiotom: posłom, Senatowi, Prezydentowi RP, Radzie Ministrów oraz grupie co najmniej 100 tys. obywateli mających prawo wybierania do Sejmu."
+    "correct": ["D"],
+    "explanation": "Art. 118 ust. 1 i 2 Konstytucji RP przyznaje inicjatywę ustawodawczą dokładnie pięciu podmiotom: posłom (według Regulaminu Sejmu: komisji sejmowej lub grupie co najmniej 15 posłów), Senatowi, Prezydentowi RP, Radzie Ministrów oraz grupie co najmniej 100 000 obywateli mających prawo wybierania do Sejmu."
   },
   {
     "id": "r13_016",
     "chapter": 13,
-    "question": "W procesie ustawodawczym w polskim parlamencie (art. 119–121 Konstytucji RP) prawdą jest, że:",
+    "question": "W odniesieniu do przebiegu procesu ustawodawczego w Sejmie i Senacie (art. 119–121 Konstytucji RP) prawdą jest, że:",
     "options": [
       {"key": "A", "text": "Sejm rozpatruje projekt ustawy wyłącznie w jednym czytaniu, bez udziału komisji sejmowych."},
-      {"key": "B", "text": "Sejm rozpatruje projekt ustawy w trzech czytaniach, a uchwaloną ustawę Marszałek Sejmu przekazuje Senatowi."},
-      {"key": "C", "text": "Senat ma 90 dni na rozpatrzenie ustawy zwykłej, a jego uchwała o odrzuceniu ustawy jest ostateczna i nie może zostać odrzucona przez Sejm."},
-      {"key": "D", "text": "Senat w ciągu 30 dni od dnia przekazania ustawy może ją przyjąć bez zmian, uchwalić poprawki albo uchwalić odrzucenie jej w całości; niepodjęcie uchwały w tym terminie oznacza przyjęcie ustawy w brzmieniu uchwalonym przez Sejm."}
+      {"key": "B", "text": "Uchwała Senatu odrzucająca ustawę zwykłą w całości jest ostateczna i nie może zostać odrzucona przez Sejm."},
+      {"key": "C", "text": "Sejm rozpatruje projekt ustawy w trzech czytaniach, a Senat ma 30 dni od dnia przekazania ustawy na jej przyjęcie bez zmian, uchwalenie poprawek albo odrzucenie w całości (niepodjęcie uchwały w tym terminie oznacza przyjęcie ustawy w brzmieniu uchwalonym przez Sejm)."},
+      {"key": "D", "text": "Senat ma 90 dni na rozpatrzenie ustawy zwykłej, a niepodjęcie uchwały w tym terminie skutkuje automatycznym odrzuceniem ustawy."}
     ],
-    "correct": ["B", "D"],
-    "explanation": "Sejm rozpatruje projekt ustawy w trzech czytaniach (art. 119 ust. 1). Senat ma 30 dni na zajęcie stanowiska (art. 121 ust. 2), a jego uchwałę o odrzuceniu ustawy lub poprawki Sejm może odrzucić bezwzględną większością głosów w obecności co najmniej połowy ustawowej liczby posłów."
+    "correct": ["C"],
+    "explanation": "Sejm rozpatruje projekt ustawy w trzech czytaniach (art. 119 ust. 1). Senat ma 30 dni na zajęcie stanowiska (art. 121 ust. 2), a jego uchwałę o odrzuceniu ustawy albo poprawki Sejm może odrzucić bezwzględną większością głosów w obecności co najmniej połowy ustawowej liczby posłów."
   },
   {
     "id": "r13_017",
@@ -223,28 +223,28 @@
   {
     "id": "r13_018",
     "chapter": 13,
-    "question": "W systemie źródeł prawa Unii Europejskiej wyróżnia się prawo pierwotne i prawo wtórne (pochodne). Które stwierdzenia są prawdziwe?",
+    "question": "Które ze stwierdzeń prawidłowo opisuje podział źródeł prawa Unii Europejskiej na prawo pierwotne i prawo wtórne (pochodne)?",
     "options": [
-      {"key": "A", "text": "Do prawa pierwotnego UE należą przede wszystkim traktaty założycielskie i rewizyjne (TUE, TFUE), traktaty akcesyjne oraz Karta Praw Podstawowych UE (mająca moc równą traktatom)."},
-      {"key": "B", "text": "Rozporządzenia i dyrektywy wydawane przez instytucje UE należą do prawa pierwotnego UE."},
-      {"key": "C", "text": "Do aktów prawa wtórnego (pochodnego) UE z art. 288 TFUE należą wiążące rozporządzenia, dyrektywy i decyzje oraz niewiążące zalecenia i opinie."},
-      {"key": "D", "text": "Zalecenia i opinie instytucji UE mają moc wiążącą równą rozporządzeniom unijnym i podlegają bezpośredniej egzekucji wobec obywateli."}
+      {"key": "A", "text": "Rozporządzenia i dyrektywy wydawane przez instytucje UE należą do prawa pierwotnego UE."},
+      {"key": "B", "text": "Do prawa pierwotnego UE należą m.in. traktaty założycielskie i rewizyjne (TUE, TFUE), traktaty akcesyjne oraz Karta Praw Podstawowych UE, natomiast akty z art. 288 TFUE — wiążące rozporządzenia, dyrektywy i decyzje oraz niewiążące zalecenia i opinie — stanowią prawo wtórne (pochodne) UE."},
+      {"key": "C", "text": "Zalecenia i opinie instytucji UE mają moc wiążącą równą rozporządzeniom unijnym i podlegają bezpośredniej egzekucji wobec obywateli."},
+      {"key": "D", "text": "Karta Praw Podstawowych UE jest niewiążącym aktem prawa wtórnego o mocy równej zaleceniu Komisji Europejskiej."}
     ],
-    "correct": ["A", "C"],
-    "explanation": "Prawo pierwotne UE to traktaty (TUE, TFUE, traktaty akcesyjne) i KPP, natomiast rozporządzenia, dyrektywy, decyzje, zalecenia i opinie (art. 288 TFUE) stanowią prawo wtórne (pochodne), przy czym zalecenia i opinie nie mają mocy wiążącej."
+    "correct": ["B"],
+    "explanation": "Prawo pierwotne UE tworzą przede wszystkim traktaty (TUE, TFUE, traktaty akcesyjne) oraz Karta Praw Podstawowych UE (mająca moc równą traktatom), natomiast katalog z art. 288 TFUE (wiążące rozporządzenia, dyrektywy, decyzje oraz niewiążące zalecenia i opinie) należy do prawa wtórnego (pochodnego) UE."
   },
   {
     "id": "r13_019",
     "chapter": 13,
     "question": "Porównując rozporządzenie UE oraz dyrektywę UE (art. 288 TFUE) i ich stosowanie w Polsce, należy stwierdzić, że:",
     "options": [
-      {"key": "A", "text": "Rozporządzenie UE ma zasięg ogólny, wiąże w całości i jest bezpośrednio stosowane we wszystkich państwach członkowskich bez potrzeby implementacji do prawa krajowego."},
-      {"key": "B", "text": "Dyrektywa UE wiąże państwa członkowskie co do rezultatu, który ma zostać osiągnięty, pozostawiając organom krajowym swobodę wyboru formy i środków (wymaga transpozycji/implementacji)."},
-      {"key": "C", "text": "Zgodnie z art. 91 ust. 3 Konstytucji RP prawo stanowione przez organizację międzynarodową (jeżeli wynika to z ratyfikowanej umowy ją konstytuującej) jest stosowane bezpośrednio i ma pierwszeństwo w przypadku kolizji z ustawami."},
-      {"key": "D", "text": "Dyrektywa UE uchyla automatycznie Konstytucję państwa członkowskiego w dniu jej uchwalenia, bez konieczności przyjmowania krajowych przepisów wdrażających."}
+      {"key": "A", "text": "Dyrektywa UE jest bezpośrednio stosowana bez konieczności implementacji i w dniu jej uchwalenia automatycznie uchyla Konstytucję państwa członkowskiego."},
+      {"key": "B", "text": "Rozporządzenie UE wiąże państwa członkowskie wyłącznie co do rezultatu i zawsze wymaga uchwalenia krajowej ustawy wdrażającej."},
+      {"key": "C", "text": "Zgodnie z art. 91 ust. 3 Konstytucji RP prawo stanowione przez organizację międzynarodową ma pierwszeństwo przed Konstytucją RP, lecz ustępuje ustawom zwykłym."},
+      {"key": "D", "text": "Rozporządzenie UE ma zasięg ogólny, wiąże w całości i jest bezpośrednio stosowane bez potrzeby implementacji, natomiast dyrektywa UE wiąże co do rezultatu i wymaga transpozycji do prawa krajowego; prawo pochodne UE ma w świetle art. 91 ust. 3 Konstytucji RP pierwszeństwo w razie kolizji z ustawami."}
     ],
-    "correct": ["A", "B", "C"],
-    "explanation": "Rozporządzenie UE obowiązuje bezpośrednio i w całości (unifikacja prawa), natomiast dyrektywa wiąże co do rezultatu i wymaga wdrożenia w prawie krajowym (harmonizacja). Art. 91 ust. 3 Konstytucji RP zapewnia prawu pochodnemu UE bezpośrednie stosowanie i pierwszeństwo przed ustawami (nie przed Konstytucją)."
+    "correct": ["D"],
+    "explanation": "Rozporządzenie UE służy unifikacji prawa (obowiązuje bezpośrednio i w całości), a dyrektywa — harmonizacji (wiąże co do rezultatu i wymaga wdrożenia w prawie krajowym). Art. 91 ust. 3 Konstytucji RP zapewnia prawu stanowionemu przez organizację międzynarodową bezpośrednie stosowanie i pierwszeństwo przed ustawami (nie przed Konstytucją)."
   },
   {
     "id": "r13_020",
@@ -262,27 +262,27 @@
   {
     "id": "r13_021",
     "chapter": 13,
-    "question": "Zasady techniki prawodawczej (ZTP) w polskim systemie prawnym:",
+    "question": "Które ze stwierdzeń prawidłowo charakteryzuje Zasady techniki prawodawczej (ZTP) w polskim systemie prawnym?",
     "options": [
-      {"key": "A", "text": "służą zapewnieniu komunikatywności, precyzji, spójności i poprawności redakcyjnej tekstów aktów normatywnych,"},
-      {"key": "B", "text": "zawierają dyrektywę, aby do oznaczenia jednakowych pojęć używać jednakowych określeń, a różnych pojęć nie oznaczać tymi samymi określeniami,"},
-      {"key": "C", "text": "określają zasady systematyki aktów prawnych (np. podział na działy, rozdziały, artykuły, ustępy, punkty), budowania definicji legalnych, nowelizowania aktów oraz redagowania przepisów przejściowych i końcowych,"},
-      {"key": "D", "text": "nakazują redagować przepisy zwięźle i syntetycznie, unikając zbędnych powtórzeń przepisów innych ustaw."}
+      {"key": "A", "text": "Służą zapewnieniu komunikatywności, precyzji i spójności tekstów prawnych — nakazują m.in. używać jednakowych określeń do oznaczania jednakowych pojęć (a różnych pojęć nie oznaczać tymi samymi określeniami), unikać zbędnych powtórzeń innych ustaw oraz przestrzegać reguł systematyki i nowelizacji."},
+      {"key": "B", "text": "Mają rangę ustawy konstytucyjnej, wobec czego nawet drobne uchybienie redakcyjne względem ZTP powoduje automatyczną nieważność całej ustawy."},
+      {"key": "C", "text": "Zalecają powtarzanie całych rozdziałów Konstytucji i kodeksów w każdej ustawie szczegółowej w celu zwiększenia jej objętości."},
+      {"key": "D", "text": "Zakazują zamieszczania w ustawach definicji legalnych oraz przepisów przejściowych i końcowych."}
     ],
-    "correct": ["A", "B", "C", "D"],
-    "explanation": "Wszystkie cztery cechy odpowiadają regułom zawartym w rozporządzeniu Prezesa Rady Ministrów w sprawie „Zasad techniki prawodawczej” (ZTP), omawianym w podręczniku jako narzędzie poprawnej legislacji."
+    "correct": ["A"],
+    "explanation": "Zasady techniki prawodawczej (ujęte w rozporządzeniu Prezesa Rady Ministrów) są zbiorem dyrektyw poprawnej legislacji służących precyzji, zwięzłości i spójności aktów normatywnych — regulują m.in. terminologię, definicje legalne, systematykę, nowelizację oraz przepisy przejściowe i końcowe."
   },
   {
     "id": "r13_022",
     "chapter": 13,
-    "question": "W odniesieniu do ogłaszania (publikacji) aktów normatywnych oraz vacatio legis w Polsce (art. 88 Konstytucji RP) prawdą jest, że:",
+    "question": "W odniesieniu do promulgacji, ogłaszania (publikacji) aktów normatywnych oraz vacatio legis w Polsce (art. 88 Konstytucji RP) prawdą jest, że:",
     "options": [
       {"key": "A", "text": "Ustawa może wejść w życie i nakładać obowiązki na obywateli bez jej ogłoszenia — wystarczy samo uchwalenie przez Sejm."},
       {"key": "B", "text": "Standardowe vacatio legis w Polsce wynosi zawsze dokładnie jeden rok i nie podlega skróceniu ani wydłużeniu."},
-      {"key": "C", "text": "Warunkiem wejścia w życie ustaw, rozporządzeń oraz aktów prawa miejscowego jest ich ogłoszenie (publikacja), a standardowy okres vacatio legis wynosi w Polsce 14 dni od dnia ogłoszenia, chyba że dany akt określi termin dłuższy albo w uzasadnionych przypadkach krótszy."},
+      {"key": "C", "text": "Warunkiem wejścia w życie ustaw, rozporządzeń oraz aktów prawa miejscowego jest ich ogłoszenie (publikacja), które odróżnia się od promulgacji (podpisania ustawy i zarządzenia jej ogłoszenia przez Prezydenta RP), a standardowy okres vacatio legis wynosi 14 dni od dnia ogłoszenia, chyba że dany akt określi termin dłuższy albo w uzasadnionych przypadkach krótszy."},
       {"key": "D", "text": "Ogłoszenie tekstu jednolitego ustawy wprowadza nowe zmiany merytoryczne, których wcześniej nie uchwalił parlament."}
     ],
     "correct": ["C"],
-    "explanation": "Art. 88 ust. 1 Konstytucji RP uzależnia wejście w życie ustaw, rozporządzeń i aktów prawa miejscowego od ich ogłoszenia. Ustawa o ogłaszaniu aktów normatywnych ustanawia jako regułę 14-dniowe vacatio legis. Tekst jednolity jedynie porządkuje już uchwalone nowelizacje bez zmian merytorycznych."
+    "explanation": "Art. 88 ust. 1 Konstytucji RP uzależnia wejście w życie ustaw, rozporządzeń i aktów prawa miejscowego od ich ogłoszenia (publikacji w organie promulgacyjnym, odróżnianej od samej promulgacji, czyli podpisania i zarządzenia ogłoszenia przez Prezydenta RP). Standardowe vacatio legis wynosi 14 dni, a tekst jednolity jedynie porządkuje uchwalone wcześniej nowelizacje bez zmian merytorycznych."
   }
 ]

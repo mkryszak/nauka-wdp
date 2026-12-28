@@ -75,6 +75,10 @@ def main() -> int:
             if not isinstance(correct, list):
                 errors.append(f"{prefix} ({qid}): pole 'correct' musi być listą")
             else:
+                if len(correct) != 1:
+                    errors.append(
+                        f"{prefix} ({qid}): pytanie jednokrotnego wyboru musi mieć dokładnie 1 poprawną odpowiedź, ma {len(correct)}: {correct}"
+                    )
                 invalid = [c for c in correct if c not in opt_keys]
                 if invalid:
                     errors.append(f"{prefix} ({qid}): nieznane klucze w 'correct': {invalid}")

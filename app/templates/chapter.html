@@ -63,8 +63,8 @@
         <details>
             <summary style="cursor: pointer; color: #1b4d89; font-weight: bold; font-size: 11.5px;">Pokaż klucz i wyjaśnienie</summary>
             <div class="explanation-box" style="margin-top: 8px; margin-bottom: 0;">
-                <div><strong>Poprawne odpowiedzi:</strong>
-                    {% if q.correct %}{{ q.correct | join(', ') }}{% else %}brak (0 poprawnych){% endif %}
+                <div><strong>Poprawna odpowiedź:</strong>
+                    {% if q.correct %}{{ q.correct | join(', ') }}{% else %}brak{% endif %}
                 </div>
                 {% if q.explanation %}
                     <div style="margin-top: 4px;"><strong>Komentarz:</strong> {{ q.explanation }}</div>

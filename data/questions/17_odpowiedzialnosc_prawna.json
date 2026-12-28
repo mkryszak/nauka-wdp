@@ -2,106 +2,106 @@
   {
     "id": "r17_001",
     "chapter": 17,
-    "question": "Podstawowymi cechami odpowiedzialności karnej w demokratycznym państwie prawnym są:",
+    "question": "Które ze stwierdzeń prawidłowo charakteryzuje odpowiedzialność karną w demokratycznym państwie prawnym?",
     "options": [
-      {"key": "A", "text": "zasada odpowiedzialności indywidualnej i osobistej (zakaz odpowiedzialności zbiorowej),"},
-      {"key": "B", "text": "oparcie na zasadzie winy (nullum crimen sine culpa) oraz zasadzie ustawowej określoności czynu i kary (nullum crimen, nulla poena sine lege),"},
-      {"key": "C", "text": "domniemanie niewinności — oskarżonego uważa się za niewinnego, dopóki jego wina nie zostanie stwierdzona prawomocnym wyrokiem sądu,"},
-      {"key": "D", "text": "możliwość swobodnego przeniesienia obowiązku odbycia kary pozbawienia wolności na inną osobę w drodze umowy cywilnoprawnej."}
+      {"key": "A", "text": "Ma charakter indywidualny i ściśle osobisty (nie można przenieść obowiązku odbycia kary w drodze umowy), opiera się na zasadzie winy (nullum crimen sine culpa), zasadzie ustawowej określoności czynu i kary (nullum crimen, nulla poena sine lege) oraz domniemaniu niewinności aż do prawomocnego wyroku sądu."},
+      {"key": "B", "text": "Dopuszcza swobodne przeniesienie obowiązku odbycia kary pozbawienia wolności na inną osobę na podstawie umowy cywilnoprawnej."},
+      {"key": "C", "text": "Opiera się na odpowiedzialności zbiorowej całej rodziny sprawcy, bez konieczności wykazywania indywidualnej winy."},
+      {"key": "D", "text": "Uznaje osobę oskarżoną za winną już z chwilą przedstawienia zarzutów, chyba że sama udowodni swoją niewinność."}
     ],
-    "correct": ["A", "B", "C"],
-    "explanation": "Odpowiedzialność karna ma charakter ściśle osobisty i nie może być przeniesiona na inny podmiot (w przeciwieństwie do wielu świadczeń majątkowych w prawie cywilnym, np. ubezpieczenia OC czy przejęcia długu)."
+    "correct": ["A"],
+    "explanation": "Odpowiedzialność karna ma charakter ściśle indywidualny i osobisty (nieprzenoszalny w drodze umowy), opiera się na zasadzie winy, zasadzie nullum crimen, nulla poena sine lege oraz na domniemaniu niewinności aż do stwierdzenia winy prawomocnym wyrokiem sądu."
   },
   {
     "id": "r17_002",
     "chapter": 17,
-    "question": "W zakresie odpowiedzialności cywilnej (odszkodowawczej) prawdziwe są twierdzenia, że:",
+    "question": "W odniesieniu do odpowiedzialności cywilnej (odszkodowawczej) prawdą jest, że:",
     "options": [
-      {"key": "A", "text": "Wyróżnia się odpowiedzialność kontraktową (ex contractu — za niewykonanie lub nienależyte wykonanie zobowiązania) oraz deliktową (ex delicto — za czyn niedozwolony)."},
-      {"key": "B", "text": "Może być oparta nie tylko na zasadzie winy, lecz w przypadkach wskazanych w ustawie także na zasadzie ryzyka lub zasadzie słuszności."},
-      {"key": "C", "text": "Ma charakter wyłącznie represyjny i nigdy nie pełni funkcji kompensacyjnej (wyrównania szkody)."},
-      {"key": "D", "text": "W określonych przypadkach dopuszcza odpowiedzialność za cudzy czyn (np. pracodawcy za szkodę wyrządzoną przez pracownika przy wykonywaniu obowiązków)."}
+      {"key": "A", "text": "Ma charakter wyłącznie represyjny i nigdy nie pełni funkcji kompensacyjnej (wyrównania szkody)."},
+      {"key": "B", "text": "Obejmuje odpowiedzialność kontraktową (ex contractu) i deliktową (ex delicto), pełni przede wszystkim funkcję kompensacyjną, może opierać się na zasadzie winy, ryzyka lub słuszności oraz w przypadkach wskazanych w ustawie dopuszcza odpowiedzialność za cudzy czyn."},
+      {"key": "C", "text": "Może być oparta wyłącznie na zasadzie winy umyślnej i nigdy nie dopuszcza odpowiedzialności za cudzy czyn."},
+      {"key": "D", "text": "Jest egzekwowana wyłącznie z urzędu przez prokuratora w formie kary pozbawienia wolności."}
     ],
-    "correct": ["A", "B", "D"],
-    "explanation": "Podstawową funkcją odpowiedzialności cywilnej jest właśnie funkcja kompensacyjna (naprawienie szkody majątkowej lub zadośćuczynienie krzywdzie). Oprócz winy występują w niej zasady ryzyka i słuszności oraz przypadki odpowiedzialności za cudzy czyn."
+    "correct": ["B"],
+    "explanation": "Odpowiedzialność cywilna (kontraktowa i deliktowa) pełni przede wszystkim funkcję kompensacyjną (naprawienie szkody majątkowej lub zadośćuczynienie krzywdzie). Oprócz zasady winy przewiduje w ustawowo wskazanych przypadkach zasadę ryzyka i słuszności oraz odpowiedzialność za cudzy czyn."
   },
   {
     "id": "r17_003",
     "chapter": 17,
-    "question": "Porównując odpowiedzialność konstytucyjną i odpowiedzialność parlamentarną (polityczną) najwyższych funkcjonariuszy państwa w RP:",
+    "question": "Porównując odpowiedzialność konstytucyjną i odpowiedzialność parlamentarną (polityczną) najwyższych funkcjonariuszy państwa w RP, należy stwierdzić, że:",
     "options": [
-      {"key": "A", "text": "Odpowiedzialność konstytucyjna ponoszona jest przed Trybunałem Stanu za naruszenie Konstytucji lub ustawy w związku z zajmowanym stanowiskiem (delikt konstytucyjny)."},
-      {"key": "B", "text": "Odpowiedzialność parlamentarna (polityczna) dotyczy m.in. Rady Ministrów i poszczególnych ministrów wobec Sejmu (np. instytucja wotum nieufności)."},
-      {"key": "C", "text": "Pociągnięcie do odpowiedzialności parlamentarnej (wyrażenie wotum nieufności) wymaga uprzedniego prawomocnego skazania ministra za przestępstwo."},
-      {"key": "D", "text": "Odpowiedzialność polityczna dotyczy oceny celowości i kierunków prowadzonej polityki, natomiast odpowiedzialność konstytucyjna jest odpowiedzialnością prawną za zawinione naruszenie prawa."}
+      {"key": "A", "text": "Pociągnięcie ministra do odpowiedzialności parlamentarnej (wyrażenie wotum nieufności przez Sejm) wymaga uprzedniego prawomocnego skazania go za przestępstwo."},
+      {"key": "B", "text": "Odpowiedzialność konstytucyjna przed Trybunałem Stanu służy wyłącznie ocenie politycznej celowości działań rządu, nawet bez naruszenia prawa."},
+      {"key": "C", "text": "Odpowiedzialność konstytucyjna jest odpowiedzialnością prawną przed Trybunałem Stanu za zawinione naruszenie Konstytucji lub ustawy w związku z zajmowanym stanowiskiem (delikt konstytucyjny), natomiast odpowiedzialność parlamentarna (polityczna) dotyczy oceny kierunków i celowości polityki rządu lub ministrów wobec Sejmu (m.in. wotum nieufności) i nie wymaga naruszenia prawa."},
+      {"key": "D", "text": "Zarówno odpowiedzialność konstytucyjna, jak i odpowiedzialność parlamentarna są egzekwowane wyłącznie przez Trybunał Konstytucyjny."}
     ],
-    "correct": ["A", "B", "D"],
-    "explanation": "Odpowiedzialność parlamentarna (polityczna) nie wymaga naruszenia prawa ani wyroku sądu — wystarczy utrata politycznego zaufania większości parlamentarnej. Odpowiedzialność konstytucyjna przed Trybunałem Stanu jest natomiast sformalizowaną odpowiedzialnością prawną za delikt konstytucyjny."
+    "correct": ["C"],
+    "explanation": "Odpowiedzialność parlamentarna (polityczna) przed Sejmem nie wymaga naruszenia prawa ani wyroku sądu — wystarcza utrata politycznego zaufania większości parlamentarnej. Odpowiedzialność konstytucyjna przed Trybunałem Stanu jest natomiast sformalizowaną odpowiedzialnością prawną za delikt konstytucyjny (a wobec Prezydenta RP i członków RM również za określone przestępstwa)."
   },
   {
     "id": "r17_004",
     "chapter": 17,
-    "question": "Odpowiedzialność dyscyplinarna (służbowa / zawodowa):",
+    "question": "W odniesieniu do odpowiedzialności dyscyplinarnej (służbowej lub zawodowej) prawdą jest, że:",
     "options": [
-      {"key": "A", "text": "dotyczy określonych grup zawodowych, korporacji lub środowisk (np. sędziów, prokuratorów, adwokatów, radców prawnych, studentów, żołnierzy),"},
-      {"key": "B", "text": "może być ponoszona nie tylko za naruszenie obowiązków ustawowych, ale także za naruszenie zasad etyki zawodowej lub uchybienie godności zawodu,"},
-      {"key": "C", "text": "wyklucza całkowicie możliwość jednoczesnego pociągnięcia tej samej osoby do odpowiedzialności karnej za ten sam czyn, jeśli stanowi on również przestępstwo,"},
-      {"key": "D", "text": "przewiduje swoiste kary, takie jak upomnienie, nagana, kara pieniężna, zawieszenie w prawach zawodowych czy wydalenie z zawodu (uczelni)."}
+      {"key": "A", "text": "Pociągnięcie do odpowiedzialności dyscyplinarnej wyklucza całkowicie możliwość jednoczesnego pociągnięcia tej samej osoby do odpowiedzialności karnej za ten sam czyn, jeśli stanowi on również przestępstwo."},
+      {"key": "B", "text": "Może być ponoszona wyłącznie za przestępstwa opisane w Kodeksie karnym, nigdy za naruszenie zasad etyki zawodowej ani uchybienie godności zawodu."},
+      {"key": "C", "text": "Dotyczy automatycznie każdego obywatela niezależnie od przynależności do korporacji, służby, uczelni czy grupy zawodowej."},
+      {"key": "D", "text": "Dotyczy określonych grup zawodowych, korporacji lub środowisk (np. sędziów, prokuratorów, adwokatów, radców prawnych, studentów, żołnierzy), może być ponoszona także za naruszenie etyki zawodowej lub uchybienie godności zawodu, przewiduje swoiste kary (np. upomnienie, nagana, zawieszenie, wydalenie) i jest niezależna od odpowiedzialności karnej."}
     ],
-    "correct": ["A", "B", "D"],
-    "explanation": "Odpowiedzialność dyscyplinarna jest niezależna od odpowiedzialności karnej (i cywilnej) — ten sam czyn może rodzić jednocześnie odpowiedzialność karną i dyscyplinarną (nie narusza to zasady ne bis in idem, gdyż różny jest charakter tych reżimów)."
+    "correct": ["D"],
+    "explanation": "Odpowiedzialność dyscyplinarna dotyczy wyodrębnionych środowisk zawodowych i służbowych, obejmuje także delikty etyczne i uchybienie godności zawodu, posługuje się swoistym katalogiem kar i może biec niezależnie od odpowiedzialności karnej oraz cywilnej za ten sam czyn."
   },
   {
     "id": "r17_005",
     "chapter": 17,
-    "question": "W teorii prawa rozróżnia się negatywny (retrospektywny) i pozytywny (prospektywny) aspekt odpowiedzialności prawnej. Które stwierdzenia są prawdziwe?",
+    "question": "W teorii prawa rozróżnienie na negatywny (retrospektywny) i pozytywny (prospektywny) aspekt odpowiedzialności prawnej polega na tym, że:",
     "options": [
-      {"key": "A", "text": "W aspekcie negatywnym (retrospektywnym) odpowiedzialność prawna oznacza obowiązek poniesienia przewidzianych przez prawo ujemnych konsekwencji (sankcji) za naruszenie normy prawnej lub określone zdarzenie."},
-      {"key": "B", "text": "Odpowiedzialność prawna w sensie negatywnym sprowadza się wyłącznie do wewnętrznych wyrzutów sumienia sprawcy, bez jakichkolwiek sankcji prawnych."},
-      {"key": "C", "text": "W aspekcie pozytywnym (prospektywnym) odpowiedzialność oznacza spoczywającą na podmiocie powinność należytego wykonywania powierzonych mu zadań i obowiązków na przyszłość (np. odpowiedzialność organu za powierzony dział spraw)."},
-      {"key": "D", "text": "Pojęcie odpowiedzialności prawnej dotyczy wyłącznie prawa karnego — w prawie cywilnym ani administracyjnym nie występuje."}
+      {"key": "A", "text": "w aspekcie negatywnym (retrospektywnym) oznacza ona obowiązek poniesienia przewidzianych przez prawo ujemnych konsekwencji (sankcji) za naruszenie normy lub określone zdarzenie, natomiast w aspekcie pozytywnym (prospektywnym) — powinność należytego wykonywania powierzonych zadań i obowiązków na przyszłość,"},
+      {"key": "B", "text": "w aspekcie negatywnym sprowadza się ona wyłącznie do wewnętrznych wyrzutów sumienia sprawcy, bez jakichkolwiek sankcji prawnych,"},
+      {"key": "C", "text": "w aspekcie pozytywnym polega wyłącznie na wymierzaniu najsurowszej kary pozbawienia wolności w procesie karnym,"},
+      {"key": "D", "text": "pojęcie odpowiedzialności prawnej występuje wyłącznie w prawie karnym i nie odnosi się do prawa cywilnego ani administracyjnego."}
     ],
-    "correct": ["A", "C"],
-    "explanation": "Aspekt negatywny (retrospektywny) koncentruje się na poniesieniu ujemnych skutków prawnych za przeszłe zdarzenie lub naruszenie prawa, natomiast aspekt pozytywny (prospektywny) — na rzetelnym wypełnianiu powierzonych ról i obowiązków na przyszłość."
+    "correct": ["A"],
+    "explanation": "Aspekt negatywny (retrospektywny) odpowiedzialności koncentruje się na poniesieniu ujemnych skutków prawnych za przeszłe naruszenie normy lub zdarzenie, natomiast aspekt pozytywny (prospektywny) — na rzetelnym wypełnianiu powierzonych ról i obowiązków na przyszłość."
   },
   {
     "id": "r17_006",
     "chapter": 17,
-    "question": "Do podstawowych funkcji odpowiedzialności prawnej omawianych w prawoznawstwie należą:",
+    "question": "Który z poniższych zestawów prawidłowo wymienia podstawowe funkcje odpowiedzialności prawnej omawiane w prawoznawstwie?",
     "options": [
-      {"key": "A", "text": "funkcja represyjna (wymierzenie sprawcy sprawiedliwej dolegliwości za naruszenie prawa — szczególnie istotna w prawie karnym),"},
-      {"key": "B", "text": "funkcja kompensacyjna (wyrównanie poszkodowanemu szkody majątkowej lub krzywdy niemajątkowej — kluczowa w prawie cywilnym),"},
-      {"key": "C", "text": "funkcja prewencyjna (zapobieganie naruszeniom prawa w przyszłości — zarówno w wymiarze prewencji indywidualnej wobec sprawcy, jak i prewencji ogólnej wobec społeczeństwa),"},
-      {"key": "D", "text": "funkcja wychowawcza / resocjalizacyjna (kształtowanie postaw poszanowania prawa)."}
+      {"key": "A", "text": "Wyłącznie funkcja fiskalna (zwiększanie dochodów budżetu państwa) oraz funkcja prawotwórcza (zmiana Konstytucji)."},
+      {"key": "B", "text": "Funkcja represyjna (wymierzenie dolegliwości), kompensacyjna (wyrównanie szkody lub krzywdy), prewencyjna (prewencja indywidualna i ogólna) oraz wychowawcza / resocjalizacyjna."},
+      {"key": "C", "text": "Wyłącznie funkcja represyjna, ponieważ odpowiedzialność prawna w żadnej gałęzi prawa nie zmierza do wyrównania szkody poszkodowanemu."},
+      {"key": "D", "text": "Funkcja ustawodawcza, kontrola prewencyjna ustaw oraz kodyfikacja prawa zwyczajowego."}
     ],
-    "correct": ["A", "B", "C", "D"],
-    "explanation": "Wszystkie cztery funkcje (represyjna, kompensacyjna, prewencyjna — ogólna i indywidualna — oraz wychowawcza) realizują się w różnym natężeniu w poszczególnych reżimach odpowiedzialności prawnej."
+    "correct": ["B"],
+    "explanation": "Podstawowymi funkcjami odpowiedzialności prawnej — realizującymi się z różnym natężeniem w poszczególnych jej reżimach — są funkcje: represyjna, kompensacyjna, prewencyjna (ogólna i indywidualna) oraz wychowawcza (resocjalizacyjna)."
   },
   {
     "id": "r17_007",
     "chapter": 17,
     "question": "W odniesieniu do postaci winy umyślnej (zamiaru) w prawie polskim i teorii prawa prawdą jest, że:",
     "options": [
-      {"key": "A", "text": "Zamiar bezpośredni (dolus directus) zachodzi wtedy, gdy sprawca ma świadomość popełniania czynu zabronionego i chce go popełnić."},
-      {"key": "B", "text": "Zamiar ewentualny (dolus eventualis) zachodzi wtedy, gdy sprawca w ogóle nie przewiduje możliwości popełnienia czynu zabronionego, choć powinien był ją przewidzieć."},
-      {"key": "C", "text": "Zamiar bezpośredni stanowi łagodniejszą postać winy nieumyślnej."},
-      {"key": "D", "text": "Zamiar ewentualny (dolus eventualis) zachodzi wtedy, gdy sprawca przewiduje możliwość popełnienia czynu zabronionego i na to się godzi."}
+      {"key": "A", "text": "Zamiar ewentualny (dolus eventualis) zachodzi wtedy, gdy sprawca w ogóle nie przewiduje możliwości popełnienia czynu zabronionego, choć powinien był ją przewidzieć."},
+      {"key": "B", "text": "Zamiar bezpośredni (dolus directus) stanowi łagodniejszą postać winy nieumyślnej."},
+      {"key": "C", "text": "Zamiar bezpośredni (dolus directus) zachodzi wtedy, gdy sprawca ma świadomość popełniania czynu zabronionego i chce go popełnić, natomiast zamiar ewentualny (dolus eventualis) — gdy sprawca przewiduje możliwość popełnienia czynu zabronionego i na to się godzi."},
+      {"key": "D", "text": "Zamiar ewentualny zachodzi wtedy, gdy sprawca przewiduje możliwość popełnienia czynu, lecz bezpodstawnie przypuszcza, że tego uniknie."}
     ],
-    "correct": ["A", "D"],
-    "explanation": "Wina umyślna obejmuje zamiar bezpośredni (sprawca chce popełnić czyn) oraz zamiar ewentualny/wynikowy (sprawca przewiduje możliwość popełnienia czynu i godzi się na to). Nieprzewidywanie możliwości popełnienia czynu mimo powinności to niedbalstwo (wina nieumyślna)."
+    "correct": ["C"],
+    "explanation": "Wina umyślna obejmuje zamiar bezpośredni (sprawca chce popełnić czyn) oraz zamiar ewentualny/wynikowy (sprawca przewiduje możliwość popełnienia czynu i godzi się na to). Przypuszczanie, że się czynu uniknie, to lekkomyślność, a nieprzewidywanie mimo powinności — niedbalstwo (obie to postacie winy nieumyślnej)."
   },
   {
     "id": "r17_008",
     "chapter": 17,
-    "question": "W odniesieniu do postaci winy nieumyślnej (lekkomyślności i niedbalstwa) prawdą jest, że:",
+    "question": "W odniesieniu do postaci winy nieumyślnej prawdą jest, że:",
     "options": [
       {"key": "A", "text": "Lekkomyślność zachodzi wtedy, gdy sprawca chce popełnić czyn zabroniony i starannie go planuje."},
-      {"key": "B", "text": "Lekkomyślność (świadoma nieumyślność) zachodzi wtedy, gdy sprawca przewiduje możliwość popełnienia czynu zabronionego (wyrządzenia szkody), lecz bezpodstawnie przypuszcza, że tego uniknie."},
-      {"key": "C", "text": "Niedbalstwo (nieświadoma nieumyślność) zachodzi wtedy, gdy sprawca nie przewiduje możliwości popełnienia czynu (wyrządzenia szkody), choć przy zachowaniu wymaganej ostrożności mógł i powinien był ją przewidzieć."},
-      {"key": "D", "text": "Czyn popełniony nieumyślnie nigdy nie może rodzić odpowiedzialności cywilnej ani karnej."}
+      {"key": "B", "text": "Czyn popełniony nieumyślnie nigdy nie może rodzić odpowiedzialności cywilnej ani karnej."},
+      {"key": "C", "text": "Niedbalstwo polega na tym, że sprawca przewiduje możliwość wyrządzenia szkody i świadomie się na to godzi."},
+      {"key": "D", "text": "Lekkomyślność (świadoma nieumyślność) zachodzi wtedy, gdy sprawca przewiduje możliwość popełnienia czynu lub wyrządzenia szkody, lecz bezpodstawnie przypuszcza, że tego uniknie, natomiast niedbalstwo (nieświadoma nieumyślność) — gdy nie przewiduje tej możliwości, choć przy zachowaniu wymaganej ostrożności mógł i powinien był ją przewidzieć."}
     ],
-    "correct": ["B", "C"],
-    "explanation": "Wina nieumyślna przybiera postać lekkomyślności (sprawca przewiduje skutek, ale bezpodstawnie liczy na jego uniknięcie) albo niedbalstwa (nie przewiduje, choć mógł i powinien). Może ona rodzić zarówno odpowiedzialność cywilną (art. 415 KC), jak i karną (gdy ustawa tak stanowi)."
+    "correct": ["D"],
+    "explanation": "Wina nieumyślna przybiera postać lekkomyślności (świadoma nieumyślność) albo niedbalstwa (nieświadoma nieumyślność). Może ona rodzić zarówno odpowiedzialność cywilną (art. 415 KC), jak i karną (gdy ustawa wyraźnie tak stanowi)."
   },
   {
     "id": "r17_009",
@@ -132,15 +132,15 @@
   {
     "id": "r17_011",
     "chapter": 17,
-    "question": "W odniesieniu do pojęcia szkody majątkowej (odszkodowania) oraz krzywdy niemajątkowej (zadośćuczynienia) w prawie cywilnym prawdą jest, że:",
+    "question": "W odniesieniu do szkody majątkowej oraz krzywdy niemajątkowej w polskim prawie cywilnym prawdą jest, że:",
     "options": [
-      {"key": "A", "text": "Szkoda majątkowa obejmuje zarówno stratę rzeczywistą (damnum emergens — uszczerbek w istniejącym majątku), jak i utracone korzyści (lucrum cessans — korzyści, które poszkodowany mógłby osiągnąć, gdyby mu szkody nie wyrządzono)."},
-      {"key": "B", "text": "Lucrum cessans oznacza wyłącznie cierpienie psychiczne, a damnum emergens — karę grzywny orzeczoną w procesie karnym."},
-      {"key": "C", "text": "Zadośćuczynienie pieniężne służy kompensacie krzywdy (szkody niemajątkowej — cierpień fizycznych i psychicznych, np. w razie uszkodzenia ciała, rozstroju zdrowia lub naruszenia dóbr osobistych)."},
-      {"key": "D", "text": "Polskie prawo cywilne nie pozwala na dochodzenie utraconych korzyści (lucrum cessans), ograniczając odszkodowanie zawsze do samej straty rzeczywistej."}
+      {"key": "A", "text": "Naprawienie szkody majątkowej obejmuje co do zasady stratę rzeczywistą (damnum emergens) oraz utracone korzyści (lucrum cessans — art. 361 § 2 KC), natomiast do kompensaty krzywdy (szkody niemajątkowej, tj. cierpień fizycznych i psychicznych) służy zadośćuczynienie pieniężne."},
+      {"key": "B", "text": "Polskie prawo cywilne nie pozwala na dochodzenie utraconych korzyści (lucrum cessans), ograniczając odszkodowanie zawsze do samej straty rzeczywistej."},
+      {"key": "C", "text": "Lucrum cessans oznacza wyłącznie cierpienie psychiczne poszkodowanego, a damnum emergens — karę grzywny orzeczoną w procesie karnym."},
+      {"key": "D", "text": "Zadośćuczynienie pieniężne przysługuje wyłącznie za zniszczenie rzeczy ruchomej, nigdy za uszkodzenie ciała lub naruszenie dóbr osobistych."}
     ],
-    "correct": ["A", "C"],
-    "explanation": "Zgodnie z art. 361 § 2 KC naprawienie szkody majątkowej obejmuje w braku odmiennego przepisu straty rzeczywiste (damnum emergens) oraz utracone korzyści (lucrum cessans). Krzywda niemajątkowa wyrównywana jest natomiast w drodze zadośćuczynienia."
+    "correct": ["A"],
+    "explanation": "Zgodnie z art. 361 § 2 KC naprawienie szkody majątkowej obejmuje (w braku odmiennego przepisu lub postanowienia umowy) straty rzeczywiste (damnum emergens) oraz utracone korzyści (lucrum cessans). Krzywda niemajątkowa wyrównywana jest w drodze zadośćuczynienia."
   },
   {
     "id": "r17_012",
@@ -148,25 +148,25 @@
     "question": "W odniesieniu do odpowiedzialności solidarnej oraz odpowiedzialności za cudzy czyn w prawie cywilnym prawdą jest, że:",
     "options": [
       {"key": "A", "text": "Odpowiedzialność solidarna kilku sprawców szkody oznacza, że poszkodowany może żądać od każdego z nich wyłącznie równej, ułamkowej części odszkodowania."},
-      {"key": "B", "text": "Przy odpowiedzialności solidarnej sprawców (np. art. 441 KC) poszkodowany może żądać naprawienia całej szkody od wszystkich łącznie, od kilku z nich albo od każdego z osobna, a zaspokojenie przez jednego zwalnia pozostałych (z możliwością rozliczeń regresowych między sprawcami)."},
-      {"key": "C", "text": "Prawo cywilne w ogóle nie dopuszcza odpowiedzialności za cudzy czyn."},
-      {"key": "D", "text": "Przykładem odpowiedzialności za cudzy czyn jest m.in. odpowiedzialność pracodawcy za szkodę wyrządzoną osobie trzeciej przez pracownika przy wykonywaniu obowiązków pracowniczych (art. 120 KP) lub odpowiedzialność zwierzchnika za szkodę wyrządzoną z winy podwładnego przy wykonywaniu powierzonej mu czynności (art. 430 KC)."}
+      {"key": "B", "text": "Polskie prawo cywilne ani prawo pracy nie dopuszczają w żadnym przypadku odpowiedzialności za cudzy czyn."},
+      {"key": "C", "text": "Zaspokojenie całej szkody przez jednego ze sprawców odpowiedzialnych solidarnie nie zwalnia pozostałych dłużników wobec poszkodowanego."},
+      {"key": "D", "text": "Przy odpowiedzialności solidarnej (art. 366, 441 KC) poszkodowany może żądać naprawienia całej szkody od wszystkich sprawców łącznie, od kilku lub od każdego z osobna (zaspokojenie przez jednego zwalnia pozostałych z możliwością rozliczeń regresowych), a prawo przewiduje także odpowiedzialność za cudzy czyn (np. pracodawcy z art. 120 KP lub zwierzchnika za szkodę wyrządzoną z winy podwładnego z art. 430 KC)."}
     ],
-    "correct": ["B", "D"],
-    "explanation": "Istotą odpowiedzialności solidarnej dłużników (art. 366 i 441 KC) jest możliwość dochodzenia przez wierzyciela całości świadczenia od każdego ze współdłużników. Prawo cywilne (i pracy) przewiduje też liczne przypadki odpowiedzialności za cudzy czyn."
+    "correct": ["D"],
+    "explanation": "Istotą odpowiedzialności solidarnej dłużników (art. 366 i 441 KC) jest możliwość dochodzenia przez wierzyciela całości świadczenia od każdego ze współdłużników (spełnienie świadczenia przez jednego zwalnia pozostałych i otwiera drogę do regresu). Przykładem odpowiedzialności za cudzy czyn są m.in. art. 120 KP oraz art. 430 KC."
   },
   {
     "id": "r17_013",
     "chapter": 17,
-    "question": "Do podstawowych konstytucyjnych i ustawowych gwarancji odpowiedzialności karnej w Polsce (art. 42–43 Konstytucji RP) należą:",
+    "question": "W odniesieniu do konstytucyjnych gwarancji odpowiedzialności karnej w Polsce (art. 42–43 Konstytucji RP) prawdą jest, że:",
     "options": [
-      {"key": "A", "text": "zasada nullum crimen, nulla poena sine lege (odpowiedzialność wyłącznie za czyn zabroniony pod groźbą kary przez ustawę obowiązującą w czasie jego popełnienia oraz zakaz retroakcji na niekorzyść sprawcy),"},
-      {"key": "B", "text": "zasada in dubio pro reo — nakaz rozstrzygania niedających się usunąć wątpliwości na korzyść oskarżonego,"},
-      {"key": "C", "text": "5-letni okres przedawnienia ścigania zbrodni wojennych i zbrodni przeciwko ludzkości,"},
-      {"key": "D", "text": "nieprzedawnialność zbrodni wojennych i zbrodni przeciwko ludzkości (art. 43 Konstytucji RP)."}
+      {"key": "A", "text": "Zbrodnie wojenne i zbrodnie przeciwko ludzkości ulegają w Polsce przedawnieniu po upływie 5 lat od ich popełnienia."},
+      {"key": "B", "text": "Konstytucja RP dopuszcza skazanie za czyn nieobjęty ustawą w chwili jego popełnienia, jeśli zakaz taki ustanowił minister w rozporządzeniu."},
+      {"key": "C", "text": "Konstytucja gwarantuje zasadę nullum crimen, nulla poena sine lege (wraz z zakazem retroakcji na niekorzyść sprawcy), domniemanie niewinności (związane z regułą in dubio pro reo) oraz nieprzedawnialność zbrodni wojennych i zbrodni przeciwko ludzkości (art. 43 Konstytucji RP)."},
+      {"key": "D", "text": "Zasada in dubio pro reo nakazuje sądowi rozstrzygać wszelkie niedające się usunąć wątpliwości dowodowe na korzyść oskarżyciela."}
     ],
-    "correct": ["A", "B", "D"],
-    "explanation": "Konstytucja RP gwarantuje zasady nullum crimen sine lege, domniemania niewinności i in dubio pro reo, a w art. 43 wprost wyłącza przedawnienie w stosunku do zbrodni wojennych i zbrodni przeciwko ludzkości."
+    "correct": ["C"],
+    "explanation": "Art. 42 Konstytucji RP ustanawia gwarancje nullum crimen sine lege, prawa do obrony i domniemania niewinności (ściśle powiązanego z regułą in dubio pro reo z art. 5 § 2 KPK), zaś art. 43 wprost wyłącza przedawnienie w stosunku do zbrodni wojennych i zbrodni przeciwko ludzkości."
   },
   {
     "id": "r17_014",
@@ -197,15 +197,15 @@
   {
     "id": "r17_016",
     "chapter": 17,
-    "question": "W odniesieniu do odpowiedzialności administracyjnej (administracyjnoprawnej) prawdą jest, że:",
+    "question": "W odniesieniu do odpowiedzialności administracyjnej (administracyjnoprawnej) w Polsce prawdą jest, że:",
     "options": [
-      {"key": "A", "text": "Polega m.in. na nakładaniu przez organy administracji publicznej administracyjnych kar pieniężnych lub innych sankcji (np. cofnięcie zezwolenia) za naruszenie obowiązków prawa administracyjnego (delikt administracyjny)."},
-      {"key": "B", "text": "Może być orzekana wyłącznie przez sądy karne po udowodnieniu sprawcy winy umyślnej w zamiarze bezpośrednim."},
-      {"key": "C", "text": "Ma co do zasady charakter obiektywny (za sam fakt deliktu administracyjnego, niezależnie od winy), choć przepisy (np. dział IVa KPA) przewidują reguły wymiaru (miarkowania) kary, wyłączenie ukarania w przypadku siły wyższej (art. 189e KPA) oraz przesłanki odstąpienia od nałożenia kary (art. 189f KPA)."},
-      {"key": "D", "text": "Decyzje organów nakładające administracyjne kary pieniężne są w Polsce wyłączone spod jakiejkolwiek kontroli sądowej."}
+      {"key": "A", "text": "Może być orzekana wyłącznie przez sądy karne po udowodnieniu sprawcy winy umyślnej w zamiarze bezpośrednim."},
+      {"key": "B", "text": "Polega m.in. na nakładaniu przez organy administracji administracyjnych kar pieniężnych lub innych sankcji (np. cofnięcie zezwolenia) za delikt administracyjny i ma co do zasady charakter obiektywny (niezależny od winy), przy czym dział IVa KPA przewiduje reguły wymiaru kary, wyłączenie ukarania wskutek siły wyższej (art. 189e KPA) oraz przesłanki odstąpienia od nałożenia kary (art. 189f KPA), a decyzje te podlegają kontroli sądowej."},
+      {"key": "C", "text": "Decyzje organów nakładające administracyjne kary pieniężne są w Polsce wyłączone spod jakiejkolwiek kontroli sądowej."},
+      {"key": "D", "text": "W świetle KPA wystąpienie siły wyższej (art. 189e KPA) nigdy nie wyłącza ukarania, a organ nie może odstąpić od nałożenia administracyjnej kary pieniężnej nawet przy znikomej wadze naruszenia."}
     ],
-    "correct": ["A", "C"],
-    "explanation": "Odpowiedzialność administracyjna jest egzekwowana w postępowaniu administracyjnym (podlegającym kontroli sądów administracyjnych lub powszechnych) i opiera się co do zasady na obiektywnym fakcie naruszenia obowiązku administracyjnego (z ustawowymi regułami wymiaru i odstąpienia z KPA)."
+    "correct": ["B"],
+    "explanation": "Odpowiedzialność administracyjna jest egzekwowana przez organy administracji (pod kontrolą sądów administracyjnych lub powszechnych) i opiera się co do zasady na obiektywnym fakcie deliktu administracyjnego, przy czym dział IVa KPA wprowadza m.in. dyrektywy wymiaru kary, wyłączenie ukarania w razie siły wyższej (art. 189e KPA) oraz przesłanki odstąpienia od nałożenia kary (art. 189f KPA)."
   },
   {
     "id": "r17_017",
@@ -223,14 +223,14 @@
   {
     "id": "r17_018",
     "chapter": 17,
-    "question": "Porównując odpowiedzialność kontraktową (ex contractu) oraz deliktową (ex delicto) w prawie cywilnym, należy stwierdzić, że:",
+    "question": "Porównując odpowiedzialność kontraktową (ex contractu) oraz deliktową (ex delicto) w polskim prawie cywilnym, należy stwierdzić, że:",
     "options": [
-      {"key": "A", "text": "Odpowiedzialność kontraktowa (ex contractu, art. 471 KC) wynika z niewykonania lub nienależytego wykonania wcześniej istniejącego zobowiązania."},
-      {"key": "B", "text": "Odpowiedzialność deliktowa (ex delicto, art. 415 i n. KC) powstaje wskutek wyrządzenia szkody czynem niedozwolonym, także wtedy, gdy stron nie łączyła wcześniej żadna umowa."},
-      {"key": "C", "text": "W odpowiedzialności kontraktowej (art. 471 KC) obowiązuje domniemanie winy dłużnika (to dłużnik musi wykazać brak swojej winy), natomiast w deliktowej na zasadzie winy (art. 415 KC) ciężar udowodnienia winy sprawcy spoczywa co do zasady na poszkodowanym."},
-      {"key": "D", "text": "W prawie polskim dopuszczalny jest zbieg roszczeń z odpowiedzialności kontraktowej i deliktowej (art. 443 KC), jeżeli niewykonanie zobowiązania stanowi zarazem czyn niedozwolony."}
+      {"key": "A", "text": "Odpowiedzialność kontraktowa (art. 471 KC) wynika z niewykonania lub nienależytego wykonania istniejącego zobowiązania przy domniemaniu winy dłużnika, odpowiedzialność deliktowa (art. 415 i n. KC) powstaje wskutek czynu niedozwolonego (przy zasadzie winy ciężar dowodu spoczywa co do zasady na poszkodowanym), a w razie zbiegu dopuszczalny jest zbieg roszczeń (art. 443 KC)."},
+      {"key": "B", "text": "W odpowiedzialności kontraktowej (art. 471 KC) ciężar udowodnienia winy dłużnika spoczywa zawsze na wierzycielu, natomiast w deliktowej na zasadzie winy (art. 415 KC) obowiązuje ustawowe domniemanie winy sprawcy."},
+      {"key": "C", "text": "Odpowiedzialność deliktowa (ex delicto) może powstać wyłącznie między stronami, które wcześniej zawarły pisemną umowę cywilnoprawną."},
+      {"key": "D", "text": "Polski Kodeks cywilny (art. 443 KC) bezwzględnie zakazuje zbiegu roszczeń z odpowiedzialności kontraktowej i deliktowej."}
     ],
-    "correct": ["A", "B", "C", "D"],
-    "explanation": "Wszystkie cztery tezy poprawnie ujmują różnice (źródło zobowiązania, rozkład ciężaru dowodu winy) oraz wzajemną relację (zbieg roszczeń z art. 443 KC) między odpowiedzialnością ex contractu i ex delicto."
+    "correct": ["A"],
+    "explanation": "Odpowiedzialność ex contractu (art. 471 KC) zakłada istniejące zobowiązanie i domniemanie winy dłużnika, natomiast odpowiedzialność ex delicto (art. 415 i n. KC) powstaje wskutek czynu niedozwolonego (również bez uprzedniej umowy) i przy zasadzie winy wymaga co do zasady udowodnienia winy przez poszkodowanego. Art. 443 KC dopuszcza zbieg roszczeń z obu reżimów."
   }
 ]

@@ -2,132 +2,132 @@
   {
     "id": "r06_001",
     "chapter": 6,
-    "question": "Do podstawowych cech (elementów) państwa w klasycznej trójelementowej koncepcji Georga Jellinka należą:",
+    "question": "Jakie trzy podstawowe elementy tworzą państwo w klasycznej trójelementowej koncepcji Georga Jellinka?",
     "options": [
-      {"key": "A", "text": "ludność,"},
-      {"key": "B", "text": "terytorium,"},
-      {"key": "C", "text": "władza najwyższa (suwerenna),"},
-      {"key": "D", "text": "konstytucja pisana uchwalona w referendum ogólnokrajowym."}
+      {"key": "A", "text": "Konstytucja pisana uchwalona w referendum, parlament dwuizbowy oraz trybunał konstytucyjny."},
+      {"key": "B", "text": "Jednolity etnicznie naród, własna waluta narodowa oraz członkostwo w Organizacji Narodów Zjednoczonych."},
+      {"key": "C", "text": "Ludność, terytorium oraz władza najwyższa (suwerenna)."},
+      {"key": "D", "text": "Rząd parlamentarny, gospodarka wolnorynkowa oraz rozbudowany samorząd terytorialny."}
     ],
-    "correct": ["A", "B", "C"],
-    "explanation": "Klasyczna definicja G. Jellinka wskazuje trzy konieczne elementy państwa: ludność, terytorium oraz władzę suwerenną. Państwo może istnieć także bez jednolitej konstytucji pisanej (np. Wielka Brytania)."
+    "correct": ["C"],
+    "explanation": "Klasyczna definicja G. Jellinka wskazuje trzy konieczne elementy państwa: ludność, terytorium oraz władzę suwerenną. Państwo może istnieć również bez jednolitej konstytucji pisanej (np. Wielka Brytania) czy jednolitego etnicznie narodu."
   },
   {
     "id": "r06_002",
     "chapter": 6,
-    "question": "Do podstawowych standardów współczesnego demokratycznego państwa prawnego zalicza się:",
+    "question": "Które z poniższych stwierdzeń prawidłowo opisuje standardy współczesnego demokratycznego państwa prawnego?",
     "options": [
-      {"key": "A", "text": "zasadę legalizmu, w myśl której organy władzy publicznej działają na podstawie i w granicach prawa,"},
-      {"key": "B", "text": "podział i równoważenie się władz oraz niezawisłość sędziowską,"},
-      {"key": "C", "text": "zasadę, że obywatel może czynić wyłącznie to, na co prawo wyraźnie mu zezwala,"},
-      {"key": "D", "text": "ochronę praw podstawowych jednostki oraz kontrolę konstytucyjności prawa."}
+      {"key": "A", "text": "Wobec obywateli obowiązuje zasada, że wolno im czynić wyłącznie to, na co ustawa wyraźnie im zezwala, bez domniemania wolności jednostki."},
+      {"key": "B", "text": "Organy władzy publicznej mogą podejmować każde działanie władcze, którego nie zakazuje im wprost żaden przepis obowiązującej ustawy."},
+      {"key": "C", "text": "Zasada podziału władz wyklucza istnienie niezawisłych sądów oraz sądowej kontroli konstytucyjności ustaw uchwalonych przez parlament."},
+      {"key": "D", "text": "Organy władzy publicznej działają na podstawie i w granicach prawa (zasada legalizmu), władze podlegają podziałowi i równoważeniu, sędziowie są niezawiśli, a prawa podstawowe jednostki podlegają ochronie."}
     ],
-    "correct": ["A", "B", "D"],
-    "explanation": "W demokratycznym państwie prawnym zasada „dozwolone jest tylko to, na co prawo wyraźnie zezwala” odnosi się do organów władzy publicznej (legalizm), natomiast wobec obywateli obowiązuje zasada: co nie jest prawem zakazane, jest dozwolone."
+    "correct": ["D"],
+    "explanation": "W demokratycznym państwie prawnym zasada legalizmu („dozwolone jest tylko to, na co prawo wyraźnie zezwala”) wiąże organy władzy publicznej, natomiast wobec obywateli obowiązuje domniemanie wolności („co nie jest prawem zakazane, jest dozwolone”). Standardem są też podział władz, niezawisłość sędziowska, ochrona praw jednostki i kontrola konstytucyjności prawa."
   },
   {
     "id": "r06_003",
     "chapter": 6,
-    "question": "W relacji między prawem a polityką:",
+    "question": "Które z poniższych stwierdzeń trafnie ujmuje relację między prawem a polityką w państwie prawnym?",
     "options": [
-      {"key": "A", "text": "Prawo może pełnić funkcję instrumentu realizacji celów politycznych (instrumentalizacja prawa)."},
-      {"key": "B", "text": "W państwie prawnym prawo wyznacza ramy i granice dopuszczalnych działań politycznych."},
-      {"key": "C", "text": "Praworządność materialna wymaga jedynie formalnej poprawności uchwalenia ustawy, bez względu na jej treść."},
-      {"key": "D", "text": "Nadmierna instrumentalizacja prawa zagraża jego stabilności oraz zaufaniu obywateli do państwa."}
+      {"key": "A", "text": "Prawo i polityka są sferami całkowicie od siebie odizolowanymi — ustawodawstwo nigdy nie pełni funkcji instrumentu realizacji celów politycznych."},
+      {"key": "B", "text": "Prawo może służyć realizacji celów politycznych, lecz zarazem wyznacza ramy i granice dopuszczalnych działań politycznych, a jego nadmierna instrumentalizacja zagraża stabilności prawa i zaufaniu obywateli."},
+      {"key": "C", "text": "W państwie prawnym bieżąca wola większości parlamentarnej stoi zawsze ponad normami konstytucji i może dowolnie pomijać procedury prawne."},
+      {"key": "D", "text": "Im bardziej doraźna i częsta jest instrumentalizacja prawa przez rządzących, tym większą stabilność i autorytet uzyskuje cały porządek prawny."}
     ],
-    "correct": ["A", "B", "D"],
-    "explanation": "Praworządność formalna polega na przestrzeganiu prawa obowiązującego niezależnie od jego treści; praworządność materialna wymaga dodatkowo, aby samo prawo odpowiadało określonym standardom aksjologicznym (np. prawom człowieka, sprawiedliwości)."
+    "correct": ["B"],
+    "explanation": "Prawo pozostaje w ścisłej relacji z polityką — stanowi środek realizacji programów politycznych, ale w państwie prawnym wyznacza jednocześnie granice działania władzy. Skrajna instrumentalizacja podważa stabilność prawa i zaufanie obywateli."
   },
   {
     "id": "r06_004",
     "chapter": 6,
-    "question": "Które z poniższych stwierdzeń dotyczą pojęcia suwerenności państwa?",
+    "question": "Które z poniższych stwierdzeń prawidłowo charakteryzuje pojęcie suwerenności państwa?",
     "options": [
-      {"key": "A", "text": "Suwerenność wewnętrzna oznacza najwyższą władzę państwa wobec podmiotów znajdujących się na jego terytorium (całowładność)."},
-      {"key": "B", "text": "Suwerenność zewnętrzna oznacza niezależność państwa w stosunkach z innymi państwami (samowładność)."},
-      {"key": "C", "text": "Dobrowolne przystąpienie do organizacji międzynarodowej całkowicie i automatycznie pozbawia państwo podmiotowości prawnomiędzynarodowej."},
-      {"key": "D", "text": "Współcześnie dyskutuje się o ewolucji klasycznego pojęcia suwerenności w warunkach integracji ponadnarodowej (np. UE)."}
+      {"key": "A", "text": "Suwerenność wewnętrzna oznacza najwyższą władzę państwa wobec podmiotów znajdujących się na jego terytorium (całowładność), a suwerenność zewnętrzna — niezależność państwa w stosunkach z innymi państwami (samowładność)."},
+      {"key": "B", "text": "Dobrowolne przystąpienie państwa do organizacji międzynarodowej (np. UE lub ONZ) automatycznie i całkowicie pozbawia je podmiotowości prawnomiędzynarodowej."},
+      {"key": "C", "text": "Suwerenność wewnętrzna oznacza, że organy władzy państwowej nie są w żaden sposób związane normami własnej konstytucji."},
+      {"key": "D", "text": "Suwerenność zewnętrzna polega na uprawnieniu państwa do jednostronnego narzucania własnych ustaw sąsiednim państwom."}
     ],
-    "correct": ["A", "B", "D"],
-    "explanation": "Suwerenność ma aspekt wewnętrzny (całowładność) i zewnętrzny (samowładność). Członkostwo w organizacjach międzynarodowych (w tym UE) oznacza przekazanie wykonywania części kompetencji, ale nie likwiduje podmiotowości prawnomiędzynarodowej państwa."
+    "correct": ["A"],
+    "explanation": "Suwerenność ma aspekt wewnętrzny (całowładność na terytorium państwa) oraz zewnętrzny (samowładność — niezależność w stosunkach międzynarodowych). Członkostwo w organizacjach międzynarodowych, w tym UE, wiąże się z przekazaniem wykonywania części kompetencji, ale nie likwiduje podmiotowości prawnomiędzynarodowej państwa."
   },
   {
     "id": "r06_005",
     "chapter": 6,
-    "question": "Zgodnie z klasyczną socjologiczną definicją państwa sformułowaną przez Maxa Webera:",
+    "question": "Co stanowi istotę klasycznej socjologicznej definicji państwa sformułowanej przez Maxa Webera?",
     "options": [
-      {"key": "A", "text": "Państwo jest wspólnotą ludzką, która na określonym terytorium skutecznie rości sobie monopol na prawomocne (legalne) użycie przemocy fizycznej."},
-      {"key": "B", "text": "Państwo jest organizacją w pełni dobrowolną, spod której władztwa jednostka może w każdej chwili jednostronnie się wyłączyć, przebywając na jego terytorium."},
-      {"key": "C", "text": "Inne podmioty lub jednostki mogą stosować przymus fizyczny tylko w takim zakresie, w jakim państwo na to zezwala (np. w ramach obrony koniecznej)."},
-      {"key": "D", "text": "Legitymizacja władzy nie ma żadnego znaczenia dla trwałości państwa, ponieważ wystarcza naga siła fizyczna."}
+      {"key": "A", "text": "Państwo jest organizacją w pełni dobrowolną, spod której władztwa jednostka może w każdej chwili jednostronnie się wyłączyć, przebywając na jego terytorium."},
+      {"key": "B", "text": "Państwo opiera swoje trwanie wyłącznie na nagiej sile fizycznej, a legitymizacja władzy nie ma żadnego znaczenia dla trwałości panowania."},
+      {"key": "C", "text": "Państwo jest wspólnotą ludzką, która na określonym terytorium skutecznie rości sobie monopol na prawomocne (legalne) użycie przemocy fizycznej."},
+      {"key": "D", "text": "Państwo to wyłącznie zbiór norm konstytucyjnych, całkowicie niezależny od jakiegokolwiek aparatu przymusu."}
     ],
-    "correct": ["A", "C"],
-    "explanation": "Max Weber zdefiniował państwo przez monopol na legalne (prawomocne) stosowanie przemocy fizycznej na danym terytorium. Państwo jest organizacją przymusową, a trwałość jego panowania wymaga legitymizacji."
+    "correct": ["C"],
+    "explanation": "Max Weber zdefiniował państwo przez monopol na legalne (prawomocne) użycie przemocy fizycznej na określonym terytorium. Inne podmioty mogą stosować przymus jedynie w zakresie dozwolonym przez państwo (np. w ramach obrony koniecznej), a trwałość panowania wymaga legitymizacji."
   },
   {
     "id": "r06_006",
     "chapter": 6,
-    "question": "W klasycznej typologii Maxa Webera wyróżnia się trzy idealne typy legitymizacji (uprawomocnienia) władzy:",
+    "question": "Jakie trzy idealne typy legitymizacji (uprawomocnienia) władzy wyróżnił Max Weber?",
     "options": [
-      {"key": "A", "text": "legitymizację tradycyjną — opartą na wierze w uświęconą moc tradycji i dziedzicznego autorytetu władcy,"},
-      {"key": "B", "text": "legitymizację charyzmatyczną — opartą na oddaniu przywódcy, któremu przypisuje się nadzwyczajne cechy osobowościowe lub misję,"},
-      {"key": "C", "text": "legitymizację legalną (racjonalną) — opartą na przekonaniu o słuszności reguł prawnych ustanowionych w prawem przewidzianym trybie oraz legalności kompetencji organów,"},
-      {"key": "D", "text": "legitymizację wyłącznie teokratyczną jako jedyną występującą we współczesnych państwach demokratycznych."}
+      {"key": "A", "text": "Legitymizację monarchiczną (opartą na koronie), republikańską (opartą na wyborach) oraz teokratyczną (opartą na władzy kapłanów)."},
+      {"key": "B", "text": "Legitymizację ustawodawczą (parlamentarną), wykonawczą (rządową) oraz sądowniczą (orzeczniczą)."},
+      {"key": "C", "text": "Legitymizację ekonomiczną (opartą na własności), militarną (opartą na sile armii) oraz ideologiczną (opartą na propagandzie)."},
+      {"key": "D", "text": "Legitymizację tradycyjną (opartą na uświęconej tradycji), charyzmatyczną (opartą na nadzwyczajnych cechach przywódcy) oraz legalną / racjonalną (opartą na przekonaniu o legalności bezosobowych reguł i kompetencji)."}
     ],
-    "correct": ["A", "B", "C"],
-    "explanation": "Max Weber wyróżnił trzy idealne typy legitymizacji panowania: tradycyjną, charyzmatyczną i legalną (racjonalną). We współczesnych demokracjach dominuje legitymizacja legalno-racjonalna."
+    "correct": ["D"],
+    "explanation": "Max Weber wyróżnił trzy idealne typy legitymizacji panowania: tradycyjną, charyzmatyczną oraz legalną (racjonalną), która dominuje we współczesnych państwach demokratycznych."
   },
   {
     "id": "r06_007",
     "chapter": 6,
-    "question": "W odniesieniu do relacji między legalnością a legitymizacją (uprawomocnieniem) władzy państwowej prawdą jest, że:",
+    "question": "Jak przedstawia się relacja między legalnością a legitymizacją (uprawomocnieniem) władzy państwowej?",
     "options": [
-      {"key": "A", "text": "Legalność i legitymizacja są pojęciami całkowicie tożsamymi — każda władza ustanowiona zgodnie z procedurą prawną cieszy się automatycznie społecznym uprawomocnieniem."},
-      {"key": "B", "text": "Legalność oznacza zgodność nabycia i sprawowania władzy z obowiązującym prawem, natomiast legitymizacja oznacza społeczne uznanie władzy za prawowitą i zasługującą na posłuszeństwo."},
-      {"key": "C", "text": "Władza może być formalnie legalna, a zarazem pozbawiona legitymizacji społecznej, jak również władza przejęta nielegalnie (np. w drodze rewolucji) może z czasem uzyskać legitymizację."},
-      {"key": "D", "text": "W ramach legitymizacji legalno-racjonalnej posłuszeństwo okazuje się wyłącznie konkretnej osobie przywódcy, a nie bezosobowym normom prawnym i urzędom."}
+      {"key": "A", "text": "Legalność i legitymizacja są pojęciami całkowicie tożsamymi — każda władza ustanowiona zgodnie z procedurą prawną cieszy się automatycznie społecznym uznaniem."},
+      {"key": "B", "text": "Legalność oznacza zgodność nabycia i sprawowania władzy z prawem, a legitymizacja — społeczne uznanie władzy za prawowitą; oba wymiary mogą się rozchodzić (władza legalna może nie mieć legitymizacji, a przejęta nielegalnie może ją z czasem uzyskać)."},
+      {"key": "C", "text": "W ramach legitymizacji legalno-racjonalnej posłuszeństwo okazuje się wyłącznie konkretnej osobie przywódcy, z pominięciem bezosobowych norm prawnych i urzędów."},
+      {"key": "D", "text": "Władza przejęta w sposób nielegalny (np. w drodze rewolucji) nigdy i w żadnych okolicznościach nie może uzyskać legitymizacji społecznej."}
     ],
-    "correct": ["B", "C"],
-    "explanation": "Legalność (zgodność z prawem) nie jest tożsama z legitymizacją (społecznym uznaniem prawowitości władzy) — oba wymiary mogą się rozchodzić. W Weberowskim typie legitymizacji legalno-racjonalnej posłuszeństwo okazuje się bezosobowym, legalnie ustanowionym normom i urzędom, a nie osobie rządzącego."
+    "correct": ["B"],
+    "explanation": "Legalność (zgodność z prawem) nie jest tożsama z legitymizacją (społecznym uznaniem prawowitości władzy) — oba wymiary mogą się rozchodzić. W Weberowskim typie legitymizacji legalno-racjonalnej posłuszeństwo okazuje się bezosobowym regułom i urzędom, nie zaś osobie rządzącego."
   },
   {
     "id": "r06_008",
     "chapter": 6,
-    "question": "W klasyfikacji funkcji państwa przedstawianej w prawoznawstwie:",
+    "question": "Które z poniższych stwierdzeń prawidłowo przedstawia klasyfikację funkcji państwa na wewnętrzne i zewnętrzne?",
     "options": [
-      {"key": "A", "text": "Funkcja zewnętrzna państwa polega na rozstrzyganiu sporów cywilnych między obywatelami przez sądy rejonowe."},
-      {"key": "B", "text": "Do funkcji wewnętrznych zalicza się m.in. funkcję prawodawczą, porządkową (zapewnienie bezpieczeństwa), administracyjno-regulacyjną oraz socjalną i kulturalno-oświatową."},
-      {"key": "C", "text": "Współczesne państwo całkowicie rezygnuje z funkcji wewnętrznych na rzecz prywatnych przedsiębiorstw."},
-      {"key": "D", "text": "Do funkcji zewnętrznych należą ochrona suwerenności i bezpieczeństwa terytorialnego oraz prowadzenie polityki zagranicznej i współpracy międzynarodowej."}
+      {"key": "A", "text": "Do funkcji wewnętrznych należą m.in. funkcja prawodawcza, porządkowa (zapewnienie bezpieczeństwa), administracyjno-regulacyjna, socjalna i kulturalno-oświatowa, natomiast do zewnętrznych — ochrona suwerenności i granic oraz prowadzenie polityki zagranicznej i współpracy międzynarodowej."},
+      {"key": "B", "text": "Funkcja zewnętrzna państwa polega na rozstrzyganiu sporów cywilnych i karnych między obywatelami przez sądy powszechne."},
+      {"key": "C", "text": "Do funkcji wewnętrznych zalicza się wyłącznie obronę granic przed agresją z zewnątrz oraz zawieranie sojuszy wojskowych."},
+      {"key": "D", "text": "Współczesne państwa demokratyczne całkowicie zrezygnowały z funkcji wewnętrznych na rzecz prywatnych przedsiębiorstw."}
     ],
-    "correct": ["B", "D"],
-    "explanation": "Funkcje państwa dzieli się tradycyjnie na wewnętrzne (skierowane do wnętrza wspólnoty: porządkowa, prawodawcza, socjalna, gospodarcza, kulturalna) oraz zewnętrzne (obrona granic, dyplomacja, współpraca międzynarodowa)."
+    "correct": ["A"],
+    "explanation": "Funkcje państwa dzieli się tradycyjnie na wewnętrzne (skierowane do wnętrza wspólnoty: prawodawcza, porządkowa, administracyjno-regulacyjna, socjalna, kulturalno-oświatowa) oraz zewnętrzne (obrona granic i suwerenności, dyplomacja, współpraca międzynarodowa)."
   },
   {
     "id": "r06_009",
     "chapter": 6,
-    "question": "Porównując formy ustroju terytorialnego państwa (państwo unitarne a państwo federacyjne):",
+    "question": "Które z poniższych stwierdzeń prawidłowo opisuje formy ustroju terytorialnego państwa?",
     "options": [
-      {"key": "A", "text": "Państwo unitarne (jednolite) ma jeden centralny system naczelnych organów władzy i jednolity system prawa na całym terytorium (choć może posiadać samorząd terytorialny lub regiony autonomiczne)."},
-      {"key": "B", "text": "Państwo federacyjne składa się z części składowych (np. stanów, krajów związkowych, kantonów) dysponujących własnymi organami władzy i określonym zakresem samodzielności ustawodawczej (często także własną konstytucją)."},
-      {"key": "C", "text": "Rzeczpospolita Polska jest współcześnie państwem federacyjnym złożonym z szesnastu suwerennych województw."},
-      {"key": "D", "text": "Konfederacja jest tożsama z państwem unitarnym i oznacza całkowitą likwidację odrębności państw członkowskich."}
+      {"key": "A", "text": "Rzeczpospolita Polska jest współcześnie państwem federacyjnym złożonym z szesnastu suwerennych województw dysponujących własnymi konstytucjami."},
+      {"key": "B", "text": "Konfederacja jest tożsama z państwem unitarnym i oznacza całkowitą likwidację odrębności oraz suwerenności państw członkowskich."},
+      {"key": "C", "text": "Państwo unitarne ma jeden centralny system naczelnych organów i jednolity system prawa (choć może mieć samorząd terytorialny lub regiony autonomiczne), natomiast państwo federacyjne składa się z części składowych o własnych organach i samodzielności ustawodawczej."},
+      {"key": "D", "text": "W państwie unitarnym istnienie samorządu terytorialnego oraz jakichkolwiek form decentralizacji administracji publicznej jest prawnie wykluczone."}
     ],
-    "correct": ["A", "B"],
-    "explanation": "Polska jest państwem jednolitym (unitarnym — art. 3 Konstytucji RP). Konfederacja to luźny związek suwerennych państw powołany na podstawie umowy międzynarodowej, odmienny zarówno od państwa unitarnego, jak i federacyjnego."
+    "correct": ["C"],
+    "explanation": "Polska jest państwem jednolitym (unitarnym — art. 3 Konstytucji RP) z samorządem terytorialnym. Federacja składa się z części składowych (np. stanów, landów, kantonów) o określonej samodzielności ustawodawczej, natomiast konfederacja jest luźnym związkiem suwerennych państw opartym na umowie międzynarodowej."
   },
   {
     "id": "r06_010",
     "chapter": 6,
-    "question": "W typologii reżimów politycznych przyjmowanej w nauce o państwie i prawie:",
+    "question": "Co w typologii reżimów politycznych zasadniczo odróżnia reżim totalitarny od reżimu autorytarnego?",
     "options": [
-      {"key": "A", "text": "Reżim autorytarny gwarantuje pełny pluralizm polityczny oraz wolną rywalizację partii opozycyjnych o przejęcie władzy w uczciwych wyborach."},
-      {"key": "B", "text": "Między reżimem autorytarnym a totalitarnym nie istnieje żadna różnica pod względem skali ingerencji państwa w życie prywatne i ideologię."},
-      {"key": "C", "text": "Reżim demokratyczny zakłada pluralizm polityczny, cykliczne i wolne wybory, rządy prawa oraz gwarancje praw i wolności obywatelskich."},
-      {"key": "D", "text": "Reżim totalitarny dąży do wszechstronnej kontroli państwa nie tylko nad polityką, lecz także nad gospodarką, kulturą i życiem prywatnym jednostek, narzucając monopol oficjalnej ideologii."}
+      {"key": "A", "text": "Reżim autorytarny gwarantuje pełny pluralizm polityczny i wolne wybory umożliwiające pokojową zmianę władzy, natomiast reżim totalitarny ogranicza się do cenzury prasy."},
+      {"key": "B", "text": "Między reżimem autorytarnym a totalitarnym nie występuje żadna różnica pod względem skali ingerencji państwa w życie prywatne obywateli oraz roli ideologii."},
+      {"key": "C", "text": "Reżim totalitarny szanuje autonomię życia prywatnego i gospodarki rynkowej, ograniczając swoją kontrolę wyłącznie do polityki zagranicznej."},
+      {"key": "D", "text": "O ile autorytaryzm ogranicza lub likwiduje pluralizm polityczny, pozostawiając zwykle pewien margines autonomii w sferze prywatnej, o tyle totalitaryzm dąży do wszechstronnej kontroli państwa nad polityką, gospodarką, kulturą i życiem prywatnym, narzucając monopol oficjalnej ideologii."}
     ],
-    "correct": ["C", "D"],
-    "explanation": "Autorytaryzm ogranicza lub likwiduje pluralizm polityczny, ale w odróżnieniu od totalitaryzmu zazwyczaj nie dąży do pełnej, ideologicznej kontroli wszystkich sfer życia prywatnego obywateli. Demokracja opiera się na pluralizmie, wolnych wyborach i prawach jednostki."
+    "correct": ["D"],
+    "explanation": "W przeciwieństwie do demokracji (pluralizm, wolne wybory, prawa obywatelskie), zarówno autorytaryzm, jak i totalitaryzm są reżimami niedemokratycznymi; wyróżnikiem totalitaryzmu jest jednak dążenie do totalnej, ideologicznej kontroli wszystkich sfer życia, w tym prywatnego."
   },
   {
     "id": "r06_011",
@@ -145,15 +145,15 @@
   {
     "id": "r06_012",
     "chapter": 6,
-    "question": "Zestawiając formalne i materialne pojęcie państwa prawnego (Rechtsstaat):",
+    "question": "Które z poniższych stwierdzeń prawidłowo charakteryzuje formalne i materialne pojęcie państwa prawnego (Rechtsstaat) oraz anglosaską koncepcję rule of law?",
     "options": [
-      {"key": "A", "text": "Współczesna koncepcja demokratycznego państwa prawnego (np. art. 2 Konstytucji RP) odrzuca elementy materialne i ogranicza się wyłącznie do poprawnego trybu uchwalania ustaw."},
-      {"key": "B", "text": "Formalne pojęcie państwa prawnego akcentuje przede wszystkim legalizm działania organów, nadrzędność ustawy, zachowanie procedur oraz pewność prawa, abstrahując od oceny aksjologicznej treści ustaw."},
-      {"key": "C", "text": "Materialne pojęcie państwa prawnego wymaga ponadto, aby treść stanowionego prawa respektowała podstawowe wartości, zwłaszcza godność człowieka, sprawiedliwość oraz prawa i wolności jednostki."},
-      {"key": "D", "text": "Anglosaska koncepcja rule of law (rządy prawa) zakłada całkowite podporządkowanie sądów bieżącym poleceniom władzy wykonawczej."}
+      {"key": "A", "text": "Współczesna koncepcja demokratycznego państwa prawnego (np. art. 2 Konstytucji RP) ogranicza się wyłącznie do poprawnego trybu uchwalania ustaw, abstrahując od praw człowieka."},
+      {"key": "B", "text": "Anglosaska koncepcja rule of law (rządy prawa) zakłada podporządkowanie sądów bieżącym poleceniom władzy wykonawczej dla usprawnienia administracji."},
+      {"key": "C", "text": "Formalne ujęcie państwa prawnego akcentuje legalizm, procedury i pewność prawa, materialne wymaga ponadto poszanowania godności człowieka, sprawiedliwości i praw jednostki, a anglosaskie rule of law również zakłada związanie władzy prawem i niezależność sądów."},
+      {"key": "D", "text": "Kontynentalne pojęcie Rechtsstaat (państwo prawne) oznacza wyłącznie system prawa precedensowego, w którym parlament nie uchwala ustaw."}
     ],
-    "correct": ["B", "C"],
-    "explanation": "Współczesne demokratyczne państwo prawne łączy wymogi formalne (legalizm, procedury, pewność prawa) z materialnymi (prawa człowieka, sprawiedliwość). Także anglosaskie rule of law zakłada związanie władzy prawem i niezależność sądów."
+    "correct": ["C"],
+    "explanation": "Współczesne demokratyczne państwo prawne łączy wymogi formalne (legalizm, procedury, pewność prawa) z materialnymi (godność człowieka, prawa jednostki, sprawiedliwość). Również anglosaska koncepcja rule of law opiera się na związaniu władzy prawem, równości wobec prawa i niezależności sądów."
   },
   {
     "id": "r06_013",
@@ -171,28 +171,28 @@
   {
     "id": "r06_014",
     "chapter": 6,
-    "question": "W klasycznej koncepcji podziału władz Charles’a de Montesquieu oraz jej współczesnej realizacji w państwie demokratycznym:",
+    "question": "Które z poniższych stwierdzeń prawidłowo opisuje klasyczną koncepcję podziału władz Charles’a de Montesquieu oraz jej współczesną realizację w państwie demokratycznym?",
     "options": [
-      {"key": "A", "text": "Współczesny podział władz oznacza bezwzględną, całkowitą izolację władzy ustawodawczej od wykonawczej bez jakichkolwiek mechanizmów wzajemnego oddziaływania (np. weta prezydenckiego czy inicjatywy ustawodawczej rządu)."},
-      {"key": "B", "text": "Wyróżnia się trzy rodzaje władzy: ustawodawczą, wykonawczą oraz sądowniczą."},
-      {"key": "C", "text": "Celem podziału władz jest zapobieżenie koncentracji władzy w jednym ręku oraz ochrona wolności jednostki poprzez wzajemne hamowanie się i równoważenie władz (checks and balances)."},
-      {"key": "D", "text": "Władza sądownicza musi być odrębna i niezależna od pozostałych władz, co przejawia się w niezależności sądów i niezawisłości sędziów."}
+      {"key": "A", "text": "Współczesny podział władz oznacza bezwzględną, całkowitą izolację władzy ustawodawczej od wykonawczej, wykluczającą np. inicjatywę ustawodawczą rządu lub weto prezydenckie."},
+      {"key": "B", "text": "Władza sądownicza w państwie demokratycznym stanowi część władzy wykonawczej podległą służbowo ministrowi sprawiedliwości w zakresie treści wydawanych wyroków."},
+      {"key": "C", "text": "Celem podziału władz jest skupienie pełni kompetencji ustawodawczych i sądowych w rękach parlamentu bez jakichkolwiek mechanizmów równoważących."},
+      {"key": "D", "text": "Wyróżnia się władzę ustawodawczą, wykonawczą i sądowniczą, których rozdział oraz wzajemne hamowanie się i równoważenie (checks and balances) — przy zachowaniu odrębności i niezależności sądów — służą zapobieżeniu koncentracji władzy i ochronie wolności jednostki."}
     ],
-    "correct": ["B", "C", "D"],
-    "explanation": "Podział władz nie polega na całkowitej separacji bez współdziałania — władze ustawodawcza i wykonawcza wzajemnie się hamują i równoważą (np. inicjatywa ustawodawcza rządu, weto prezydenta, kontrola parlamentarna), przy zachowaniu odrębności i niezależności sądownictwa."
+    "correct": ["D"],
+    "explanation": "Podział władz nie polega na całkowitej separacji bez współdziałania — władze ustawodawcza i wykonawcza wzajemnie się hamują i równoważą (np. inicjatywa ustawodawcza rządu, weto prezydenta, kontrola parlamentarna), przy zachowaniu odrębności i niezależności sądownictwa oraz niezawisłości sędziów."
   },
   {
     "id": "r06_015",
     "chapter": 6,
-    "question": "Które z poniższych stwierdzeń są prawdziwe w odniesieniu do pojęcia praworządności?",
+    "question": "Które z poniższych stwierdzeń jest prawdziwe w odniesieniu do pojęcia praworządności?",
     "options": [
-      {"key": "A", "text": "Praworządność w klasycznym ujęciu dotyczy przede wszystkim przestrzegania prawa przez organy państwa (władzy publicznej), a nie jedynie posłuszeństwa obywateli."},
-      {"key": "B", "text": "Praworządność formalna automatycznie gwarantuje, że obowiązujące ustawy są sprawiedliwe i zgodne z prawami człowieka."},
+      {"key": "A", "text": "Praworządność formalna automatycznie gwarantuje, że treść obowiązujących ustaw jest sprawiedliwa i zgodna z prawami człowieka."},
+      {"key": "B", "text": "Praworządność dotyczy przede wszystkim przestrzegania prawa przez organy państwa — porządek, w którym organy ściśle stosują rażąco niesprawiedliwe ustawy, może spełniać kryteria praworządności formalnej, lecz narusza praworządność materialną."},
       {"key": "C", "text": "Praworządność materialna upoważnia organy administracji do dowolnego łamania ustaw, ilekroć uznają to za korzystne politycznie."},
-      {"key": "D", "text": "Porządek prawny, w którym organy ściśle stosują rażąco niesprawiedliwe ustawy naruszające godność człowieka, może spełniać kryteria praworządności formalnej, lecz narusza praworządność materialną."}
+      {"key": "D", "text": "Pojęcie praworządności odnosi się wyłącznie do posłuszeństwa zwykłych obywateli wobec prawa karnego i nie dotyczy organów władzy publicznej."}
     ],
-    "correct": ["A", "D"],
-    "explanation": "Praworządność jest wymogiem kierowanym przede wszystkim do organów państwa. W ujęciu formalnym wystarczy przestrzeganie prawa niezależnie od jego treści; w ujęciu materialnym samo prawo musi odpowiadać określonym standardom aksjologicznym (np. prawom człowieka)."
+    "correct": ["B"],
+    "explanation": "Praworządność jest wymogiem kierowanym przede wszystkim do organów państwa. W ujęciu formalnym wystarczy przestrzeganie obowiązującego prawa niezależnie od jego treści; w ujęciu materialnym samo prawo musi odpowiadać podstawowym standardom aksjologicznym (np. godności i prawom człowieka)."
   },
   {
     "id": "r06_016",
@@ -210,28 +210,28 @@
   {
     "id": "r06_017",
     "chapter": 6,
-    "question": "Z zasady demokratycznego państwa prawnego (i wywodzonej z niej zasady zaufania obywatela do państwa i stanowionego przez nie prawa) wyprowadza się w doktrynie i orzecznictwie m.in.:",
+    "question": "Który z poniższych zestawów zasad wyprowadza się w doktrynie i orzecznictwie z zasady demokratycznego państwa prawnego (art. 2 Konstytucji RP) oraz zasady zaufania obywatela do państwa?",
     "options": [
-      {"key": "A", "text": "zakaz działania prawa wstecz (lex retro non agit), szczególnie w zakresie przepisów pogarszających sytuację prawną jednostki,"},
-      {"key": "B", "text": "nakaz ustanawiania odpowiedniego okresu dostosowawczego (vacatio legis) przed wejściem w życie istotnych zmian w prawie,"},
-      {"key": "C", "text": "ochronę praw słusznie nabytych oraz interesów w toku,"},
-      {"key": "D", "text": "wymóg określoności (jasności i precyzji) przepisów prawa, pozwalający obywatelom przewidzieć skutki swoich działań."}
+      {"key": "A", "text": "Zasada domniemania kompetencji organów administracji, zakaz ustanawiania vacatio legis oraz pełna swoboda retroaktywnego nakładania podatków."},
+      {"key": "B", "text": "Zasada mandatu imperatywnego posłów, zakaz sądowej kontroli ustaw oraz prymat doraźnej celowości politycznej nad tekstem ustawy."},
+      {"key": "C", "text": "Zakaz działania prawa wstecz (lex retro non agit), nakaz ustanawiania odpowiedniej vacatio legis, ochrona praw słusznie nabytych i interesów w toku oraz wymóg określoności (jasności i precyzji) przepisów prawa."},
+      {"key": "D", "text": "Zasada tajności aktów normatywnych, brak związania ustawodawcy konstytucją oraz zakaz stosowania wykładni systemowej."}
     ],
-    "correct": ["A", "B", "C", "D"],
-    "explanation": "Z zasady demokratycznego państwa prawnego (art. 2 Konstytucji RP) wywodzi się zespół zasad przyzwoitej legislacji i lojalności państwa: lex retro non agit, odpowiednie vacatio legis, ochronę praw nabytych i interesów w toku oraz określoność przepisów."
+    "correct": ["C"],
+    "explanation": "Z zasady demokratycznego państwa prawnego (art. 2 Konstytucji RP) wywodzi się zespół zasad przyzwoitej legislacji i lojalności państwa: lex retro non agit, odpowiednią vacatio legis, ochronę praw słusznie nabytych i interesów w toku oraz określoność przepisów."
   },
   {
     "id": "r06_018",
     "chapter": 6,
-    "question": "W odniesieniu do form demokracji (bezpośredniej i przedstawicielskiej) prawdą jest, że:",
+    "question": "Które z poniższych stwierdzeń jest prawdziwe w odniesieniu do form demokracji (bezpośredniej i przedstawicielskiej) we współczesnych państwach?",
     "options": [
-      {"key": "A", "text": "Współczesne wielkie państwa demokratyczne rezygnują całkowicie z parlamentów, funkcjonując wyłącznie w formie demokracji bezpośredniej."},
-      {"key": "B", "text": "W demokracji przedstawicielskiej obywatele sprawują władzę za pośrednictwem wybranych reprezentantów (np. posłów, senatorów, radnych)."},
+      {"key": "A", "text": "W demokracji przedstawicielskiej obywatele sprawują władzę za pośrednictwem wybranych reprezentantów (którzy w Polsce sprawują mandat wolny), a system ten uzupełniają instytucje demokracji bezpośredniej i półbezpośredniej, takie jak referendum czy obywatelska inicjatywa ustawodawcza."},
+      {"key": "B", "text": "Współczesne wielkie państwa demokratyczne rezygnują całkowicie z parlamentów, funkcjonując wyłącznie w formie demokracji bezpośredniej."},
       {"key": "C", "text": "Posłowie na Sejm RP są prawnie związani instrukcjami wyborców (mandat imperatywny) i mogą zostać w każdej chwili odwołani przez wyborców ze swojego okręgu."},
-      {"key": "D", "text": "Do klasycznych instytucji demokracji bezpośredniej (i półbezpośredniej) zalicza się m.in. referendum, plebiscyt oraz inicjatywę ludową (obywatelską inicjatywę ustawodawczą)."}
+      {"key": "D", "text": "Referendum ogólnokrajowe oraz inicjatywa ludowa stanowią wyłącznie formy demokracji przedstawicielskiej, wykluczające bezpośredni udział obywateli."}
     ],
-    "correct": ["B", "D"],
-    "explanation": "We współczesnych państwach dominuje demokracja przedstawicielska uzupełniana elementami demokracji bezpośredniej (referendum, inicjatywa ludowa). W Polsce posłowie sprawują mandat wolny — są przedstawicielami Narodu i nie wiążą ich instrukcje wyborców (art. 104 Konstytucji RP)."
+    "correct": ["A"],
+    "explanation": "We współczesnych państwach dominuje demokracja przedstawicielska uzupełniana elementami demokracji bezpośredniej (referendum, plebiscyt, inicjatywa ludowa). W Polsce posłowie sprawują mandat wolny — są przedstawicielami Narodu i nie wiążą ich instrukcje wyborców (art. 104 Konstytucji RP)."
   },
   {
     "id": "r06_019",
@@ -249,14 +249,14 @@
   {
     "id": "r06_020",
     "chapter": 6,
-    "question": "Do instytucjonalnych (formalnych) gwarancji praworządności w demokratycznym państwie prawnym zalicza się:",
+    "question": "Który z poniższych zestawów obejmuje instytucjonalne (formalne) gwarancje praworządności w demokratycznym państwie prawnym?",
     "options": [
-      {"key": "A", "text": "sądownictwo konstytucyjne kontrolujące zgodność ustaw i innych aktów normatywnych z konstytucją,"},
-      {"key": "B", "text": "sądownictwo administracyjne kontrolujące legalność decyzji i innych działań administracji publicznej,"},
-      {"key": "C", "text": "instytucję Rzecznika Praw Obywatelskich (ombudsmana) stojącego na straży wolności i praw człowieka i obywatela,"},
-      {"key": "D", "text": "kontrolę instancyjną (tok instancji) w postępowaniach sądowych i administracyjnych oraz odpowiedzialność konstytucyjną (np. przed Trybunałem Stanu)."}
+      {"key": "A", "text": "Powszechna świadomość prawna obywateli, kultura polityczna społeczeństwa oraz tradycje obyczajowe."},
+      {"key": "B", "text": "Sądownictwo konstytucyjne, sądownictwo administracyjne, instytucja Rzecznika Praw Obywatelskich (ombudsmana), kontrola instancyjna oraz odpowiedzialność konstytucyjna (np. przed Trybunałem Stanu)."},
+      {"key": "C", "text": "Wyłącznie swoboda uchwalania ustaw zwykłą większością głosów oraz wyłączenie sądowej kontroli decyzji administracyjnych."},
+      {"key": "D", "text": "Monopol jednej partii politycznej, cenzura prewencyjna prasy oraz jednoinstancyjność wszystkich postępowań sądowych."}
     ],
-    "correct": ["A", "B", "C", "D"],
-    "explanation": "Wszystkie wymienione instytucje (kontrola konstytucyjności prawa, sądownictwo administracyjne, ombudsman, dwuinstancyjność oraz odpowiedzialność konstytucyjna) tworzą system instytucjonalnych gwarancji przestrzegania prawa przez organy państwa."
+    "correct": ["B"],
+    "explanation": "Kontrola konstytucyjności prawa, sądownictwo administracyjne, ombudsman (RPO), tok instancji oraz odpowiedzialność konstytucyjna tworzą system instytucjonalnych (formalnych) gwarancji praworządności. Świadomość prawna i kultura polityczna (opcja A) zaliczane są do gwarancji materialnych (społecznych)."
   }
 ]

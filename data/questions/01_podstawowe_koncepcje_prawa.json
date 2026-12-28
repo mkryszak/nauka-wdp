@@ -4,90 +4,90 @@
     "chapter": 1,
     "question": "Zgodnie z klasycznym (pierwotnym) pozytywizmem prawniczym Johna Austina:",
     "options": [
-      {"key": "A", "text": "Prawo jest rozkazem suwerena skierowanym do poddanych i popartym groźbą sankcji."},
-      {"key": "B", "text": "Niesprawiedliwa ustawa traci automatycznie charakter prawa obowiązującego."},
-      {"key": "C", "text": "Istnieje pojęciowy rozdział między prawem obowiązującym a moralnością (teza o rozdziale)."},
-      {"key": "D", "text": "System prawa składa się z reguł pierwotnych oraz reguł wtórnych (uznania, zmiany i orzekania)."}
+      {"key": "A", "text": "Prawo pozytywne jest rozkazem suwerena skierowanym do poddanych i popartym groźbą sankcji."},
+      {"key": "B", "text": "Niesprawiedliwa ustawa traci automatycznie charakter prawa obowiązującego z powodu sprzeczności z moralnością."},
+      {"key": "C", "text": "System prawa składa się z reguł pierwotnych (nakładających obowiązki) oraz reguł wtórnych (uznania, zmiany i orzekania)."},
+      {"key": "D", "text": "Nie istnieje rozdział pojęciowy między prawem obowiązującym a moralnością — każda norma prawna musi być moralnie słuszna."}
     ],
-    "correct": ["A", "C"],
-    "explanation": "J. Austin definiował prawo jako rozkaz suwerena poparty sankcją i oddzielał prawo od moralności. Podział na reguły pierwotne i wtórne pochodzi dopiero z wyrafinowanego pozytywizmu H.L.A. Harta, a teza o utracie mocy przez niesprawiedliwą ustawę jest charakterystyczna dla nurtu prawnonaturalnego (np. formuła Radbrucha)."
+    "correct": ["A"],
+    "explanation": "J. Austin definiował prawo pozytywne jako rozkaz suwerena poparty groźbą sankcji oraz głosił tezę o pojęciowym rozdziale prawa i moralności. Teza o utracie mocy przez niesprawiedliwą ustawę pochodzi z nurtu prawnonaturalnego (np. formuła Radbrucha), a podział na reguły pierwotne i wtórne — dopiero z wyrafinowanego pozytywizmu H.L.A. Harta."
   },
   {
     "id": "r01_002",
     "chapter": 1,
-    "question": "Do elementów koncepcji wewnętrznej moralności prawa Lona L. Fullera zalicza się postulat, aby prawo było:",
+    "question": "Które z poniższych stwierdzeń prawidłowo charakteryzuje koncepcję „wewnętrznej moralności prawa” Lona L. Fullera?",
     "options": [
-      {"key": "A", "text": "ogólne i należycie ogłoszone (jawne),"},
-      {"key": "B", "text": "co do zasady niedziałające wstecz (nieretroaktywne),"},
-      {"key": "C", "text": "zgodne z prawem wiecznym (lex aeterna) pochodzącym od Boga,"},
-      {"key": "D", "text": "niesprzeczne oraz możliwe do spełnienia przez adresatów."}
+      {"key": "A", "text": "Utożsamia ona prawo naturalne z prawem wiecznym (lex aeterna) pochodzącym od Boga i objawionym w Piśmie Świętym."},
+      {"key": "B", "text": "Wymaga ona, aby każda ustawa realizowała ściśle określony, niezmienny katalog materialnych norm etycznych wyprowadzonych z biologii."},
+      {"key": "C", "text": "Formułuje osiem formalnych (proceduralnych) postulatów dotyczących tworzenia i funkcjonowania prawa — m.in. jego ogólności, jawności, nieretroaktywności, jasności, niesprzeczności oraz możliwości spełnienia."},
+      {"key": "D", "text": "Zakłada, że prawo zachowuje pełną ważność i jakość nawet wtedy, gdy jest całkowicie tajne, sprzeczne wewnętrznie i działa wstecz, o ile zostało wydane przez suwerena."}
     ],
-    "correct": ["A", "B", "D"],
-    "explanation": "L.L. Fuller sformułował koncepcję proceduralnego prawa natury („wewnętrznej moralności prawa”), obejmującą 8 postulatów formalnych (ogólność, jawność, nieretroaktywność, jasność, niesprzeczność, możliwość spełnienia, względna stałość, zgodność działań organów z regułami). Koncepcja lex aeterna należy do nurtu tomistycznego (św. Tomasz z Akwinu)."
+    "correct": ["C"],
+    "explanation": "L.L. Fuller sformułował koncepcję proceduralnego prawa natury („wewnętrznej moralności prawa”), obejmującą 8 postulatów formalnych (ogólność, jawność, nieretroaktywność, jasność, niesprzeczność, możliwość spełnienia, względna stałość, zgodność działań organów z regułami). Koncepcja lex aeterna należy do nurtu tomistycznego (św. Tomasz z Akwinu), a redukcja prawa do rozkazu suwerena cechuje klasyczny pozytywizm."
   },
   {
     "id": "r01_003",
     "chapter": 1,
-    "question": "W odniesieniu do koncepcji realistycznych i psychologicznych (na tle normatywizmu) prawdziwe jest, że:",
+    "question": "Wskaż zdanie prawdziwe dotyczące realizmu prawnego, psychologicznej teorii prawa oraz normatywizmu:",
     "options": [
-      {"key": "A", "text": "Realizm amerykański przeciwstawia „prawo w książkach” (law in books) „prawu w działaniu” (law in action)."},
-      {"key": "B", "text": "O.W. Holmes określał prawo jako przepowiednie tego, co rzeczywiście uczynią sądy."},
-      {"key": "C", "text": "Według L. Petrażyckiego emocje prawne mają charakter wyłącznie imperatywny, a moralne — imperatywno-atrybutywny."},
-      {"key": "D", "text": "Normatywizm H. Kelsena traktuje prawo przede wszystkim jako fakt psychologiczny."}
+      {"key": "A", "text": "Według L. Petrażyckiego emocje prawne mają charakter wyłącznie imperatywny (jednostronny), a moralne — imperatywno-atrybutywny."},
+      {"key": "B", "text": "Normatywizm H. Kelsena traktuje prawo przede wszystkim jako fakt psychologiczny i przedmiot badań socjologii empirycznej."},
+      {"key": "C", "text": "Amerykański realizm prawny całkowicie odrzuca badanie „prawa w działaniu” (law in action), ograniczając się do analizy tekstu ustaw."},
+      {"key": "D", "text": "O.W. Holmes, prekursor realizmu amerykańskiego, określał prawo jako przepowiednie tego, co rzeczywiście uczynią sądy."}
     ],
-    "correct": ["A", "B"],
-    "explanation": "W teorii L. Petrażyckiego jest dokładnie odwrotnie: emocje prawne mają charakter imperatywno-atrybutywny (dwustronny: obowiązek–roszczenie), natomiast moralne — wyłącznie imperatywny (jednostronny). H. Kelsen (czysta teoria prawa) programowo odcinał prawoznawstwo od psychologii i socjologii."
+    "correct": ["D"],
+    "explanation": "O.W. Holmes ujmował prawo realistycznie jako przewidywanie rzeczywistych decyzji sądów (realizm amerykański przeciwstawia „law in books” „law in action”). W teorii L. Petrażyckiego relacja jest odwrotna: emocje prawne są imperatywno-atrybutywne (dwustronne), a moralne — wyłącznie imperatywne. H. Kelsen w czystej teorii prawa programowo odcinał prawoznawstwo od psychologii i socjologii."
   },
   {
     "id": "r01_004",
     "chapter": 1,
     "question": "W koncepcji integralnej filozofii prawa Ronalda Dworkina:",
     "options": [
-      {"key": "A", "text": "System prawa składa się wyłącznie z reguł stosowanych na zasadzie „wszystko albo nic”."},
-      {"key": "B", "text": "Oprócz reguł istotną rolę odgrywają zasady prawa (principles), które posiadają wymiar wagi."},
-      {"key": "C", "text": "W trudnych przypadkach (hard cases) sędzia posiada pełną, niczym nieskrępowaną swobodę tworzenia nowego prawa."},
-      {"key": "D", "text": "Zakłada się istnienie jedynej słusznej odpowiedzi (one right answer), do której dąży idealny sędzia Herkules."}
+      {"key": "A", "text": "System prawa składa się wyłącznie z reguł stosowanych na zasadzie „wszystko albo nic”, bez miejsca na zasady prawa."},
+      {"key": "B", "text": "Oprócz reguł istotną rolę odgrywają zasady prawa (principles) posiadające wymiar wagi, a w trudnych przypadkach (hard cases) zakłada się istnienie jedynej słusznej odpowiedzi (one right answer)."},
+      {"key": "C", "text": "W trudnych przypadkach (hard cases) sędzia dysponuje silną, niczym nieskrępowaną swobodą tworzenia nowego prawa z mocą wsteczną."},
+      {"key": "D", "text": "Idealny sędzia Herkules rozstrzyga spory wyłącznie według subiektywnej preferencji politycznej, gdyż w prawie nie istnieją żadne zasady moralno-prawne."}
     ],
-    "correct": ["B", "D"],
-    "explanation": "R. Dworkin krytykował pozytywizm H.L.A. Harta, wskazując na rolę zasad (principles) obok reguł. Odrzucał silną dyskrecjonalność sędziowską w hard cases, przyjmując tezę o istnieniu jedynej słusznej odpowiedzi możliwej do odnalezienia przez idealnego sędziego Herkulesa."
+    "correct": ["B"],
+    "explanation": "R. Dworkin krytykował pozytywizm H.L.A. Harta, wskazując na rolę zasad (principles) obok reguł. Odrzucał silną dyskrecjonalność sędziowską w hard cases, przyjmując tezę o istnieniu jedynej słusznej odpowiedzi, do której dąży idealny sędzia Herkules."
   },
   {
     "id": "r01_005",
     "chapter": 1,
-    "question": "Do antycznych źródeł i nurtów myśli prawnonaturalnej zalicza się:",
+    "question": "Które z poniższych stwierdzeń trafnie opisuje antyczne źródła myśli prawnonaturalnej?",
     "options": [
-      {"key": "A", "text": "ukazany w „Antygonie” Sofoklesa konflikt między rozkazem władcy (Kreona) a niepisanymi, wiecznymi prawami bogów,"},
-      {"key": "B", "text": "rozróżnienie przez Arystotelesa sprawiedliwości (prawa) przyrodzonej — mającej wszędzie tę samą moc — oraz sprawiedliwości stanowionej,"},
-      {"key": "C", "text": "sformułowaną przez stoików tezę, że prawo obowiązuje wyłącznie dzięki przymusowi państwa i jest całkowicie oderwane od rozumu,"},
-      {"key": "D", "text": "stoicką koncepcję prawa natury utożsamianego z rozumnym porządkiem wszechświata (Logosem) i powszechną równością ludzi."}
+      {"key": "A", "text": "Stoicy utożsamiali prawo natury z rozumnym porządkiem wszechświata (Logosem), wywodząc z niego ideę powszechnej równości wszystkich ludzi."},
+      {"key": "B", "text": "W „Antygonie” Sofoklesa tytułowa bohaterka uznała bezwzględne pierwszeństwo rozkazu władcy (Kreona) nad niepisanymi prawami bogów."},
+      {"key": "C", "text": "Arystoteles odrzucał istnienie jakiejkolwiek sprawiedliwości przyrodzonej (naturalnej), uznając wyłącznie prawo stanowione przez polis."},
+      {"key": "D", "text": "Stoicy głosili, że prawo obowiązuje wyłącznie dzięki przymusowi państwa i jest całkowicie oderwane od rozumu oraz natury."}
     ],
-    "correct": ["A", "B", "D"],
-    "explanation": "Antyczne korzenie prawa natury obejmują m.in. tragedię Sofoklesa „Antygona”, podział Arystotelesa na prawo naturalne i stanowione oraz filozofię stoików, którzy wiązali prawo natury z kosmicznym rozumem (Logosem) i kosmopolityczną ideą równości wszystkich ludzi."
+    "correct": ["A"],
+    "explanation": "Stoicy wiązali prawo natury z kosmicznym rozumem (Logosem) oraz kosmopolityczną ideą równości wszystkich ludzi. W „Antygonie” Sofoklesa bohaterka przedkładała wieczne, niepisane prawa bogów nad rozkaz Kreona, a Arystoteles wyraźnie odróżniał sprawiedliwość przyrodzoną (mającą wszędzie tę samą moc) od sprawiedliwości stanowionej."
   },
   {
     "id": "r01_006",
     "chapter": 1,
-    "question": "W hierarchii praw sformułowanej przez św. Tomasza z Akwinu wyróżnia się:",
+    "question": "W czterostopniowej hierarchii praw sformułowanej przez św. Tomasza z Akwinu prawo naturalne (lex naturalis) to:",
     "options": [
-      {"key": "A", "text": "prawo wieczne (lex aeterna) — rozum Boży kierujący całym wszechświatem,"},
-      {"key": "B", "text": "prawo naturalne (lex naturalis) — udział rozumnego stworzenia w prawie wiecznym, poznawalny ludzkim rozumem,"},
-      {"key": "C", "text": "prawo Boże (lex divina) — prawo objawione przez Boga w Piśmie Świętym,"},
-      {"key": "D", "text": "prawo ludzkie (lex humana) — prawo stanowione przez ludzi, które swoją moc wiążącą czerpie ze zgodności z prawem naturalnym."}
+      {"key": "A", "text": "rozum Boży kierujący całym wszechświatem (lex aeterna),"},
+      {"key": "B", "text": "prawo pozytywne stanowione przez władców świeckich dla uregulowania życia w państwie (lex humana),"},
+      {"key": "C", "text": "wyłącznie prawo objawione bezpośrednio przez Boga w Piśmie Świętym (lex divina),"},
+      {"key": "D", "text": "udział rozumnego stworzenia w prawie wiecznym, poznawalny ludzkim rozumem i stanowiący wzorzec oceny dla prawa ludzkiego (lex humana)."}
     ],
-    "correct": ["A", "B", "C", "D"],
-    "explanation": "Św. Tomasz z Akwinu wyróżnił czterostopniowy porządek praw: lex aeterna (prawo wieczne), lex naturalis (prawo naturalne), lex divina (prawo Boże objawione) oraz lex humana (prawo ludzkie), które w razie sprzeczności z prawem naturalnym nie jest prawdziwym prawem, lecz jego wypaczeniem."
+    "correct": ["D"],
+    "explanation": "Św. Tomasz z Akwinu wyróżnił czterostopniowy porządek praw: lex aeterna (prawo wieczne — rozum Boży kierujący wszechświatem), lex naturalis (udział człowieka jako istoty rozumnej w prawie wiecznym, poznawalny rozumem), lex divina (prawo Boże objawione w Piśmie Świętym) oraz lex humana (prawo stanowione przez ludzi, które swoją moc wiążącą czerpie ze zgodności z prawem naturalnym)."
   },
   {
     "id": "r01_007",
     "chapter": 1,
-    "question": "Charakterystycznymi cechami nowożytnej (XVII–XVIII w.) szkoły prawa natury, zapoczątkowanej m.in. przez Hugona Grocjusza, były:",
+    "question": "Co stanowiło przełomową cechę nowożytnej (XVII–XVIII w.) szkoły prawa natury, zapoczątkowanej m.in. przez Hugona Grocjusza?",
     "options": [
-      {"key": "A", "text": "laicyzacja i racjonalizacja prawa natury — założenie, że obowiązywałoby ono także wtedy, gdyby Boga nie było (etiamsi daremus non esse Deum),"},
-      {"key": "B", "text": "całkowite odrzucenie koncepcji umowy społecznej oraz przyrodzonych praw jednostki,"},
-      {"key": "C", "text": "utożsamienie prawa natury wyłącznie z nakazami objawionymi w tekstach religijnych,"},
-      {"key": "D", "text": "wywodzenie uniwersalnych zasad prawa z rozumu oraz społecznej natury człowieka."}
+      {"key": "A", "text": "Całkowite odrzucenie koncepcji umowy społecznej oraz przyrodzonych praw jednostki."},
+      {"key": "B", "text": "Utożsamienie prawa natury wyłącznie z nakazami teologicznymi objawionymi w tekstach religijnych."},
+      {"key": "C", "text": "Laicyzacja i racjonalizacja prawa natury — wywodzenie go z rozumu i społecznej natury człowieka oraz założenie, że obowiązywałoby także wtedy, gdyby Boga nie było (etiamsi daremus non esse Deum)."},
+      {"key": "D", "text": "Sprowadzenie prawa wyłącznie do arbitralnej woli panującego monarchy bez żadnych ograniczeń płynących z rozumu."}
     ],
-    "correct": ["A", "D"],
+    "correct": ["C"],
     "explanation": "Nowożytna szkoła prawa natury (Grocjusz, Pufendorf, Hobbes, Locke, Rousseau) uniezależniła prawo naturalne od teologii, wywodząc je z rozumu i natury ludzkiej oraz rozwijając koncepcje umowy społecznej i niezbywalnych praw człowieka."
   },
   {
@@ -108,13 +108,13 @@
     "chapter": 1,
     "question": "Zgodnie ze sformułowaną po II wojnie światowej formułą Gustava Radbrucha:",
     "options": [
-      {"key": "A", "text": "Konflikt między sprawiedliwością a pewnością prawną należy co do zasady rozstrzygać na korzyść prawa pozytywnego, nawet gdy jest ono niesprawiedliwe."},
+      {"key": "A", "text": "Konflikt między sprawiedliwością a pewnością prawną należy co do zasady rozstrzygać na korzyść prawa pozytywnego, chyba że sprzeczność ustawy ze sprawiedliwością osiąga stopień nie do zniesienia („ustawowe bezprawie”)."},
       {"key": "B", "text": "Każda, nawet drobna niesprawiedliwość lub niecelowość ustawy pozbawia ją natychmiast mocy obowiązującej."},
-      {"key": "C", "text": "Jeżeli sprzeczność ustawy ze sprawiedliwością osiąga stopień nie do zniesienia, ustawa jako „prawo niesłuszne” musi ustąpić sprawiedliwości."},
-      {"key": "D", "text": "Gdy przy stanowieniu prawa w ogóle nie dąży się do sprawiedliwości i świadomie neguje równość, ustawa jest pozbawiona samej natury prawa („ustawowe bezprawie”)."}
+      {"key": "C", "text": "Ustawa uchwalona zgodnie z procedurą zachowuje bezwzględnie moc obowiązującą nawet wtedy, gdy świadomie neguje równość i w ogóle nie dąży do sprawiedliwości."},
+      {"key": "D", "text": "Jedynym kryterium obowiązywania prawa jest skuteczność przymusu państwowego, bez jakiegokolwiek odniesienia do wartości sprawiedliwości."}
     ],
-    "correct": ["A", "C", "D"],
-    "explanation": "Formuła Radbrucha nie podważa obowiązywania każdej niedoskonałej ustawy (chroni pewność prawa), lecz odmawia mocy wiążącej „ustawowemu bezprawiu” — normom rażąco niesprawiedliwym (teza o nieznośności) lub świadomie negującym sprawiedliwość i równość (teza o zaprzeczeniu)."
+    "correct": ["A"],
+    "explanation": "Formuła Radbrucha nie podważa obowiązywania każdej niedoskonałej ustawy (co do zasady chroni pewność prawa), lecz odmawia mocy wiążącej „ustawowemu bezprawiu” — normom rażąco niesprawiedliwym (teza o nieznośności) lub świadomie negującym sprawiedliwość i równość (teza o zaprzeczeniu)."
   },
   {
     "id": "r01_010",
@@ -132,15 +132,15 @@
   {
     "id": "r01_011",
     "chapter": 1,
-    "question": "Współczesna teoria prawa naturalnego Johna Finnisa charakteryzuje się tym, że:",
+    "question": "Które twierdzenie prawidłowo opisuje współczesną („nową”) teorię prawa naturalnego Johna Finnisa?",
     "options": [
-      {"key": "A", "text": "Opiera się na katalogu samooczywistych, podstawowych dóbr ludzkich (takich jak życie, wiedza, przyjaźń czy rozumność praktyczna)."},
-      {"key": "B", "text": "Dedukuje normy powinnościowe bezpośrednio z biologicznego opisu przyrody, akceptując błąd naturalistyczny."},
-      {"key": "C", "text": "Odrzuca zarzut błędu naturalistycznego, traktując pierwsze zasady prawa naturalnego jako wymogi rozumności praktycznej, a nie wnioski z faktów przyrodniczych."},
-      {"key": "D", "text": "Całkowicie neguje potrzebę istnienia prawa pozytywnego (stanowionego) w społeczeństwie."}
+      {"key": "A", "text": "Dedukuje ona normy powinnościowe bezpośrednio z biologicznego opisu przyrody, otwarcie akceptując błąd naturalistyczny."},
+      {"key": "B", "text": "Opiera się na katalogu samooczywistych, podstawowych dóbr ludzkich (takich jak życie, wiedza, przyjaźń czy rozumność praktyczna) poznawanych przez rozum praktyczny, unikając w ten sposób błędu naturalistycznego."},
+      {"key": "C", "text": "Całkowicie neguje potrzebę istnienia prawa pozytywnego (stanowionego) w społeczeństwie, uznając je za zbędne."},
+      {"key": "D", "text": "Odrzuca istnienie jakichkolwiek obiektywnych dóbr ludzkich i sprowadza prawo do umowy politycznej opartej wyłącznie na sile."}
     ],
-    "correct": ["A", "C"],
-    "explanation": "J. Finnis (przedstawiciel tzw. nowej teorii prawa naturalnego) unika błędu naturalistycznego, wskazując, że podstawowe dobra ludzkie i zasady rozumności praktycznej są poznawane bezpośrednio jako samooczywiste. Podkreśla zarazem niezbędność prawa pozytywnego dla koordynacji życia społecznego."
+    "correct": ["B"],
+    "explanation": "J. Finnis (przedstawiciel tzw. nowej teorii prawa naturalnego) unika błędu naturalistycznego, wskazując, że podstawowe dobra ludzkie i zasady rozumności praktycznej są poznawane bezpośrednio jako samooczywiste wymogi praktyczne, a nie wnioski z faktów przyrodniczych. Podkreśla zarazem niezbędność prawa pozytywnego dla koordynacji życia społecznego."
   },
   {
     "id": "r01_012",
@@ -158,41 +158,41 @@
   {
     "id": "r01_013",
     "chapter": 1,
-    "question": "Do fundamentalnych założeń czystej teorii prawa (normatywizmu) Hansa Kelsena należą:",
+    "question": "Które z poniższych założeń stanowi fundament czystej teorii prawa (normatywizmu) Hansa Kelsena?",
     "options": [
-      {"key": "A", "text": "Ostre rozdzielenie sfery bytu (Sein) i sfery powinności (Sollen) oraz zakaz wyprowadzania norm z samych faktów."},
-      {"key": "B", "text": "Piramidalna (stopniowa) budowa systemu prawa, w której norma niższego rzędu czerpie moc obowiązującą z normy wyższego rzędu."},
-      {"key": "C", "text": "Założenie istnienia hipotetycznej, nieustanowionej normy podstawowej (Grundnorm) wieńczącej system prawa."},
-      {"key": "D", "text": "Włączenie badań socjologicznych, psychologicznych i ocen moralnych jako rdzenia metodologii nauki prawa."}
+      {"key": "A", "text": "Ostre rozdzielenie sfery bytu (Sein) i sfery powinności (Sollen) oraz stopniowa (piramidalna) budowa systemu prawa zwieńczona hipotetyczną normą podstawową (Grundnorm)."},
+      {"key": "B", "text": "Włączenie badań socjologicznych, psychologicznych i ocen moralnych jako rdzenia metodologii nauki prawa."},
+      {"key": "C", "text": "Uznanie, że norma prawna niższego rzędu czerpie moc obowiązującą z jej bezpośredniej zgodności z emocjami psychicznymi obywateli."},
+      {"key": "D", "text": "Zdefiniowanie normy podstawowej (Grundnorm) jako pierwszej historycznie ustawy uchwalonej przez parlament i ogłoszonej w dzienniku urzędowym."}
     ],
-    "correct": ["A", "B", "C"],
-    "explanation": "H. Kelsen programowo „oczyszczał” naukę prawa z elementów socjologii, psychologii, polityki i etyki. Podstawą jego teorii są dualizm Sein i Sollen, stopniowa budowa porządku prawnego (Stufenbau) oraz hipotetyczna Grundnorm."
+    "correct": ["A"],
+    "explanation": "H. Kelsen programowo „oczyszczał” naukę prawa z elementów socjologii, psychologii, polityki i etyki. Podstawą jego teorii są dualizm Sein i Sollen, stopniowa budowa porządku prawnego (Stufenbau) oraz hipotetyczna, nieustanowiona norma podstawowa (Grundnorm)."
   },
   {
     "id": "r01_014",
     "chapter": 1,
-    "question": "Zgodnie z koncepcją prawa H.L.A. Harta (wyrafinowanym pozytywizmem prawniczym):",
+    "question": "W wyrafinowanym pozytywizmie prawniczym H.L.A. Harta reguła uznania (rule of recognition):",
     "options": [
-      {"key": "A", "text": "Rozwinięty system prawa stanowi połączenie reguł pierwotnych (nakładających obowiązki) oraz reguł wtórnych (uznania, zmiany i orzekania)."},
-      {"key": "B", "text": "Reguła uznania (rule of recognition) wskazuje kryteria, na podstawie których rozpoznaje się reguły należące do danego systemu prawa."},
-      {"key": "C", "text": "Wszystkie pojęcia w tekstach prawnych są całkowicie ostre, dzięki czemu sędziowie nigdy nie dysponują luzem decyzyjnym."},
-      {"key": "D", "text": "Prawo cechuje otwarta tekstowość (open texture), co sprawia, że w przypadkach granicznych („strefie cienia”) sędzia korzysta z dyskrecjonalności."}
+      {"key": "A", "text": "jest regułą pierwotną nakładającą na obywateli bezpośredni zakaz popełniania przestępstw przeciwko mieniu,"},
+      {"key": "B", "text": "eliminuje całkowicie otwartą tekstowość (open texture) języka prawnego oraz wszelkie luzy decyzyjne sędziów,"},
+      {"key": "C", "text": "jest naczelną regułą wtórną wskazującą kryteria, na podstawie których rozpoznaje się reguły należące do danego systemu prawa,"},
+      {"key": "D", "text": "stanowi normę prawa natury pochodzącą z rozumu Bożego i niezależną od praktyki sądów oraz urzędników."}
     ],
-    "correct": ["A", "B", "D"],
-    "explanation": "H.L.A. Hart odrzucił prosty model rozkazu Austina na rzecz związku reguł pierwotnych i wtórnych (z naczelną regułą uznania). Wskazywał przy tym na otwartą tekstowość języka prawa (open texture), która w przypadkach niejasnych wymaga uznania sędziowskiego."
+    "correct": ["C"],
+    "explanation": "H.L.A. Hart ujmował rozwinięty system prawa jako połączenie reguł pierwotnych (nakładających obowiązki) oraz reguł wtórnych (uznania, zmiany i orzekania). Reguła uznania określa kryteria przynależności reguł do systemu. Hart wskazywał jednocześnie na otwartą tekstowość prawa (open texture), która w przypadkach granicznych wymaga dyskrecjonalności sędziowskiej."
   },
   {
     "id": "r01_015",
     "chapter": 1,
-    "question": "W odniesieniu do „minimum treści prawa natury” u H.L.A. Harta oraz sporu wewnątrz współczesnego pozytywizmu prawdziwe jest, że:",
+    "question": "Które stwierdzenie trafnie oddaje spór między pozytywizmem inkluzywnym (miękkim) a pozytywizmem ekskluzywnym (twardym)?",
     "options": [
-      {"key": "A", "text": "H.L.A. Hart uznał, że prawo pozytywne jest całkowicie nieważne, jeśli nie realizuje chrześcijańskiej etyki tomistycznej."},
-      {"key": "B", "text": "H.L.A. Hart wskazał „minimum treści prawa natury” wynikające z podstawowych cech ludzkiej natury i wspólnego celu, jakim jest przetrwanie społeczeństwa."},
-      {"key": "C", "text": "Pozytywizm inkluzywny (miękki) dopuszcza, aby reguła uznania włączyła kryteria moralne do warunków obowiązywania prawa, podczas gdy pozytywizm ekskluzywny (twardy) to wyklucza."},
-      {"key": "D", "text": "Pozytywizm ekskluzywny (np. Joseph Raz) wymaga, aby każda ustawa była zgodna z prawem naturalnym pod rygorem jej nieważności."}
+      {"key": "A", "text": "Pozytywizm ekskluzywny (np. Joseph Raz) wymaga, aby każda ustawa była zgodna z prawem naturalnym pod rygorem jej nieważności."},
+      {"key": "B", "text": "Pozytywizm inkluzywny dopuszcza, aby reguła uznania włączyła kryteria moralne do warunków obowiązywania prawa, podczas gdy pozytywizm ekskluzywny to wyklucza, uzależniając obowiązywanie wyłącznie od źródeł społecznych."},
+      {"key": "C", "text": "Pozytywizm inkluzywny całkowicie odrzuca istnienie reguły uznania oraz tezę o społecznych źródłach prawa."},
+      {"key": "D", "text": "Oba nurty odrzucają pojęcie prawa pozytywnego i przyjmują tomistyczną definicję prawa jako rozporządzenia rozumu dla dobra wspólnego."}
     ],
-    "correct": ["B", "C"],
-    "explanation": "Hart sformułował koncepcję „minimum treści prawa natury” (ochrona życia, własności, dotrzymywanie umów — jako warunek przetrwania ludzi). Współczesny pozytywizm dzieli się na inkluzywny (dopuszczający kontyngentne włączenie kryteriów moralnych przez regułę uznania) i ekskluzywny (uzależniający obowiązywanie wyłącznie od źródeł społecznych)."
+    "correct": ["B"],
+    "explanation": "Współczesny pozytywizm dzieli się na inkluzywny (miękki — dopuszczający kontyngentne włączenie kryteriów moralnych przez regułę uznania) oraz ekskluzywny (twardy, np. J. Raz — utrzymujący, że o obowiązywaniu prawa mogą przesądzać wyłącznie fakty społeczne, nigdy oceny moralne)."
   },
   {
     "id": "r01_016",
@@ -210,67 +210,67 @@
   {
     "id": "r01_017",
     "chapter": 1,
-    "question": "W założeniach skandynawskiego realizmu prawnego (m.in. A. Hägerström, A. Ross):",
+    "question": "Które z poniższych twierdzeń odpowiada założeniom skandynawskiego realizmu prawnego (m.in. A. Hägerström, A. Ross)?",
     "options": [
       {"key": "A", "text": "Prawo jest traktowane jako byt metafizyczny, obiektywnie istniejący w świecie idealnych wartości."},
-      {"key": "B", "text": "Odrzuca się metafizykę w prawoznawstwie, wskazując, że pojęcia takie jak „prawo podmiotowe” czy „obowiązek” nie mają bezpośrednich desygnatów w świecie materialnym."},
-      {"key": "C", "text": "Sądy nigdy nie odgrywają istotnej roli w określaniu, jakie prawo rzeczywiście obowiązuje."},
-      {"key": "D", "text": "Alf Ross wiązał obowiązywanie normy prawnej z tym, że jest ona rzeczywiście stosowana przez sędziów i przeżywana przez nich jako społecznie wiążąca."}
+      {"key": "B", "text": "Sądy i ideologia sędziowska nie odgrywają żadnej istotnej roli w określaniu, jakie prawo rzeczywiście obowiązuje."},
+      {"key": "C", "text": "Pojęcia takie jak „prawo podmiotowe” czy „obowiązek” oznaczają bezpośrednio obserwowalne, materialne przedmioty fizyczne."},
+      {"key": "D", "text": "Odrzuca się metafizykę w prawoznawstwie, a obowiązywanie normy prawnej (u A. Rossa) wiąże się z tym, że jest ona rzeczywiście stosowana przez sędziów i przeżywana przez nich jako społecznie wiążąca."}
     ],
-    "correct": ["B", "D"],
-    "explanation": "Realizm skandynawski (szkoła z Uppsali: A. Hägerström, K. Olivecrona, a także duński realista A. Ross) programowo odrzucał metafizykę w prawie, badając psychologiczne i językowe mechanizmy funkcjonowania norm oraz — u Rossa — ideologię sędziowską i praktykę sądów."
+    "correct": ["D"],
+    "explanation": "Realizm skandynawski (szkoła z Uppsali: A. Hägerström, K. Olivecrona, a także duński realista A. Ross) programowo odrzucał metafizykę w prawie, wskazując, że pojęcia takie jak „prawo podmiotowe” nie mają bezpośrednich desygnatów materialnych, oraz — u Rossa — wiążąc obowiązywanie prawa z praktyką sądów i ideologią sędziowską."
   },
   {
     "id": "r01_018",
     "chapter": 1,
     "question": "W psychologicznej teorii prawa Leona Petrażyckiego:",
     "options": [
-      {"key": "A", "text": "Istotą zjawisk prawnych są swoiste przeżycia psychiczne — emocje o charakterze imperatywno-atrybutywnym (obowiązkowo-roszczeniowym)."},
-      {"key": "B", "text": "Wyróżnia się prawo pozytywne (oparte na faktach normatywnych, np. ustawie lub zwyczaju) oraz prawo intuicyjne (nieodwołujące się do faktów normatywnych)."},
-      {"key": "C", "text": "Prawem są wyłącznie normy ustanowione i opatrzone przymusem przez organy państwa (tzw. prawo oficjalne)."},
-      {"key": "D", "text": "Pojęcie prawa obejmuje również normy nieoficjalne, występujące m.in. w rodzinie, grach dziecięcych czy środowiskach pozapaństwowych."}
+      {"key": "A", "text": "Prawem są wyłącznie normy ustanowione i opatrzone przymusem przez organy państwa (tzw. prawo oficjalne)."},
+      {"key": "B", "text": "Prawo pozytywne jest całkowicie tożsame z prawem intuicyjnym, ponieważ żadne z nich nie odwołuje się do faktów normatywnych."},
+      {"key": "C", "text": "Istotą zjawisk prawnych są emocje imperatywno-atrybutywne (obowiązkowo-roszczeniowe), a pojęcie prawa obejmuje obok prawa oficjalnego i pozytywnego także prawo nieoficjalne oraz intuicyjne."},
+      {"key": "D", "text": "Zjawiska prawne istnieją wyłącznie jako zapisy w dziennikach urzędowych i nie mają żadnego związku z przeżyciami psychicznymi."}
     ],
-    "correct": ["A", "B", "D"],
-    "explanation": "L. Petrażycki ujmował prawo bardzo szeroko jako zjawisko psychiczne (emocje imperatywno-atrybutywne), przeciwstawiając je moralności (emocje wyłącznie imperatywne). Odrzucał etatyzm prawny, wyróżniając obok prawa oficjalnego prawo nieoficjalne oraz obok pozytywnego — prawo intuicyjne."
+    "correct": ["C"],
+    "explanation": "L. Petrażycki ujmował prawo bardzo szeroko jako zjawisko psychiczne (emocje imperatywno-atrybutywne, w przeciwieństwie do wyłącznie imperatywnych emocji moralnych). Odrzucał etatyzm prawny, wyróżniając obok prawa oficjalnego prawo nieoficjalne (np. w rodzinie, grach) oraz obok pozytywnego (opartego na faktach normatywnych) — prawo intuicyjne."
   },
   {
     "id": "r01_019",
     "chapter": 1,
-    "question": "Dla hermeneutycznych koncepcji prawa (m.in. H.-G. Gadamer, A. Kaufmann) charakterystyczne jest przyjęcie, że:",
+    "question": "Które z poniższych stwierdzeń trafnie oddaje istotę hermeneutycznych koncepcji prawa (m.in. H.-G. Gadamer, A. Kaufmann)?",
     "options": [
-      {"key": "A", "text": "Rozumienie tekstu prawnego ma charakter dialogiczny i jest ściśle powiązane z jego stosowaniem (aplikacją) do konkretnej sytuacji."},
-      {"key": "B", "text": "Interpretator przystępuje do tekstu z określonym przedrozumieniem (wstępną wiedzą, doświadczeniem i oczekiwaniami)."},
-      {"key": "C", "text": "Proces interpretacji przebiega zgodnie z metaforą koła (spirali) hermeneutycznego — całość rozumie się przez części, a części w świetle całości."},
-      {"key": "D", "text": "Znaczenie tekstu prawnego współtworzy się w konkretnym kontekście historycznym i językowym, a nie jest jedynie biernie odtwarzane."}
+      {"key": "A", "text": "Interpretator przystępuje do tekstu prawnego jako całkowicie neutralna „czysta karta”, wolna od jakiegokolwiek przedrozumienia."},
+      {"key": "B", "text": "Rozumienie tekstu prawnego jest aktywnym, dialogicznym procesem powiązanym z jego stosowaniem (aplikacją), przebiegającym w ramach koła (spirali) hermeneutycznego z udziałem przedrozumienia interpretatora."},
+      {"key": "C", "text": "Znaczenie tekstu prawnego jest całkowicie niezależne od kontekstu historycznego i językowego i sprowadza się wyłącznie do rachunku zdań logiki formalnej."},
+      {"key": "D", "text": "Wykładnia i stosowanie prawa są dwoma całkowicie odizolowanymi etapami, między którymi nie zachodzi żadne sprzężenie zwrotne."}
     ],
-    "correct": ["A", "B", "C", "D"],
-    "explanation": "Hermeneutyka prawnicza traktuje prawo jako zjawisko językowe i historyczne, a wykładnię jako aktywny proces rozumienia i aplikacji, przebiegający w ramach koła (spirali) hermeneutycznego z uwzględnieniem przedrozumienia interpretatora."
+    "correct": ["B"],
+    "explanation": "Hermeneutyka prawnicza traktuje prawo jako zjawisko językowe i historyczne, a wykładnię jako aktywny, dialogiczny proces rozumienia i aplikacji, przebiegający w ramach koła (spirali) hermeneutycznego (całość przez części, części przez całość) z uwzględnieniem przedrozumienia interpretatora."
   },
   {
     "id": "r01_020",
     "chapter": 1,
-    "question": "W klasyfikacji standardów normatywnych Ronalda Dworkina (reguły, zasady, polityki) prawdziwe jest, że:",
+    "question": "W klasyfikacji standardów normatywnych Ronalda Dworkina (reguły, zasady, polityki) prawdziwe jest zdanie:",
     "options": [
-      {"key": "A", "text": "Reguły (rules) mają charakter rozłączny — stosuje się je na zasadzie „wszystko albo nic”."},
-      {"key": "B", "text": "W razie kolizji dwóch zasad prawa (principles) jedna z nich musi zostać automatycznie uznana za nieważną i usunięta z systemu."},
-      {"key": "C", "text": "Zasady (principles) wyrażają wymogi sprawiedliwości lub słuszności, natomiast polityki (policies) wyznaczają określone cele ekonomiczne, polityczne lub społeczne."},
-      {"key": "D", "text": "Zasady prawa nie mogą być w ogóle stosowane przez sądy bez wyraźnego powtórzenia ich w przepisie kodeksu karnego."}
+      {"key": "A", "text": "W razie kolizji dwóch zasad prawa (principles) jedna z nich musi zostać automatycznie uznana za nieważną i usunięta z systemu."},
+      {"key": "B", "text": "Reguły (rules) mają wymiar wagi i zawsze podlegają stopniowalnemu wyważaniu, podczas gdy zasady stosuje się na zasadzie „wszystko albo nic”."},
+      {"key": "C", "text": "Zasady prawa nie mogą być stosowane przez sądy, dopóki nie zostaną dosłownie powtórzone w części szczególnej kodeksu karnego."},
+      {"key": "D", "text": "Reguły (rules) stosuje się na zasadzie „wszystko albo nic”, zasady (principles) wyrażają wymogi sprawiedliwości lub słuszności i w razie kolizji podlegają wyważaniu, a polityki (policies) wyznaczają cele ekonomiczne, polityczne lub społeczne."}
     ],
-    "correct": ["A", "C"],
-    "explanation": "Według R. Dworkina reguły stosuje się na zasadzie „wszystko albo nic”, a kolizję reguł rozstrzyga się przez wyjątek lub nieważność jednej z nich. Zasady (principles) mają wymiar wagi — w razie konfliktu należy je wyważyć, bez unieważniania zasady, która w danej sprawie ustąpiła. Polityki (policies) odnoszą się do celów zbiorowych."
+    "correct": ["D"],
+    "explanation": "Według R. Dworkina reguły mają charakter rozłączny („wszystko albo nic”), a ich kolizję rozstrzyga się przez wyjątek lub nieważność jednej z nich. Zasady (principles) mają wymiar wagi — w razie konfliktu należy je wyważyć bez unieważniania zasady, która w danej sprawie ustąpiła. Polityki (policies) odnoszą się do celów zbiorowych."
   },
   {
     "id": "r01_021",
     "chapter": 1,
-    "question": "Do głównych tez współczesnych teorii argumentacyjnych i komunikacyjnych (Ch. Perelman, R. Alexy, J. Habermas) należy zaliczyć twierdzenia, że:",
+    "question": "Które z poniższych przyporządkowań głównych tez współczesnych teorii argumentacyjnych i komunikacyjnych jest prawdziwe?",
     "options": [
-      {"key": "A", "text": "Według Ch. Perelmana rozumowanie prawnicze jest formą argumentacji retorycznej skierowanej na przekonanie audytorium (w tym idealnego audytorium uniwersalnego), a nie czystą dedukcją formalną."},
-      {"key": "B", "text": "Teorie argumentacyjne utożsamiają racjonalność rozstrzygnięcia sądowego z bezrefleksyjnym stosowaniem rozkazu suwerena."},
-      {"key": "C", "text": "Według R. Alexy’ego dyskurs prawniczy jest szczególnym przypadkiem ogólnego dyskursu praktycznego, związanym m.in. ustawą, precedensem i dogmatyką."},
-      {"key": "D", "text": "Według J. Habermasa prawomocność prawa w demokratycznym państwie opiera się na racjonalnych, inkluzywnych procedurach komunikacji i dyskursu publicznego."}
+      {"key": "A", "text": "Według Ch. Perelmana rozumowanie prawnicze jest argumentacją retoryczną zmierzającą do przekonania audytorium (w tym idealnego audytorium uniwersalnego), a według R. Alexy’ego dyskurs prawniczy jest szczególnym przypadkiem ogólnego dyskursu praktycznego."},
+      {"key": "B", "text": "Według Ch. Perelmana rozumowanie prawnicze sprowadza się wyłącznie do czystej dedukcji formalnej niezależnej od przekonywania audytorium."},
+      {"key": "C", "text": "Według J. Habermasa prawomocność prawa w państwie demokratycznym wynika wyłącznie z autorytarnego rozkazu suwerena i nie wymaga procedur komunikacyjnych."},
+      {"key": "D", "text": "Według R. Alexy’ego dyskurs prawniczy jest całkowicie oderwany od ustawy, precedensu oraz dorobku dogmatyki prawniczej."}
     ],
-    "correct": ["A", "C", "D"],
-    "explanation": "Współczesne teorie argumentacyjne i komunikacyjne (Perelman, Alexy, Habermas) szukają podstaw racjonalności i legitymizacji prawa w regułach argumentacji oraz demokratycznego, wolnego od przymusu dyskursu."
+    "correct": ["A"],
+    "explanation": "Współczesne teorie argumentacyjne i komunikacyjne szukają racjonalności i legitymizacji prawa w regułach argumentacji i dyskursu: Ch. Perelman ujmował rozumowanie prawnicze jako retoryczną argumentację wobec audytorium, R. Alexy jako szczególny przypadek ogólnego dyskursu praktycznego związany m.in. ustawą, precedensem i dogmatyką, a J. Habermas wiązał prawomocność prawa z inkluzywnym dyskursem publicznym."
   },
   {
     "id": "r01_022",
@@ -288,15 +288,15 @@
   {
     "id": "r01_023",
     "chapter": 1,
-    "question": "Dla ekonomicznej analizy prawa (Law & Economics, m.in. R. Coase, R. Posner) charakterystyczne jest:",
+    "question": "Które z poniższych stwierdzeń prawidłowo charakteryzuje ekonomiczną analizę prawa (Law & Economics, m.in. R. Coase, R. Posner)?",
     "options": [
-      {"key": "A", "text": "wykorzystywanie narzędzi i modeli mikroekonomii do wyjaśniania działania prawa oraz oceny jego skutków,"},
-      {"key": "B", "text": "posługiwanie się kryterium efektywności ekonomicznej (np. optymalność w sensie Pareta lub kryterium Kaldora-Hicksa),"},
-      {"key": "C", "text": "traktowanie norm prawnych m.in. jako systemu bodźców wpływających na zachowania racjonalnie kalkulujących jednostek,"},
-      {"key": "D", "text": "analiza kosztów transakcyjnych i ich wpływu na alokację praw (np. w kontekście twierdzenia Coase’a)."}
+      {"key": "A", "text": "Odrzuca ona narzędzia mikroekonomii i postuluje ocenę norm prawnych wyłącznie przez pryzmat prawa wiecznego (lex aeterna)."},
+      {"key": "B", "text": "Traktuje koszty transakcyjne jako całkowicie nieistotne dla alokacji praw i funkcjonowania instytucji prawnych."},
+      {"key": "C", "text": "Zakłada, że normy prawne i sankcje nie pełnią funkcji bodźców i nie wpływają na decyzje racjonalnych jednostek."},
+      {"key": "D", "text": "Wykorzystuje modele mikroekonomii, kryteria efektywności (np. Pareta i Kaldora-Hicksa) oraz analizę kosztów transakcyjnych do wyjaśniania i oceny prawa traktowanego m.in. jako system bodźców."}
     ],
-    "correct": ["A", "B", "C", "D"],
-    "explanation": "Ekonomiczna analiza prawa (Law & Economics) bada prawo przez pryzmat efektywności ekonomicznej, kosztów transakcyjnych oraz zachowań podmiotów reagujących na bodźce tworzone przez normy i sankcje prawne."
+    "correct": ["D"],
+    "explanation": "Ekonomiczna analiza prawa (Law & Economics) bada normy i instytucje prawne przez pryzmat narzędzi mikroekonomii: efektywności ekonomicznej (Pareto, Kaldor-Hicks), kosztów transakcyjnych (twierdzenie Coase’a) oraz zachowań podmiotów reagujących na bodźce tworzone przez prawo."
   },
   {
     "id": "r01_024",

@@ -50,9 +50,9 @@
 <h3>Szczegółowe sprawdzenie odpowiedzi</h3>
 <p class="muted" style="margin-top: 0;">
     Legenda:
-    <span class="tag tag-ok">[+] Poprawnie zaznaczona</span>
-    <span class="tag tag-bad">[-] Błędnie zaznaczona</span>
-    <span class="tag tag-warn">[!] Pominięta poprawna</span>
+    <span class="tag tag-ok">[+] Poprawna</span>
+    <span class="tag tag-bad">[-] Błędnie wybrana</span>
+    <span class="tag tag-warn">[!] Poprawna odpowiedź</span>
 </p>
 
 {% for item in review_items %}
@@ -78,13 +78,13 @@
             {% for opt in item.options %}
                 {% set st = item.eval.option_states[opt.key] %}
                 <div class="option-row opt-{{ st.replace('_', '-') }}">
-                    <input type="checkbox" disabled {% if opt.key in item.eval.selected %}checked{% endif %}>
+                    <input type="radio" disabled {% if opt.key in item.eval.selected %}checked{% endif %}>
                     <span class="option-key">{{ letters[loop.index0] }}.</span>
                     <span>{{ opt.text }}</span>
                     <span class="opt-tag">
                         {% if st == 'correct_selected' %}[+] Poprawna
-                        {% elif st == 'wrong_selected' %}[-] Błędnie zaznaczona
-                        {% elif st == 'missed' %}[!] Pominięta poprawna
+                        {% elif st == 'wrong_selected' %}[-] Błędnie wybrana
+                        {% elif st == 'missed' %}[!] Poprawna odpowiedź
                         {% endif %}
                     </span>
                 </div>

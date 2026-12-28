@@ -20,33 +20,28 @@ class ScoringTestCase(unittest.TestCase):
                 {"key": "C", "text": "Opcja C"},
                 {"key": "D", "text": "Opcja D"},
             ],
-            "correct": ["A", "C"],
+            "correct": ["C"],
         }
 
     def test_exact_match_gives_one_point(self) -> None:
-        res = score_question(self.sample_q, ["C", "A"])
+        res = score_question(self.sample_q, ["C"])
         self.assertTrue(res["is_correct"])
         self.assertEqual(res["points"], 1)
-        self.assertEqual(res["option_states"]["A"], "correct_selected")
-        self.assertEqual(res["option_states"]["B"], "neutral")
+        self.assertEqual(res["option_states"]["A"], "neutral")
         self.assertEqual(res["option_states"]["C"], "correct_selected")
 
-    def test_partial_match_gives_zero_points(self) -> None:
+    def test_wrong_choice_gives_zero_points(self) -> None:
         res = score_question(self.sample_q, ["A"])
         self.assertFalse(res["is_correct"])
         self.assertEqual(res["points"], 0)
+        self.assertEqual(res["option_states"]["A"], "wrong_selected")
         self.assertEqual(res["option_states"]["C"], "missed")
 
-    def test_extra_wrong_option_gives_zero_points(self) -> None:
-        res = score_question(self.sample_q, ["A", "B", "C"])
+    def test_empty_choice_gives_zero_points(self) -> None:
+        res = score_question(self.sample_q, [])
         self.assertFalse(res["is_correct"])
         self.assertEqual(res["points"], 0)
-        self.assertEqual(res["option_states"]["B"], "wrong_selected")
-
-    def test_empty_correct_set_supported(self) -> None:
-        q_zero = dict(self.sample_q, correct=[])
-        self.assertEqual(score_question(q_zero, [])["points"], 1)
-        self.assertEqual(score_question(q_zero, ["A"])["points"], 0)
+        self.assertEqual(res["option_states"]["C"], "missed")
 
 
 class AppFlowTestCase(unittest.TestCase):
