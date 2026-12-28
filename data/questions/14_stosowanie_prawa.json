@@ -1,0 +1,262 @@
+[
+  {
+    "id": "r14_001",
+    "chapter": 14,
+    "question": "W sensie ścisłym (przyjętym w teorii prawa) stosowanie prawa:",
+    "options": [
+      {"key": "A", "text": "polega na wiążącym ustaleniu przez kompetentny organ władzy publicznej konsekwencji prawnych określonego stanu faktycznego na podstawie normy generalnej i abstrakcyjnej,"},
+      {"key": "B", "text": "prowadzi do wydania indywidualnej i konkretnej decyzji stosowania prawa (np. wyroku sądowego lub decyzji administracyjnej),"},
+      {"key": "C", "text": "oznacza każde codzienne przestrzeganie przepisów ruchu drogowego przez kierowcę,"},
+      {"key": "D", "text": "jest procesem sformalizowanym, regulowanym przez normy prawa procesowego."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "Kierowca stosujący się do znaków drogowych przestrzega prawa (realizuje normy), ale nie dokonuje stosowania prawa w ścisłym znaczeniu kompetencyjno-władczym — to jest domeną organów władzy publicznej (sądów i organów administracji)."
+  },
+  {
+    "id": "r14_002",
+    "chapter": 14,
+    "question": "W klasycznym (decyzyjnym) modelu stosowania prawa wyróżnia się następujące etapy:",
+    "options": [
+      {"key": "A", "text": "ustalenie stanu faktycznego sprawy (postępowanie dowodowe),"},
+      {"key": "B", "text": "ustalenie obowiązujących przepisów (decyzja walidacyjna) i ich wykładnia (decyzja interpretacyjna),"},
+      {"key": "C", "text": "subsumpcję, czyli przyporządkowanie ustalonego stanu faktycznego do hipotezy wyinterpretowanej normy prawnej,"},
+      {"key": "D", "text": "ustalenie konsekwencji prawnych (wydanie decyzji finalnej wraz z jej uzasadnieniem)."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Wszystkie cztery punkty składają się na klasyczny model decyzyjny stosowania prawa (opisywany m.in. przez J. Wróblewskiego i prezentowany w podręczniku Chauvin, Staweckiego i Winczorka)."
+  },
+  {
+    "id": "r14_003",
+    "chapter": 14,
+    "question": "Porównując sądowy oraz administracyjny (kierowniczy) typ stosowania prawa, należy wskazać, że:",
+    "options": [
+      {"key": "A", "text": "Sąd jest niezawisły i nie jest stroną sporu, lecz bezstronnym arbitrem rozstrzygającym sprawę z reguły na wniosek (skargę, pozew, akt oskarżenia)."},
+      {"key": "B", "text": "Organ administracji publicznej działa często z urzędu i bywa jednocześnie podmiotem reprezentującym interes publiczny w sprawie."},
+      {"key": "C", "text": "W modelu administracyjnym organ niższego stopnia może podlegać kierownictwu lub nadzorowi instancyjnemu organu wyższego stopnia."},
+      {"key": "D", "text": "Decyzje administracyjne nigdy nie podlegają kontroli sądowej w demokratycznym państwie prawnym."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "W demokratycznym państwie prawnym decyzje administracyjne podlegają sądowej kontroli legalności (w Polsce przez sądy administracyjne — WSA i NSA)."
+  },
+  {
+    "id": "r14_004",
+    "chapter": 14,
+    "question": "W postępowaniu dowodowym ze względu na dopuszczalność obalenia (przeprowadzenia dowodu przeciwnego) domniemania prawne dzielą się na:",
+    "options": [
+      {"key": "A", "text": "domniemania wzruszalne (praesumptiones iuris tantum), które mogą zostać obalone za pomocą przeciwdowodu (np. domniemanie dobrej wiary lub domniemanie niewinności),"},
+      {"key": "B", "text": "domniemania niewzruszalne (praesumptiones iuris ac de iure), których obalenie przeciwdowodem jest prawnie wyłączone,"},
+      {"key": "C", "text": "domniemania dowolne, które sąd może swobodnie pominąć według własnego uznania bez przeprowadzania dowodu przeciwnego,"},
+      {"key": "D", "text": "domniemania, które zawsze i bez wyjątku całkowicie zwalniają sąd od badania jakichkolwiek dowodów w sprawie."}
+    ],
+    "correct": ["A", "B"],
+    "explanation": "Ze względu na możliwość obalenia wyróżnia się domniemania prawne wzruszalne (praesumptiones iuris tantum — dominujące we współczesnym prawie i obalalne przeciwdowodem) oraz znacznie rzadsze domniemania niewzruszalne (praesumptiones iuris ac de iure — wiążące bezwzględnie, bez dopuszczalności przeciwdowodu)."
+  },
+  {
+    "id": "r14_005",
+    "chapter": 14,
+    "question": "Zestawiając stosowanie prawa z przestrzeganiem prawa oraz tworzeniem prawa, należy stwierdzić, że:",
+    "options": [
+      {"key": "A", "text": "Przestrzeganie prawa polega na zachowaniu adresata (obywatela lub organu) zgodnym z treścią normy i nie wiąże się z wydawaniem władczego aktu wobec innego podmiotu."},
+      {"key": "B", "text": "Każde zawarcie umowy sprzedaży w sklepie przez konsumenta jest aktem władczego stosowania prawa."},
+      {"key": "C", "text": "W odróżnieniu od tworzenia prawa (ustanawiania norm generalnych i abstrakcyjnych), stosowanie prawa polega na wydaniu normy indywidualnej i konkretnej na podstawie normy generalnej i abstrakcyjnej."},
+      {"key": "D", "text": "Stosowanie prawa w sensie ścisłym należy wyłącznie do kompetencji Sejmu i Senatu."}
+    ],
+    "correct": ["A", "C"],
+    "explanation": "Zawieranie umów przez obywateli to korzystanie z prawa / realizacja uprawnień, a parlament zasadniczo tworzy prawo. Stosowanie prawa sensu stricto polega na wydawaniu norm indywidualnych i konkretnych przez sądy i organy administracji."
+  },
+  {
+    "id": "r14_006",
+    "chapter": 14,
+    "question": "Na czym polegają decyzja walidacyjna oraz decyzja interpretacyjna w modelu decyzyjnym stosowania prawa?",
+    "options": [
+      {"key": "A", "text": "Decyzja walidacyjna polega wyłącznie na przesłuchaniu świadków i ocenie ich wiarygodności."},
+      {"key": "B", "text": "Decyzja walidacyjna rozstrzyga, jakie przepisy obowiązują i znajdują zastosowanie do rozpatrywanej sprawy, natomiast decyzja interpretacyjna polega na ustaleniu właściwego znaczenia tych przepisów (zrekonstruowaniu normy prawnej)."},
+      {"key": "C", "text": "Decyzja interpretacyjna polega na przyporządkowaniu faktów do normy bez ustalania znaczenia zwrotów użytych w tekście prawnym."},
+      {"key": "D", "text": "Decyzja walidacyjna nigdy nie wymaga badania, czy dany akt normatywny obowiązywał w czasie zajścia ocenianych zdarzeń."}
+    ],
+    "correct": ["B"],
+    "explanation": "Na etapie ustalania stanu prawnego organ najpierw rozstrzyga problem obowiązywania przepisów — w tym reguł kolizyjnych i międzyczasowych (decyzja walidacyjna), a następnie ustala ich sens w drodze wykładni (decyzja interpretacyjna)."
+  },
+  {
+    "id": "r14_007",
+    "chapter": 14,
+    "question": "Czym jest subsumpcja w procesie stosowania prawa?",
+    "options": [
+      {"key": "A", "text": "Uchyleniem niekonstytucyjnego przepisu ustawy przez Trybunał Konstytucyjny."},
+      {"key": "B", "text": "Czynnością techniczną polegającą na zabezpieczeniu dowodów rzeczowych na miejscu przestępstwa."},
+      {"key": "C", "text": "Zabiegiem logiczno-prawnym polegającym na podciągnięciu (przyporządkowaniu) ustalonego w sprawie konkretnego stanu faktycznego pod hipotezę wyinterpretowanej normy generalnej i abstrakcyjnej."},
+      {"key": "D", "text": "Wyłącznie wyborem wysokości kary pieniężnej bez badania, czy zaszły przesłanki z hipotezy normy."}
+    ],
+    "correct": ["C"],
+    "explanation": "Subsumpcja (klasycznie przedstawiana w formie sylogizmu prawniczego) polega na stwierdzeniu, że udowodniony konkretny stan faktyczny mieści się w zakresie zastosowania (hipotezie) wyinterpretowanej normy prawnej."
+  },
+  {
+    "id": "r14_008",
+    "chapter": 14,
+    "question": "W odniesieniu do ideologii stosowania prawa wyróżnionych przez Jerzego Wróblewskiego prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "Ideologia związanej decyzji sądowej (charakterystyczna dla pozytywizmu XIX w.) zakłada, że sędzia powinien być jedynie „ustami ustawy”, dążąc do pewności i jednolitości prawa przy eliminacji luzów decyzyjnych."},
+      {"key": "B", "text": "Ideologia swobodnej decyzji sądowej (związana m.in. ze szkołą wolnego prawa i realizmem prawniczym) podkreśla twórczą rolę sędziego i potrzebę dostosowywania rozstrzygnięcia do wymogów słuszności oraz realiów życia."},
+      {"key": "C", "text": "Ideologia praworządnej i racjonalnej decyzji sądowej nakazuje sędziemu całkowicie ignorować treść obowiązujących ustaw na rzecz własnych przekonań politycznych."},
+      {"key": "D", "text": "Ideologia praworządnej i racjonalnej decyzji sądowej łączy wymóg zgodności rozstrzygnięcia z prawem (praworządność) z postulatem jego racjonalności, słuszności oraz rzetelnego uzasadnienia w ramach dopuszczalnych luzów decyzyjnych."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "J. Wróblewski wyróżnił trzy ideologie stosowania prawa: związanej decyzji (skrajny formalizm), swobodnej decyzji (skrajna dyskrecjonalność) oraz kompromisową, dominującą współcześnie ideologię praworządnej i racjonalnej decyzji sądowej."
+  },
+  {
+    "id": "r14_009",
+    "chapter": 14,
+    "question": "Porównując zasadę prawdy materialnej (obiektywnej) i zasadę prawdy formalnej (sądowej) w postępowaniu dowodowym, należy stwierdzić, że:",
+    "options": [
+      {"key": "A", "text": "Zasada prawdy materialnej (obiektywnej) nakazuje organowi dążyć do tego, aby ustalenia faktyczne stanowiące podstawę rozstrzygnięcia odpowiadały rzeczywistości (dominuje m.in. w procesie karnym i postępowaniu administracyjnym)."},
+      {"key": "B", "text": "Zasada prawdy formalnej zobowiązuje sąd cywilny do zastępowania biernych stron i przeprowadzania z urzędu wszystkich możliwych dowodów w każdej sprawie majątkowej."},
+      {"key": "C", "text": "Zasada prawdy materialnej oznacza, że sąd może opierać wyrok wyłącznie na dokumentach urzędowych, z całkowitym wyłączeniem zeznań świadków."},
+      {"key": "D", "text": "Zasada prawdy formalnej (sądowej) polega na oparciu ustaleń faktycznych przede wszystkim na materiale dowodowym przedstawionym przez strony sporu (charakterystyczna dla kontradyktoryjnego procesu cywilnego)."}
+    ],
+    "correct": ["A", "D"],
+    "explanation": "Prawda materialna wymaga zgodności ustaleń z rzeczywistością (silniejsza aktywność organu — proces karny, administracyjny), natomiast prawda formalna (sądowa) opiera się na materiale dowodowym dostarczonym przez konkurujące strony w procesie kontradyktoryjnym."
+  },
+  {
+    "id": "r14_010",
+    "chapter": 14,
+    "question": "W odniesieniu do teorii oceny dowodów w procesie stosowania prawa prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "Legalna (formalna) teoria dowodowa polega na tym, że sędzia ocenia wiarygodność każdego dowodu na podstawie zasad logiki i własnego doświadczenia życiowego."},
+      {"key": "B", "text": "Legalna (formalna) teoria dowodowa — znana głównie z dawnych procedur — z góry przypisywała w przepisach określoną moc dowodową poszczególnym środkom (np. przyznaniu się oskarżonego lub zgodnym zeznaniom dwóch świadków)."},
+      {"key": "C", "text": "Współcześnie w polskim prawie procesowym dominuje zasada swobodnej oceny dowodów, oparta na zasadach prawidłowego rozumowania, wiedzy i doświadczenia życiowego."},
+      {"key": "D", "text": "Zasada swobodnej oceny dowodów daje sędziemu pełną dowolność i zwalnia go z obowiązku uzasadnienia, dlaczego jednym dowodom dał wiarę, a innym jej odmówił."}
+    ],
+    "correct": ["B", "C"],
+    "explanation": "Współczesne procedury opierają się na zasadzie swobodnej (ale nie dowolnej!) oceny dowodów, podlegającej kontroli instancyjnej. Przeciwieństwem jest historyczna legalna (formalna) teoria dowodowa ze sztywną hierarchią mocy dowodów."
+  },
+  {
+    "id": "r14_011",
+    "chapter": 14,
+    "question": "W odniesieniu do ciężaru dowodu (onus probandi) w prawie polskim prawdziwe są twierdzenia, że:",
+    "options": [
+      {"key": "A", "text": "W prawie cywilnym (art. 6 KC) ciężar udowodnienia faktu spoczywa co do zasady na osobie, która z tego faktu wywodzi skutki prawne."},
+      {"key": "B", "text": "W procesie karnym, ze względu na zasadę domniemania niewinności, ciężar udowodnienia winy oskarżonego spoczywa na oskarżycielu, a oskarżony nie ma obowiązku dowodzenia swojej niewinności."},
+      {"key": "C", "text": "W procesie karnym ciężar dowodu spoczywa zawsze na oskarżonym, który musi udowodnić swoją niewinność pod rygorem automatycznego skazania."},
+      {"key": "D", "text": "Domniemania prawne wzruszalne nigdy nie modyfikują rozkładu ciężaru dowodu między stronami."}
+    ],
+    "correct": ["A", "B"],
+    "explanation": "W prawie cywilnym obowiązuje ogólna reguła z art. 6 KC (modyfikowana m.in. przez domniemania prawne, które przerzucają ciężar dowodu przeciwieństwa na drugą stronę). W prawie karnym domniemanie niewinności obciąża dowodem winy wyłącznie oskarżyciela."
+  },
+  {
+    "id": "r14_012",
+    "chapter": 14,
+    "question": "Które fakty co do zasady nie wymagają przeprowadzania dowodu w postępowaniu sądowym?",
+    "options": [
+      {"key": "A", "text": "Fakty powszechnie znane (notoryjne), np. powszechnie znane wydarzenia historyczne lub kalendarzowe."},
+      {"key": "B", "text": "Każdy fakt wskazany w pozwie przez powoda, nawet jeśli strona pozwana wyraźnie mu zaprzecza."},
+      {"key": "C", "text": "Sąd nigdy nie może uwzględnić faktów znanych mu z urzędu, nawet jeśli zwróci na nie uwagę stron na rozprawie."},
+      {"key": "D", "text": "Fakty znane sądowi z urzędu (z obowiązkiem zwrócenia na nie uwagi stron) oraz — w procesie cywilnym — fakty przyznane w toku postępowania przez stronę przeciwną, jeżeli przyznanie nie budzi wątpliwości."}
+    ],
+    "correct": ["A", "D"],
+    "explanation": "Zgodnie z regułami postępowania dowodowego (np. art. 228–229 KPC) dowodu nie wymagają fakty powszechnie znane (notoryjne), fakty znane sądowi z urzędu (z obowiązkiem zwrócenia na nie uwagi stron) oraz niebudzące wątpliwości fakty przyznane przez stronę przeciwną."
+  },
+  {
+    "id": "r14_013",
+    "chapter": 14,
+    "question": "Na czym polega podstawowa różnica między domniemaniem faktycznym (praesumptio facti) a domniemaniem prawnym (praesumptio iuris)?",
+    "options": [
+      {"key": "A", "text": "Domniemanie faktyczne nie wynika z przepisu prawa — organ sam wnioskuje o jednym fakcie na podstawie innych ustalonych faktów zgodnie z logiką i doświadczeniem życiowym, natomiast domniemanie prawne jest ustanowione normą prawną wiążącą organ stosujący prawo."},
+      {"key": "B", "text": "Domniemanie faktyczne jest zawsze niewzruszalne, natomiast domniemanie prawne nigdy nie wiąże sądu."},
+      {"key": "C", "text": "Domniemanie faktyczne może ustanowić wyłącznie ustawodawca w Konstytucji, a domniemanie prawne — świadek w zeznaniu."},
+      {"key": "D", "text": "Domniemania faktyczne są bezwzględnie zakazane we współczesnym procesie cywilnym."}
+    ],
+    "correct": ["A"],
+    "explanation": "Domniemanie faktyczne (art. 231 KPC) jest swobodnym wnioskowaniem organu z jednych ustalonych faktów o innych, natomiast domniemanie prawne nakazuje z mocy przepisu prawa przyjąć określony wniosek (zwykle dopuszczając przeciwdowód przy iuris tantum)."
+  },
+  {
+    "id": "r14_014",
+    "chapter": 14,
+    "question": "Ze względu na budowę (konieczność uprzedniego udowodnienia przesłanki faktycznej) wyróżnia się domniemania prawne formalne i materialne. Które stwierdzenia są prawdziwe?",
+    "options": [
+      {"key": "A", "text": "Domniemanie prawne formalne nakazuje przyjąć istnienie określonego faktu lub stanu prawnego bez konieczności uprzedniego udowadniania odrębnej przesłanki faktycznej (np. domniemanie niewinności, domniemanie dobrej wiary z art. 7 KC)."},
+      {"key": "B", "text": "Domniemanie prawne materialne nakazuje przyjąć istnienie faktu będącego wnioskiem domniemania, jeżeli uprzednio udowodniono określoną przesłankę faktyczną (np. pochodzenie dziecka od męża matki po wykazaniu faktu małżeństwa i daty urodzenia)."},
+      {"key": "C", "text": "W domniemaniu prawnym formalnym osoba korzystająca z domniemania musi najpierw udowodnić osobny fakt wyjściowy, aby domniemanie w ogóle znalazło zastosowanie."},
+      {"key": "D", "text": "Domniemanie prawne materialne działa bez potrzeby wykazywania jakiejkolwiek przesłanki faktycznej i nie może być nigdy obalone."}
+    ],
+    "correct": ["A", "B"],
+    "explanation": "Domniemania formalne (np. dobrej wiary czy niewinności) działają bez konieczności udowadniania faktu bazowego, natomiast domniemania materialne wiążą wniosek domniemania z uprzednim wykazaniem określonej przesłanki faktycznej (jak w domniemaniu ojcostwa męża matki)."
+  },
+  {
+    "id": "r14_015",
+    "chapter": 14,
+    "question": "Czym jest fikcja prawna w odróżnieniu od domniemania prawnego?",
+    "options": [
+      {"key": "A", "text": "Błędnym ustaleniem stanu faktycznego przez sąd na skutek fałszywych zeznań świadka."},
+      {"key": "B", "text": "Synonimem domniemania wzruszalnego, które strona może zawsze obalić dowodem przeciwnym."},
+      {"key": "C", "text": "Instytucją wyłącznie prawa karnego polegającą na skazaniu osoby niewinnej."},
+      {"key": "D", "text": "Konstrukcją ustanowioną przez przepis prawa, która nakazuje traktować określony stan lub fakt niezgodnie z rzeczywistością w celu wywołania określonych skutków prawnych (np. art. 1020 KC: spadkobiercę, który odrzucił spadek, traktuje się tak, jakby nie dożył otwarcia spadku)."}
+    ],
+    "correct": ["D"],
+    "explanation": "Podczas gdy domniemanie zakłada pewne prawdopodobieństwo zaistnienia faktu, fikcja prawna świadomie nakazuje przyjąć stan niezgodny z rzeczywistością (np. uznanie żyjącego spadkobiercy odrzucającego spadek za niedożywającego otwarcia spadku), bez możliwości obalenia go przeciwdowodem."
+  },
+  {
+    "id": "r14_016",
+    "chapter": 14,
+    "question": "Źródłami luzów decyzyjnych (dyskrecjonalności) organów stosujących prawo są m.in.:",
+    "options": [
+      {"key": "A", "text": "nieostrość i wieloznaczność zwrotów języka prawnego (np. „ważny powód”, „rażąca niewdzięczność”),"},
+      {"key": "B", "text": "klauzule generalne odsyłające do ocen i norm pozaprawnych (np. „zasady współżycia społecznego”, „dobro dziecka”),"},
+      {"key": "C", "text": "względnie oznaczone sankcje (np. widełki kary pozbawienia wolności lub wybór rodzaju kary),"},
+      {"key": "D", "text": "uznanie administracyjne (upoważnienie organu administracji do wyboru rozstrzygnięcia w granicach prawa)."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Wszystkie cztery mechanizmy (zwroty niedookreślone, klauzule generalne, sankcje względnie oznaczone oraz uznanie administracyjne) stanowią typowe, celowe lub nieuniknione źródła luzów decyzyjnych w procesie stosowania prawa."
+  },
+  {
+    "id": "r14_017",
+    "chapter": 14,
+    "question": "W odniesieniu do uznania administracyjnego w procesie stosowania prawa prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "Oznacza przyznanie organowi administracji przez przepis prawa możliwości wyboru jednego z kilku dopuszczalnych prawem rozstrzygnięć (sygnalizowane często zwrotem „organ może”)."},
+      {"key": "B", "text": "Oznacza pełną dowolność organu, który może rozstrzygać wbrew Konstytucji i zasadom ogólnym KPA bez obowiązku uzasadnienia decyzji."},
+      {"key": "C", "text": "Nie jest równoznaczne z dowolnością — decyzja uznaniowa podlega kontroli sądowej m.in. pod kątem przekroczenia granic uznania, naruszenia procedury i rzetelności uzasadnienia."},
+      {"key": "D", "text": "Występuje zawsze wtedy, gdy przepis używa kategorycznego sformułowania „organ wydaje decyzję o określonej treści” (decyzja związana)."}
+    ],
+    "correct": ["A", "C"],
+    "explanation": "Uznanie administracyjne jest przeciwieństwem decyzji związanej i przyznaje organowi swobodę wyboru konsekwencji w granicach prawa. Nie oznacza ono jednak dowolności — organ musi ważyć interes publiczny i słuszny interes obywatela oraz rzetelnie uzasadnić wybór, co kontroluje sąd administracyjny."
+  },
+  {
+    "id": "r14_018",
+    "chapter": 14,
+    "question": "W odniesieniu do prawomocności orzeczeń sądowych prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "Prawomocność formalna oznacza, że od danego orzeczenia nie przysługuje już zwyczajny środek odwoławczy (np. apelacja lub zażalenie) w toku instancji."},
+      {"key": "B", "text": "Prawomocność materialna polega na tym, że orzeczenie wiąże nie tylko strony i sąd, który je wydał, lecz także inne sądy i organy państwa, tworząc stan powagi rzeczy osądzonej (res iudicata)."},
+      {"key": "C", "text": "Zasada powagi rzeczy osądzonej (res iudicata) wyklucza co do zasady ponowne rozpoznawanie tej samej sprawy między tymi samymi stronami (z wyjątkiem nadzwyczajnych środków zaskarżenia)."},
+      {"key": "D", "text": "Nieprawomocny wyrok sądu pierwszej instancji nigdy nie podlega zaskarżeniu do sądu wyższej instancji."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "Prawomocność formalna dotyczy niezaskarżalności zwyczajnymi środkami odwoławczymi, natomiast prawomocność materialna wiąże się z mocą wiążącą wyroku i powagą rzeczy osądzonej (res iudicata). Nieprawomocne wyroki I instancji co do zasady podlegają apelacji (zasada dwuinstancyjności z art. 176 Konstytucji RP)."
+  },
+  {
+    "id": "r14_019",
+    "chapter": 14,
+    "question": "Które ze stwierdzeń o wykonalności, ostateczności oraz nadzwyczajnych środkach zaskarżenia decyzji stosowania prawa jest prawdziwe?",
+    "options": [
+      {"key": "A", "text": "Orzeczenie sądowe podlega przymusowemu wykonaniu zawsze jeszcze przed jego wydaniem i ogłoszeniem."},
+      {"key": "B", "text": "Co do zasady orzeczenie staje się wykonalne z chwilą uprawomocnienia się, jednak prawo przewiduje wyjątki — np. nadanie wyrokowi lub decyzji rygoru natychmiastowej wykonalności, pozwalające na wykonanie mimo braku prawomocności (ostateczności)."},
+      {"key": "C", "text": "W postępowaniu administracyjnym decyzja ostateczna (od której nie służy odwołanie w toku instancji administracyjnych) nie może nigdy zostać zaskarżona do sądu administracyjnego."},
+      {"key": "D", "text": "Nadzwyczajne środki zaskarżenia (np. skarga kasacyjna, kasacja, wznowienie postępowania) przysługują wyłącznie od orzeczeń nieprawomocnych."}
+    ],
+    "correct": ["B"],
+    "explanation": "Wykonalność wiąże się zwykle z prawomocnością (lub ostatecznością decyzji administracyjnej), chyba że nadano rygor natychmiastowej wykonalności. Decyzje ostateczne podlegają zaskarżeniu do sądu administracyjnego (dopiero po bezskutecznym upływie terminu skargi lub oddaleniu skargi stają się prawomocne), a nadzwyczajne środki służą właśnie od orzeczeń prawomocnych."
+  },
+  {
+    "id": "r14_020",
+    "chapter": 14,
+    "question": "Uzasadnienie decyzji stosowania prawa (wyroku sądowego, decyzji administracyjnej) pełni w demokratycznym państwie prawnym następujące funkcje:",
+    "options": [
+      {"key": "A", "text": "funkcję kontrolną (umożliwia stronom sformułowanie zarzutów odwoławczych, a organowi wyższej instancji weryfikację rozumowania),"},
+      {"key": "B", "text": "funkcję perswazyjną i legitymizacyjną (przekonuje strony i społeczeństwo o racjonalności i sprawiedliwości decyzji, budując zaufanie do wymiaru sprawiedliwości),"},
+      {"key": "C", "text": "funkcję samokontrolną (skłania organ orzekający do weryfikacji spójności własnej argumentacji faktycznej i prawnej),"},
+      {"key": "D", "text": "funkcję informacyjną i ujednolicającą orzecznictwo (prezentuje przyjętą wykładnię przepisów dla podobnych spraw w przyszłości)."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Obowiązek uzasadniania decyzji jest kluczowym elementem ideologii praworządnej i racjonalnej decyzji — pełni łącznie funkcje kontrolną, samokontrolną, perswazyjno-legitymizacyjną oraz informacyjno-ujednolicającą."
+  }
+]

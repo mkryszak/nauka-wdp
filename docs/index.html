@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wstęp do prawoznawstwa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrapper">
+    <header class="site-header">
+        <div class="header-brand">
+            <h1><a href="#/">Wstęp do prawoznawstwa</a></h1>
+        </div>
+    </header>
+
+    <nav class="main-nav" id="main-nav">
+        <a href="#/" data-nav="index">Spis działów</a>
+        <a href="#/egzamin" data-nav="exam">Egzamin próbny</a>
+        <a href="#/statystyki" data-nav="stats">Statystyki i błędy<span id="nav-mistakes-badge"></span></a>
+        <a href="#/kopia" data-nav="backup">Kopia postępu</a>
+        <a href="#/o-aplikacji" data-nav="about">Zasady</a>
+    </nav>
+
+    <div class="sub-bar">
+        <div id="breadcrumb">Strona główna</div>
+    </div>
+
+    <main class="content" id="app-root">
+        <div class="flash">Ładowanie bazy pytań...</div>
+    </main>
+</div>
+
+<script src="data/bank.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+{% block title %}Rozdział {{ chapter.roman }}: {{ chapter.title }} — Testownik WdP{% endblock %}
+{% block breadcrumb %}<a href="{{ url_for('main.index') }}">Strona główna</a> &raquo; Rozdział {{ chapter.roman }}: {{ chapter.title }}{% endblock %}
+
+{% block content %}
+<h2>Rozdział {{ chapter.roman }}. {{ chapter.title }}</h2>
+
+<div class="panel">
+    <div class="panel-header">
+        <span>Rozpocznij naukę rozdziału</span>
+        <span>Pytań w dziale: {{ questions|length }}</span>
+    </div>
+    <div class="panel-body">
+        <p style="margin-top: 0;">
+            Opanowane w ostatnim podejściu: <strong>{{ mastered_count }} / {{ questions|length }}</strong>
+            &nbsp;|&nbsp;
+            Błędne do powtórki: <strong>{{ wrong_count }}</strong>
+            &nbsp;|&nbsp;
+            Łączna skuteczność:
+            <strong>{% if stats.accuracy is not none %}{{ stats.accuracy }}% ({{ stats.correct }}/{{ stats.attempts }}){% else %}brak podejść{% endif %}</strong>
+        </p>
+
+        <form action="{{ url_for('main.start_study') }}" method="post" style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
+            <input type="hidden" name="chapter_id" value="{{ chapter.id }}">
+            <label><input type="checkbox" name="shuffle_questions" value="1" checked> Losuj kolejność pytań</label>
+            <label><input type="checkbox" name="shuffle_options" value="1" checked> Losuj kolejność odpowiedzi (A–D)</label>
+            <button type="submit" class="btn btn-primary" {% if not questions %}disabled{% endif %}>Rozpocznij naukę &raquo;</button>
+        </form>
+
+        {% if wrong_count > 0 %}
+            <form action="{{ url_for('main.start_mistakes') }}" method="post" style="margin-top: 10px;">
+                <input type="hidden" name="chapter_id" value="{{ chapter.id }}">
+                <button type="submit" class="btn btn-danger btn-sm">Powtórz tylko błędne z tego rozdziału ({{ wrong_count }})</button>
+            </form>
+        {% endif %}
+    </div>
+</div>
+
+<h3>Wykaz pytań w rozdziale (tryb przeglądania)</h3>
+<p class="muted" style="margin-top: 0;">Odpowiedzi są domyślnie ukryte — kliknij „Pokaż klucz i wyjaśnienie”, aby podejrzeć rozwiązanie.</p>
+
+{% for q in questions %}
+<div class="panel">
+    <div class="panel-header">
+        <span>Pytanie {{ loop.index }} <span class="muted">({{ q.id }})</span></span>
+        <span>
+            {% if latest.get(q.id) == 1 %}
+                <span class="tag tag-ok">Opanowane (1 pkt)</span>
+            {% elif latest.get(q.id) == 0 %}
+                <span class="tag tag-bad">Do powtórki (0 pkt)</span>
+            {% else %}
+                <span class="tag">Nierozwiązywane</span>
+            {% endif %}
+        </span>
+    </div>
+    <div class="panel-body">
+        <p class="question-text" style="font-size: 13px;">{{ q.question }}</p>
+        <ul style="margin: 0 0 8px 18px; padding: 0;">
+            {% for opt in q.options %}
+                <li><strong>{{ opt.key }}.</strong> {{ opt.text }}</li>
+            {% endfor %}
+        </ul>
+        <details>
+            <summary style="cursor: pointer; color: #1b4d89; font-weight: bold; font-size: 11.5px;">Pokaż klucz i wyjaśnienie</summary>
+            <div class="explanation-box" style="margin-top: 8px; margin-bottom: 0;">
+                <div><strong>Poprawne odpowiedzi:</strong>
+                    {% if q.correct %}{{ q.correct | join(', ') }}{% else %}brak (0 poprawnych){% endif %}
+                </div>
+                {% if q.explanation %}
+                    <div style="margin-top: 4px;"><strong>Komentarz:</strong> {{ q.explanation }}</div>
+                {% endif %}
+            </div>
+        </details>
+    </div>
+</div>
+{% endfor %}
+
+<p><a href="{{ url_for('main.index') }}">&laquo; Powrót do spisu działów</a></p>
+{% endblock %}

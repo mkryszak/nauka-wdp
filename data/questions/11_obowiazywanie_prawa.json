@@ -1,0 +1,262 @@
+[
+  {
+    "id": "r11_001",
+    "chapter": 11,
+    "question": "W teorii prawa wyróżnia się trzy podstawowe koncepcje (aspekty) obowiązywania prawa:",
+    "options": [
+      {"key": "A", "text": "obowiązywanie formalne (tetyczne) — odnoszące się do należytego ustanowienia, ogłoszenia i nieuchylenia normy,"},
+      {"key": "B", "text": "obowiązywanie aksjologiczne — uzależniające moc wiążącą normy od jej zgodności z podstawowymi wartościami moralnymi,"},
+      {"key": "C", "text": "obowiązywanie behawioralne (realistyczne) — związane z faktycznym przestrzeganiem i stosowaniem normy w praktyce,"},
+      {"key": "D", "text": "obowiązywanie wyłącznie statystyczne — oparte jedynie na wynikach badań opinii publicznej."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "Podręcznik wyróżnia trzy ujęcia obowiązywania: tetyczne (formalne), aksjologiczne oraz behawioralne (realistyczne). W praktyce współczesnego państwa prawnego punktem wyjścia jest obowiązywanie formalne, uzupełniane jednak elementami aksjologicznymi i realistycznymi."
+  },
+  {
+    "id": "r11_002",
+    "chapter": 11,
+    "question": "W odniesieniu do zjawiska desuetudo (odwyknienia) prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "polega ono na utracie mocy obowiązującej normy prawnej wskutek jej długotrwałego niestosowania przez organy państwa i nieprzestrzegania przez adresatów, mimo braku formalnego uchylenia,"},
+      {"key": "B", "text": "oznacza formalne uchylenie ustawy przez parlament za pomocą klauzuli derogacyjnej,"},
+      {"key": "C", "text": "jest okresem spoczywania ustawy między jej ogłoszeniem a wejściem w życie,"},
+      {"key": "D", "text": "wiąże się ono z behawioralnym (realistycznym) ujęciem obowiązywania prawa."}
+    ],
+    "correct": ["A", "D"],
+    "explanation": "Desuetudo (odwyknienie) to faktyczna utrata mocy obowiązującej normy wskutek trwałego jej niestosowania i braku reakcji organów państwa. Okres między ogłoszeniem a wejściem w życie to vacatio legis."
+  },
+  {
+    "id": "r11_003",
+    "chapter": 11,
+    "question": "W odniesieniu do obowiązywania prawa w czasie (w polskim porządku prawnym):",
+    "options": [
+      {"key": "A", "text": "Vacatio legis to okres między ogłoszeniem aktu normatywnego a jego wejściem w życie, wynoszący zasadniczo 14 dni (chyba że akt określi termin dłuższy lub — wyjątkowo — krótszy)."},
+      {"key": "B", "text": "Zasada lex retro non agit oznacza zakaz działania prawa wstecz, szczególnie rygorystycznie przestrzegany w prawie karnym."},
+      {"key": "C", "text": "Zasadą jest, że akt normatywny obowiązuje od chwili wejścia w życie aż do jego uchylenia (derogacji) albo utraty mocy w inny przewidziany prawem sposób."},
+      {"key": "D", "text": "Ustawa wchodzi w życie zawsze z chwilą podpisania jej przez Prezydenta RP, przed ogłoszeniem w Dzienniku Ustaw."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "Warunkiem wejścia w życie ustaw, rozporządzeń i aktów prawa miejscowego jest ich ogłoszenie (art. 88 Konstytucji RP). Standardowe vacatio legis wynosi 14 dni od dnia ogłoszenia, a akt obowiązuje od wejścia w życie aż do uchylenia lub utraty mocy w inny przewidziany prawem sposób."
+  },
+  {
+    "id": "r11_004",
+    "chapter": 11,
+    "question": "W zakresie obowiązywania prawa w stosunku do osób oraz w przestrzeni:",
+    "options": [
+      {"key": "A", "text": "Podstawową zasadą obowiązywania prawa w przestrzeni jest zasada terytorialności."},
+      {"key": "B", "text": "Immunitet materialny (np. poselski) wyłącza co do zasady odpowiedzialność prawną za działalność wchodzącą w zakres sprawowania mandatu — trwale, także po wygaśnięciu mandatu."},
+      {"key": "C", "text": "Cudzoziemcy przebywający na terytorium RP co do zasady podlegają polskiemu prawu, z wyjątkami przewidzianymi przez prawo międzynarodowe (np. immunitet dyplomatyczny)."},
+      {"key": "D", "text": "Polskie prawo karne obowiązuje wyłącznie obywateli polskich i nigdy nie obejmuje cudzoziemców przebywających na terytorium RP."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "Zgodnie z zasadą terytorialności polskie prawo (w tym karne) obowiązuje wszystkich znajdujących się na terytorium RP, także cudzoziemców (z wyjątkami takimi jak immunitet dyplomatyczny). Immunitet materialny (art. 105 ust. 1 Konstytucji RP) trwale wyłącza co do zasady odpowiedzialność za działalność w ramach mandatu."
+  },
+  {
+    "id": "r11_005",
+    "chapter": 11,
+    "question": "W ujęciu formalnym (tetycznym) norma prawna obowiązuje, jeżeli spełnione są następujące warunki:",
+    "options": [
+      {"key": "A", "text": "została ustanowiona przez kompetentny organ władzy publicznej w przewidzianym prawem trybie,"},
+      {"key": "B", "text": "akt normatywny ją zawierający został należycie ogłoszony (promulgowany), gdy prawo tego wymaga,"},
+      {"key": "C", "text": "nie została uchylona (derogowana) ani nie utraciła mocy w inny przewidziany prawem sposób (np. na skutek orzeczenia Trybunału Konstytucyjnego),"},
+      {"key": "D", "text": "nie jest sprzeczna z normami hierarchicznie wyższymi (a w razie kolizji nie została wyłączona przez reguły kolizyjne)."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Wszystkie cztery elementy składają się na klasyczną koncepcję obowiązywania tetycznego (formalnego, systemowego), stanowiącą podstawowy punkt odniesienia w pozytywizmie prawniczym i praktyce państwa prawnego."
+  },
+  {
+    "id": "r11_006",
+    "chapter": 11,
+    "question": "W nawiązaniu do aksjologicznego ujęcia obowiązywania prawa oraz słynnej formuły Gustava Radbrucha prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "zwykła niesprawiedliwość lub niecelowość prawidłowo ustanowionej ustawy nie pozbawia jej jeszcze mocy obowiązującej, ponieważ przemawia za tym wartość pewności (bezpieczeństwa) prawa,"},
+      {"key": "B", "text": "dopiero gdy sprzeczność ustawy ze sprawiedliwością osiąga stopień rażący (nieznośny), ustawa taka stanowi „ustawowe bezprawie” i nie może rościć sobie prawa do obowiązywania (lex iniustissima non est lex),"},
+      {"key": "C", "text": "formuła Radbrucha znajduje odniesienie m.in. przy ocenie zbrodniczego prawodawstwa państw totalitarnych,"},
+      {"key": "D", "text": "według formuły Radbrucha każda ustawa, która nie podoba się części obywateli, automatycznie traci moc obowiązującą z chwilą jej ogłoszenia."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "Formuła Gustava Radbrucha (1946) godzi bezpieczeństwo prawne z wymogami sprawiedliwości: zwykła niesprawiedliwość ustawy nie odbiera jej mocy obowiązującej, ale rażąca, nieznośna niesprawiedliwość czyni z niej „ustawowe bezprawie” pozbawione waloru prawa."
+  },
+  {
+    "id": "r11_007",
+    "chapter": 11,
+    "question": "W odniesieniu do behawioralnego (realistycznego) ujęcia obowiązywania prawa prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "pomija ono całkowicie praktykę społeczną i skupia się wyłącznie na formalnej procedurze legislacyjnej,"},
+      {"key": "B", "text": "zakłada, że badanie obowiązywania normy wymaga empirycznej obserwacji praktyki — tego, czy norma jest faktycznie przestrzegana przez adresatów lub stosowana przez sądy i urzędy,"},
+      {"key": "C", "text": "wyklucza możliwość wystąpienia zjawiska desuetudo,"},
+      {"key": "D", "text": "pozostaje bliskie nurtom realizmu prawniczego i socjologicznej jurysprudencji, odróżniającym „prawo w księgach” od „prawa w działaniu”."}
+    ],
+    "correct": ["B", "D"],
+    "explanation": "Ujęcie behawioralne (realistyczne) kładzie nacisk na empiryczne funkcjonowanie prawa (law in action). Konsekwencją długotrwałego braku takiego funkcjonowania jest desuetudo."
+  },
+  {
+    "id": "r11_008",
+    "chapter": 11,
+    "question": "Zgodnie z art. 88 Konstytucji RP oraz polskim prawem dotyczącym ogłaszania aktów normatywnych:",
+    "options": [
+      {"key": "A", "text": "warunkiem wejścia w życie ustaw, rozporządzeń oraz aktów prawa miejscowego jest ich ogłoszenie,"},
+      {"key": "B", "text": "ogłoszenie ustawy w Dzienniku Ustaw ma charakter wyłącznie informacyjny, gdyż ustawa obowiązuje już od chwili uchwalenia jej przez Sejm,"},
+      {"key": "C", "text": "zasady i tryb ogłaszania aktów normatywnych określa ustawa,"},
+      {"key": "D", "text": "rozporządzenia ministrów są zwolnione z konstytucyjnego obowiązku ogłoszenia."}
+    ],
+    "correct": ["A", "C"],
+    "explanation": "Art. 88 ust. 1 i 2 Konstytucji RP czyni ogłoszenie koniecznym warunkiem wejścia w życie ustaw, rozporządzeń oraz aktów prawa miejscowego, a szczegółowe zasady określa ustawa o ogłaszaniu aktów normatywnych."
+  },
+  {
+    "id": "r11_009",
+    "chapter": 11,
+    "question": "W odniesieniu do instytucji vacatio legis w polskim porządku prawnym prawdziwe są twierdzenia, że:",
+    "options": [
+      {"key": "A", "text": "jej zasadniczym celem jest umożliwienie adresatom i organom stosującym prawo zapoznania się z nowymi przepisami oraz przygotowania do ich stosowania,"},
+      {"key": "B", "text": "w przypadku ustaw obszernych lub głęboko zmieniających sytuację prawną obywateli okres vacatio legis powinien być dłuższy niż standardowe 14 dni,"},
+      {"key": "C", "text": "polskie prawo zabrania ustanawiania vacatio legis dłuższego niż 30 dni,"},
+      {"key": "D", "text": "wejście w życie aktu z dniem ogłoszenia (bez vacatio legis) jest dopuszczalne tylko wyjątkowo — gdy wymaga tego ważny interes państwa, a zasady demokratycznego państwa prawnego nie stoją temu na przeszkodzie."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "Standardowe vacatio legis wynosi 14 dni, ale przy dużych reformach (np. kodeksach) bywa ustalane na wiele miesięcy. Natychmiastowe wejście w życie z dniem ogłoszenia jest wyjątkiem podlegającym ścisłym przesłankom ustawowym i konstytucyjnym."
+  },
+  {
+    "id": "r11_010",
+    "chapter": 11,
+    "question": "Zjawisko retrospektywności (bezpośredniego działania nowego prawa), odróżniane w teorii prawa od właściwej retroaktywności, polega na tym, że:",
+    "options": [
+      {"key": "A", "text": "nowe prawo ma zastosowanie na przyszłość — od dnia swojego wejścia w życie — do trwających nadal stosunków i sytuacji prawnych, które powstały pod rządami dawnego prawa,"},
+      {"key": "B", "text": "nowe prawo zmienia z mocą wsteczną kwalifikację prawną zdarzeń i skutków całkowicie zakończonych przed jego ogłoszeniem,"},
+      {"key": "C", "text": "dawna ustawa obowiązuje bezterminowo nawet po jej wyraźnym uchyleniu przez Sejm,"},
+      {"key": "D", "text": "ustawa wchodzi w życie przed jej podpisaniem przez Prezydenta RP."}
+    ],
+    "correct": ["A"],
+    "explanation": "Retroaktywność (działanie wstecz) dotyczy zdarzeń i skutków zamkniętych przed wejściem nowej ustawy w życie. Retrospektywność (bezpośrednie działanie nowego prawa) polega na objęciu nowym prawem — ale dopiero na przyszłość — stosunków ciągłych istniejących już w momencie zmiany prawa."
+  },
+  {
+    "id": "r11_011",
+    "chapter": 11,
+    "question": "W zakresie wyjątków od zasady nieretroaktywności (lex retro non agit) w polskim prawie prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "w prawie karnym należy stosować ustawę nową do czynu popełnionego wcześniej, jeżeli jest ona względniejsza (korzystniejsza) dla sprawcy (lex mitior),"},
+      {"key": "B", "text": "w prawie karnym dopuszcza się wsteczne zaostrzanie kar za czyny popełnione przed wejściem ustawy w życie, ilekroć uzna to za celowe parlament,"},
+      {"key": "C", "text": "zasada lex retro non agit zakazuje uchwalania jakichkolwiek nowelizacji zmieniających prawo na przyszłość,"},
+      {"key": "D", "text": "poza prawem karnym wyjątkowe nadanie przepisom mocy wstecznej może być dopuszczalne m.in. wtedy, gdy nie pogarsza sytuacji prawnej obywateli (np. przyznaje im dodatkowe uprawnienia) i nie narusza zasad demokratycznego państwa prawnego."}
+    ],
+    "correct": ["A", "D"],
+    "explanation": "W prawie karnym zakaz działania prawa wstecz na niekorzyść sprawcy ma charakter bezwzględny (nulla poena sine lege praevia), natomiast ustawa względniejsza działa wstecz (art. 4 § 1 k.k.). W innych gałęziach retroaktywność jest dopuszczalna tylko wyjątkowo (zwłaszcza na korzyść adresatów)."
+  },
+  {
+    "id": "r11_012",
+    "chapter": 11,
+    "question": "Do sposobów utraty mocy obowiązującej aktu normatywnego lub pojedynczej normy prawnej należą:",
+    "options": [
+      {"key": "A", "text": "derogacja wyraźna — zamieszczenie w nowym akcie klauzuli uchylającej wskazującej akty lub przepisy tracące moc,"},
+      {"key": "B", "text": "derogacja dorozumiana (milcząca) — wynikająca z wejścia w życie późniejszej normy tej samej lub wyższej rangi niezgodnej z dotychczasową,"},
+      {"key": "C", "text": "upływ czasu z góry określonego w samym akcie normatywnym (w tzw. ustawach epizodycznych lub czasowych),"},
+      {"key": "D", "text": "orzeczenie Trybunału Konstytucyjnego stwierdzające niezgodność aktu (lub jego przepisów) z aktem wyższego rzędu."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Wszystkie cztery drogi (derogacja wyraźna, dorozumiana, upływ czasu w akcie epizodycznym oraz wyrok TK) stanowią podstawowe prawne mechanizmy utraty mocy obowiązującej, uzupełniane w teorii m.in. przez desuetudo i rewolucyjną zmianę ustroju."
+  },
+  {
+    "id": "r11_013",
+    "chapter": 11,
+    "question": "W odniesieniu do utraty mocy obowiązującej aktów normatywnych prawdziwe są twierdzenia, że:",
+    "options": [
+      {"key": "A", "text": "Trybunał Konstytucyjny w Polsce nie może nigdy odroczyć terminu utraty mocy obowiązującej niekonstytucyjnej ustawy,"},
+      {"key": "B", "text": "uchylenie przepisu ustawy zawierającego upoważnienie do wydania rozporządzenia powoduje co do zasady utratę mocy obowiązującej tego rozporządzenia (chyba że prawodawca czasowo utrzyma je w mocy),"},
+      {"key": "C", "text": "gwałtowna zmiana ustroju (rewolucja) prowadzi z reguły do utraty mocy obowiązującej dawnych norm konstytucyjnych i ustrojowych, choć część dawnego prawa (np. kodeksów) bywa nadal stosowana,"},
+      {"key": "D", "text": "ustawa czasowa (epizodyczna) nie wygasa z upływem określonego w niej terminu, lecz wymaga dodatkowego głosowania w Sejmie nad jej uchyleniem."}
+    ],
+    "correct": ["B", "C"],
+    "explanation": "Rozporządzenie jest aktem wykonawczym zależnym od podstawy ustawowej, więc uchylenie upoważnienia co do zasady kończy jego obowiązywanie. Zgodnie z art. 190 ust. 3 Konstytucji RP TK może odroczyć utratę mocy obowiązującej aktu (do 18 mies. dla ustawy, do 12 mies. dla innego aktu)."
+  },
+  {
+    "id": "r11_014",
+    "chapter": 11,
+    "question": "Zjawisko ultraktywności (dalszego działania dawnego prawa) w prawie intertemporalnym polega na tym, że:",
+    "options": [
+      {"key": "A", "text": "nowa ustawa zaczyna obowiązywać przed jej ogłoszeniem w Dzienniku Ustaw RP,"},
+      {"key": "B", "text": "uchylona dawna ustawa nadal znajduje zastosowanie do określonych stosunków prawnych lub zdarzeń powstałych pod jej rządami (np. na podstawie przepisów przejściowych albo gdy dawna ustawa karna jest względniejsza dla sprawcy),"},
+      {"key": "C", "text": "akt prawa miejscowego rozciąga automatycznie swoją moc na terytorium całego kraju,"},
+      {"key": "D", "text": "ustawa nigdy nie może zostać znowelizowana ani uchylona przez Sejm kolejnych kadencji."}
+    ],
+    "correct": ["B"],
+    "explanation": "Ultraktywność („przeżywanie” dawnej ustawy) oznacza dalsze stosowanie przepisów uchylonego aktu do spraw i stosunków powstałych przed zmianą prawa — klasycznymi przykładami są przepisy przejściowe w prawie cywilnym oraz stosowanie dawnej ustawy karnej względniejszej dla sprawcy (art. 4 § 1 k.k.)."
+  },
+  {
+    "id": "r11_015",
+    "chapter": 11,
+    "question": "W zakresie obowiązywania prawa w przestrzeni prawdziwe są następujące stwierdzenia:",
+    "options": [
+      {"key": "A", "text": "Zasada terytorialności oznacza, że prawo danego państwa obowiązuje na jego obszarze lądowym, morskich wodach wewnętrznych, morzu terytorialnym oraz w przestrzeni powietrznej nad tym obszarem."},
+      {"key": "B", "text": "Akty prawa miejscowego uchwalane przez radę gminy obowiązują na całym terytorium Rzeczypospolitej Polskiej."},
+      {"key": "C", "text": "Rozszerzeniem jurysdykcji terytorialnej jest stosowanie prawa państwa bandery (przynależności państwowej) na pokładach statków morskich i powietrznych."},
+      {"key": "D", "text": "Istotnym ograniczeniem jurysdykcji państwa pobytu są przywileje i immunitety dyplomatyczne oraz nietykalność pomieszczeń misji dyplomatycznych."}
+    ],
+    "correct": ["A", "C", "D"],
+    "explanation": "Zasada terytorialności obejmuje ląd, wody wewnętrzne, morze terytorialne i przestrzeń powietrzną oraz doznaje modyfikacji w odniesieniu do statków/samolotów i placówek dyplomatycznych. Akty prawa miejscowego obowiązują wyłącznie na obszarze działania organu, który je ustanowił."
+  },
+  {
+    "id": "r11_016",
+    "chapter": 11,
+    "question": "W polskim prawie karnym zakres przestrzenny i podmiotowy obowiązywania ustawy karnej wyznaczają następujące zasady:",
+    "options": [
+      {"key": "A", "text": "zasadę terytorialności (podstawową) — stosowanie polskiej ustawy karnej do każdego sprawcy przestępstwa popełnionego na terytorium RP,"},
+      {"key": "B", "text": "zasadę obywatelstwa (personalną) — stosowanie polskiej ustawy karnej do obywatela polskiego, który popełnił przestępstwo za granicą (zasadniczo przy warunku podwójnej karalności),"},
+      {"key": "C", "text": "zasadę ochronną (przedmiotową) — obejmującą określone przestępstwa popełnione przez cudzoziemca za granicą przeciwko interesom RP lub obywatela polskiego,"},
+      {"key": "D", "text": "zasadę uniwersalną (represji wszechświatowej) — pozwalającą ścigać najcięższe przestępstwa wskazane w umowach międzynarodowych (np. ludobójstwo, zbrodnie wojenne) niezależnie od obywatelstwa sprawcy i miejsca czynu."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Wszystkie cztery zasady (art. 5 oraz art. 109–113 Kodeksu karnego) tworzą spójny system określający przestrzenny i podmiotowy zakres obowiązywania polskiego prawa karnego."
+  },
+  {
+    "id": "r11_017",
+    "chapter": 11,
+    "question": "W odniesieniu do przestrzennego obowiązywania aktów prawa miejscowego w Polsce (art. 87 ust. 2 Konstytucji RP) prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "mają charakter wyłącznie prawa wewnętrznego i nie mogą nakładać obowiązków na obywateli,"},
+      {"key": "B", "text": "są źródłami prawa powszechnie obowiązującego, lecz wyłącznie na obszarze działania organów, które je ustanowiły,"},
+      {"key": "C", "text": "obowiązują na całym terytorium kraju po ogłoszeniu ich w Dzienniku Ustaw RP,"},
+      {"key": "D", "text": "wchodzą w życie bez konieczności ogłoszenia w wojewódzkim dzienniku urzędowym."}
+    ],
+    "correct": ["B"],
+    "explanation": "Akty prawa miejscowego (np. uchwały organów samorządu terytorialnego, akty wojewody) są prawem powszechnie obowiązującym na terytorium objętym właściwością danego organu i wymagają ogłoszenia w wojewódzkim dzienniku urzędowym."
+  },
+  {
+    "id": "r11_018",
+    "chapter": 11,
+    "question": "W zakresie obowiązywania prawa co do osób prawdziwe są twierdzenia, że:",
+    "options": [
+      {"key": "A", "text": "współczesne prawo demokratyczne opiera się na zasadzie powszechności i równości wobec prawa (art. 32 Konstytucji RP), odrzucającej dawne przywileje stanowe,"},
+      {"key": "B", "text": "zasada równości wobec prawa dopuszcza uzasadnione, niedyskryminacyjne różnicowanie adresatów ze względu na istotne cechy (np. wiek, pełnienie funkcji publicznej, status żołnierza),"},
+      {"key": "C", "text": "zasada powszechności prawa oznacza, że wszystkie ustawy muszą nakładać absolutnie identyczne prawa i obowiązki na dzieci, dorosłych, lekarzy i urzędników,"},
+      {"key": "D", "text": "zasada równości wobec prawa wyklucza istnienie jakichkolwiek immunitetów parlamentarnych, sędziowskich czy dyplomatycznych."}
+    ],
+    "correct": ["A", "B"],
+    "explanation": "Równość wobec prawa oznacza równe traktowanie podmiotów znajdujących się w podobnej sytuacji (posiadających wspólną cechę istotną). Nie wyklucza to ani zróżnicowania statusów (np. nieletnich), ani konstytucyjnie uzasadnionych immunitetów."
+  },
+  {
+    "id": "r11_019",
+    "chapter": 11,
+    "question": "Porównując immunitet materialny, immunitet formalny oraz nietykalność osobistą (np. posła lub senatora), należy stwierdzić, że:",
+    "options": [
+      {"key": "A", "text": "immunitet materialny chroni posła przed odpowiedzialnością karną za każde przestępstwo pospolite popełnione w czasie trwania kadencji,"},
+      {"key": "B", "text": "immunitet formalny trwale wyłącza odpowiedzialność prawną za popełnione przestępstwo także po zakończeniu sprawowania funkcji,"},
+      {"key": "C", "text": "immunitet formalny uzależnia pociągnięcie danej osoby do odpowiedzialności karnej od uprzedniej zgody właściwego organu (np. Sejmu, Senatu lub sądu dyscyplinarnego),"},
+      {"key": "D", "text": "nietykalność osobista wyłącza zatrzymanie lub aresztowanie bez zgody właściwego organu, z wyjątkiem ujęcia na gorącym uczynku przestępstwa i gdy zatrzymanie jest niezbędne do zapewnienia prawidłowego toku postępowania."}
+    ],
+    "correct": ["C", "D"],
+    "explanation": "Immunitet materialny obejmuje wyłącznie działalność wchodzącą w zakres sprawowania mandatu i trwa po jego wygaśnięciu. Immunitet formalny chroni przed ściganiem w trakcie kadencji bez zgody właściwego organu (przeszkoda procesowa, nie trwałe wyłączenie odpowiedzialności)."
+  },
+  {
+    "id": "r11_020",
+    "chapter": 11,
+    "question": "W odniesieniu do immunitetów dyplomatycznego i konsularnego w prawie międzynarodowym prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "immunitet dyplomatyczny zwalnia dyplomatę z odpowiedzialności prawnej również przed sądami jego własnego państwa wysyłającego,"},
+      {"key": "B", "text": "immunitet konsularny ma zawsze szerszy zakres niż immunitet dyplomatyczny,"},
+      {"key": "C", "text": "immunitet dyplomatyczny ma charakter szerszy (wyłącza m.in. jurysdykcję karną państwa przyjmującego także w sprawach prywatnych), podczas gdy immunitet konsularny ogranicza się zasadniczo do czynności służbowych,"},
+      {"key": "D", "text": "państwo wysyłające w żadnym wypadku nie może zrzec się immunitetu przysługującego swojemu przedstawicielowi dyplomatycznemu."}
+    ],
+    "correct": ["C"],
+    "explanation": "Immunitet dyplomatyczny (Konwencja wiedeńska o stosunkach dyplomatycznych z 1961 r.) jest szerszy od funkcjonalnego immunitetu konsularnego (Konwencja z 1963 r.). Dyplomata podlega jednak jurysdykcji państwa wysyłającego, a państwo to może się zrzec jego immunitetu."
+  }
+]

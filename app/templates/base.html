@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Testownik WdP — WPiA UW{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="page-wrapper">
+    <header class="site-header">
+        <div class="header-brand">
+            <h1><a href="{{ url_for('main.index') }}">Wstęp do prawoznawstwa</a></h1>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <a href="{{ url_for('main.index') }}" class="{% if request.endpoint == 'main.index' %}active{% endif %}">Spis działów</a>
+        <a href="{{ url_for('main.exam_config') }}" class="{% if request.endpoint == 'main.exam_config' %}active{% endif %}">Egzamin próbny</a>
+        <a href="{{ url_for('main.stats') }}" class="{% if request.endpoint == 'main.stats' %}active{% endif %}">
+            Statystyki i błędy
+            {% if nav_mistakes_count > 0 %}
+                <span class="nav-badge">{{ nav_mistakes_count }}</span>
+            {% endif %}
+        </a>
+        <a href="{{ url_for('main.account_code') }}" class="{% if request.endpoint == 'main.account_code' %}active{% endif %}">Kod postępu</a>
+        <a href="{{ url_for('main.about') }}" class="{% if request.endpoint == 'main.about' %}active{% endif %}">Zasady i baza pytań</a>
+    </nav>
+
+    <div class="sub-bar">
+        <div>{% block breadcrumb %}Strona główna{% endblock %}</div>
+    </div>
+
+    <main class="content">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, msg in messages %}
+                    <div class="flash flash-{{ category }}">{{ msg }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        {% block content %}{% endblock %}
+    </main>
+</div>
+</body>
+</html>

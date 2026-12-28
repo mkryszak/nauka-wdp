@@ -1,0 +1,262 @@
+[
+  {
+    "id": "r04_001",
+    "chapter": 4,
+    "question": "Które z poniższych różnic trafnie odróżniają normy prawne od norm moralnych?",
+    "options": [
+      {"key": "A", "text": "Normy prawne regulują przede wszystkim zachowania zewnętrzne, podczas gdy moralność ocenia także intencje i pobudki."},
+      {"key": "B", "text": "Sankcje za naruszenie prawa są zinstytucjonalizowane i sformalizowane, a sankcje moralne mają charakter rozproszony lub wewnętrzny."},
+      {"key": "C", "text": "Normy prawne są zawsze i bez wyjątku treściowo sprzeczne z normami moralnymi."},
+      {"key": "D", "text": "Normy prawne mają przede wszystkim uzasadnienie tetyczne (autorytet prawodawcy), a moralne — aksjologiczne."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "Prawo i moralność często pokrywają się treściowo (np. zakaz zabójstwa, kradzieży), ale różnią się m.in. zakresem regulacji (zewnętrzność vs intencje), rodzajem sankcji oraz podstawowym sposobem uzasadnienia (tetyczne vs aksjologiczne)."
+  },
+  {
+    "id": "r04_002",
+    "chapter": 4,
+    "question": "Aby zwyczaj stał się normą prawa zwyczajowego, konieczne jest spełnienie przesłanek obejmujących:",
+    "options": [
+      {"key": "A", "text": "długotrwałą i jednolitą praktykę określonego postępowania (longa consuetudo),"},
+      {"key": "B", "text": "powszechne przekonanie, że dane postępowanie jest prawnie wiążące (opinio iuris sive necessitatis),"},
+      {"key": "C", "text": "ogłoszenie treści zwyczaju w Dzienniku Ustaw w formie ustawy zwykłej,"},
+      {"key": "D", "text": "uznanie (sankcjonowanie) danej reguły przez organy państwa (np. w orzecznictwie)."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "Prawo zwyczajowe jest prawem niepisanym; nie wymaga ogłoszenia w formie ustawy (wtedy byłoby prawem stanowionym). Wymaga natomiast trwałej praktyki (ususu), opinio iuris oraz sankcjonowania przez państwo."
+  },
+  {
+    "id": "r04_003",
+    "chapter": 4,
+    "question": "Formuła Georga Jellinka, że „prawo jest minimum moralności”, oznacza m.in., że:",
+    "options": [
+      {"key": "A", "text": "Prawo powinno chronić podstawowe wartości moralne niezbędne dla trwania i funkcjonowania społeczeństwa."},
+      {"key": "B", "text": "Każdy nakaz moralny powinien zostać bezwzględnie opatrzony sankcją karną."},
+      {"key": "C", "text": "Prawo nie musi (i często nie powinno) egzekwować przymusem wszystkich najsurowszych ideałów moralnych."},
+      {"key": "D", "text": "Prawo powinno całkowicie zastąpić sumienie i regulować każdą sferę życia prywatnego obywateli."}
+    ],
+    "correct": ["A", "C"],
+    "explanation": "Teza o prawie jako „minimum moralności” wskazuje, że prawo chroni fundamentalne wartości moralne niezbędne do funkcjonowania społeczeństwa, nie powinno jednak zastępować sumienia ani egzekwować przymusem państwowym pełnej doskonałości etycznej."
+  },
+  {
+    "id": "r04_004",
+    "chapter": 4,
+    "question": "Klauzule generalne odsyłające do norm pozaprawnych (np. „zasady współżycia społecznego”, „dobre obyczaje”):",
+    "options": [
+      {"key": "A", "text": "stanowią formę powiązania systemu prawa z ocenami i normami moralnymi lub obyczajowymi,"},
+      {"key": "B", "text": "uelastyczniają proces stosowania prawa przez organy rozstrzygające indywidualne sprawy,"},
+      {"key": "C", "text": "powodują, że wszystkie normy moralne stają się automatycznie normami prawa karnego,"},
+      {"key": "D", "text": "zwiększają zakres luzu decyzyjnego organu stosującego prawo."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "Klauzule generalne są zwrotami niedookreślonymi odsyłającymi do pozaprawnych ocen i norm. Uelastyczniają stosowanie prawa i poszerzają luz decyzyjny sądu, ale nie włączają automatycznie wszystkich norm moralnych do prawa karnego."
+  },
+  {
+    "id": "r04_005",
+    "chapter": 4,
+    "question": "W złożonym społeczeństwie zachowania ludzi regulowane są obok prawa przez różne pozaprawne systemy normatywne, do których zalicza się:",
+    "options": [
+      {"key": "A", "text": "normy moralne (etyczne),"},
+      {"key": "B", "text": "normy obyczajowe (zwyczaje społeczne, etykietę, tradycję),"},
+      {"key": "C", "text": "normy religijne (wyznaniowe),"},
+      {"key": "D", "text": "normy organizacji społecznych oraz korporacji zawodowych (w tym kodeksy etyki zawodowej)."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Prawo działa w otoczeniu pluralizmu normatywnego — równolegle z nim funkcjonują moralność, obyczaje, religia oraz wewnętrzne regulacje organizacji społecznych i samorządów zawodowych."
+  },
+  {
+    "id": "r04_006",
+    "chapter": 4,
+    "question": "W odniesieniu do uzasadnienia tetycznego i uzasadnienia aksjologicznego norm postępowania prawdziwe jest, że:",
+    "options": [
+      {"key": "A", "text": "Uzasadnienie tetyczne polega na powołaniu się na fakt ustanowienia normy przez kompetentny autorytet (np. ustawodawcę lub organ organizacji)."},
+      {"key": "B", "text": "Uzasadnienie aksjologiczne polega wyłącznie na wskazaniu numeru Dziennika Ustaw, w którym opublikowano przepis."},
+      {"key": "C", "text": "Norma prawna nigdy nie może mieć jednocześnie uzasadnienia tetycznego i aksjologicznego."},
+      {"key": "D", "text": "Uzasadnienie aksjologiczne odwołuje się do pozytywnej oceny treści normy jako słusznej, dobrej lub sprawiedliwej; wiele norm prawnych posiada zarówno uzasadnienie tetyczne, jak i aksjologiczne."}
+    ],
+    "correct": ["A", "D"],
+    "explanation": "Uzasadnienie tetyczne wskazuje na akt ustanowienia przez podmiot wyposażony w autorytet, a aksjologiczne — na słuszność samej treści normy. Normy prawne (np. zakaz zabójstwa) często mają oba uzasadnienia, choć o ich obowiązywaniu prawnym przesądza przede wszystkim uzasadnienie tetyczne."
+  },
+  {
+    "id": "r04_007",
+    "chapter": 4,
+    "question": "Które z poniższych stwierdzeń prawidłowo opisuje sposób powstawania norm moralnych w zestawieniu z normami prawa stanowionego?",
+    "options": [
+      {"key": "A", "text": "Normy moralne wchodzą w życie po upływie czternastodniowego vacatio legis od ogłoszenia w dzienniku urzędowym."},
+      {"key": "B", "text": "Normy moralne kształtują się co do zasady w sposób spontaniczny, ewolucyjny i niesformalizowany (w kulturze, tradycji i refleksji etycznej), bez jednej sformalizowanej procedury stanowienia."},
+      {"key": "C", "text": "Normy moralne mogą być dowolnie uchylane zwykłą większością głosów przez parlament z dnia na dzień."},
+      {"key": "D", "text": "Każda norma moralna ma postać pisemnego przepisu z wyraźnie określoną sankcją karną."}
+    ],
+    "correct": ["B"],
+    "explanation": "W przeciwieństwie do prawa stanowionego (powstającego w sformalizowanej procedurze legislacyjnej z określoną datą wejścia w życie), normy moralne powstają i zmieniają się stopniowo, spontanicznie i nieformalnie w życiu społecznym."
+  },
+  {
+    "id": "r04_008",
+    "chapter": 4,
+    "question": "W świetle kryterium struktury (charakteru imperatywno-atrybutywnego vs imperatywnego) odróżniającego prawo od moralności:",
+    "options": [
+      {"key": "A", "text": "Normy moralne przyznają zawsze drugiej osobie roszczenie egzekwowalne przed sądem państwowym."},
+      {"key": "B", "text": "Normy prawne mają co do zasady charakter dwustronny (imperatywno-atrybutywny): obowiązkowi jednego podmiotu towarzyszy uprawnienie (roszczenie) innego podmiotu."},
+      {"key": "C", "text": "Normy moralne mają co do zasady charakter jednostronny (wyłącznie imperatywny): nakładają obowiązek bez prawnie egzekwowalnego roszczenia drugiej strony."},
+      {"key": "D", "text": "Normy prawne nakładają wyłącznie jednostronne obowiązki wobec własnego sumienia."}
+    ],
+    "correct": ["B", "C"],
+    "explanation": "To kryterium, rozwinięte m.in. przez L. Petrażyckiego, wskazuje, że normy prawne łączą obowiązek z roszczeniem (charakter imperatywno-atrybutywny, dwustronny), podczas gdy normy moralne (np. obowiązek dobroczynności) mają charakter jednostronnie imperatywny."
+  },
+  {
+    "id": "r04_009",
+    "chapter": 4,
+    "question": "Wśród relacji treściowych (związków przedmiotowych) między prawem a moralnością wyróżnia się:",
+    "options": [
+      {"key": "A", "text": "zbieżność treściową — gdy prawo i moralność podobnie oceniają i regulują dane zachowanie (np. zakaz zabójstwa, kradzieży, obowiązek dotrzymywania umów),"},
+      {"key": "B", "text": "wyłączną identyczność — ponieważ zakresy regulacji prawa i moralności całkowicie się pokrywają,"},
+      {"key": "C", "text": "rozbieżność (konflikt) — gdy prawo nakazuje czyn potępiany moralnie albo dozwala na zachowanie moralnie naganne (np. przedawnienie roszczenia dłużnika),"},
+      {"key": "D", "text": "neutralność (indyferentność) — gdy normy prawne regulują kwestie techniczne lub porządkowe obojętne moralnie (np. ruch prawostronny, terminy procesowe)."}
+    ],
+    "correct": ["A", "C", "D"],
+    "explanation": "Zakresy prawa i moralności krzyżują się, a nie pokrywają całkowicie. Relacje treściowe obejmują sferę zbieżności, sferę rozbieżności (konfliktu) oraz sfery wzajemnej neutralności (normy prawne moralnie obojętne oraz normy moralne nieregulowane przez prawo)."
+  },
+  {
+    "id": "r04_010",
+    "chapter": 4,
+    "question": "Relacje funkcjonalne (wzajemne oddziaływanie w praktyce społecznej) między prawem a moralnością polegają m.in. na tym, że:",
+    "options": [
+      {"key": "A", "text": "Zgodność norm prawnych z akceptowaną w społeczeństwie moralnością znacząco zwiększa skuteczność prawa i ogranicza potrzebę użycia przymusu państwowego."},
+      {"key": "B", "text": "Prawo może zwrotnie oddziaływać na moralność, utrwalając określone standardy etyczne lub kształtując nowe postawy społeczne (funkcja wychowawcza)."},
+      {"key": "C", "text": "Akceptacja moralna normy prawnej zawsze obniża poziom jej przestrzegania przez obywateli."},
+      {"key": "D", "text": "Prawo i moralność działają w całkowicie odizolowanych sferach i nigdy wzajemnie na siebie nie wpływają."}
+    ],
+    "correct": ["A", "B"],
+    "explanation": "Relacje funkcjonalne dotyczą wzajemnego wpływu prawa i moralności na skuteczność i przemiany obu systemów: poparcie moralne wzmacnia autorytet i efektywność prawa, a prawo potrafi wspierać lub przekształcać świadomość moralną (np. zakaz dyskryminacji, ochrona praw dziecka)."
+  },
+  {
+    "id": "r04_011",
+    "chapter": 4,
+    "question": "W słynnej debacie na temat legalnego moralizmu (egzekwowania moralności przez prawo karne) między H.L.A. Hartem a Patrickiem Devlinem:",
+    "options": [
+      {"key": "A", "text": "H.L.A. Hart domagał się kryminalizacji wszelkich prywatnych zachowań uznawanych przez większość za niemoralne, nawet jeśli nikomu nie szkodzą."},
+      {"key": "B", "text": "Patrick Devlin twierdził, że prawo karne nie może mieć żadnego związku z wartościami moralnymi i powinno zostać całkowicie zniesione."},
+      {"key": "C", "text": "Patrick Devlin bronił prawa państwa do ochrony wspólnej moralności za pomocą prawa karnego w imię spójności społecznej, natomiast H.L.A. Hart (nawiązując do zasady krzywdy J.S. Milla) sprzeciwiał się karaniu prywatnych zachowań niewyrządzających krzywdy innym."},
+      {"key": "D", "text": "Obaj autorzy byli w pełni zgodni i wspólnie opracowali projekt kodeksu karnego opartego wyłącznie na prawie kanonicznym."}
+    ],
+    "correct": ["C"],
+    "explanation": "Debata Hart–Devlin (zainicjowana po raporcie komisji Wolfendena w 1957 r.) dotyczyła granic ingerencji prawa karnego w sferę moralności: Devlin reprezentował legalny moralizm (obrona moralności publicznej jako spoiwa społeczeństwa), a Hart — stanowisko liberalne oparte na zasadzie krzywdy (harm principle) J.S. Milla."
+  },
+  {
+    "id": "r04_012",
+    "chapter": 4,
+    "question": "W charakterystyce norm obyczajowych (zwyczajów społecznych, reguł grzeczności i etykiety) prawdziwe jest, że:",
+    "options": [
+      {"key": "A", "text": "Powstają spontanicznie w drodze tradycji i powtarzalnych zachowań w danej społeczności lub środowisku."},
+      {"key": "B", "text": "Ich naruszenie wiąże się z mocy samego obyczaju z karą pozbawienia wolności wymierzaną przez sąd powszechny."},
+      {"key": "C", "text": "Zabezpieczone są sankcjami rozproszonymi i niesformalizowanymi, takimi jak dezaprobata, ośmieszenie czy wykluczenie towarzyskie."},
+      {"key": "D", "text": "Są identyczne na całym świecie i nigdy nie ulegają zmianom w toku historii."}
+    ],
+    "correct": ["A", "C"],
+    "explanation": "Normy obyczajowe (np. zasady grzeczności, stroju, tradycji lokalnych) są zróżnicowane kulturowo i zmienne historycznie; powstają spontanicznie, a za ich naruszenie grożą niesformalizowane sankcje społeczne, nie zaś sankcje państwowe."
+  },
+  {
+    "id": "r04_013",
+    "chapter": 4,
+    "question": "W odniesieniu do roli zwyczaju i prawa zwyczajowego we współczesnych porządkach prawnych prawdziwe jest, że:",
+    "options": [
+      {"key": "A", "text": "Prawo zwyczajowe nadal odgrywa istotną rolę jako jedno z podstawowych źródeł prawa w prawie międzynarodowym publicznym."},
+      {"key": "B", "text": "W polskim prawie cywilnym przepisy niekiedy odsyłają do ustalonych zwyczajów (np. przy określaniu skutków czynności prawnej lub sposobu wykonania zobowiązania)."},
+      {"key": "C", "text": "Współczesne prawo polskie nadaje zwyczajom społecznym bezwzględne pierwszeństwo przed Konstytucją RP i bezwzględnie obowiązującymi przepisami ustaw (ius cogens)."},
+      {"key": "D", "text": "W praktyce ustrojowej państw występują zwyczaje konstytucyjne, uzupełniające lub konkretyzujące sposób wykonywania kompetencji przez organy władzy publicznej w ramach obowiązującego prawa."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "Choć w prawie wewnętrznym państw kultury civil law prawo zwyczajowe ma znaczenie ograniczone, pozostaje ono jednym z głównych źródeł prawa międzynarodowego publicznego. W polskim prawie cywilnym ustawodawca odsyła do ustalonych zwyczajów (m.in. art. 56, 65 i 354 KC), a w życiu ustrojowym funkcjonują zwyczaje konstytucyjne — nie mogą one jednak uchylać Konstytucji ani przepisów bezwzględnie wiążących (ius cogens)."
+  },
+  {
+    "id": "r04_014",
+    "chapter": 4,
+    "question": "W odniesieniu do norm religijnych oraz ich relacji z prawem państwowym prawdziwe są stwierdzenia, że:",
+    "options": [
+      {"key": "A", "text": "Normy religijne czerpią swoje uzasadnienie z autorytetu Boga, objawienia, tradycji religijnej lub instytucji wyznaniowej."},
+      {"key": "B", "text": "Ich naruszenie wiąże się przede wszystkim z sankcjami transcendentnymi (duchowymi) lub wewnętrznymi sankcjami wspólnoty religijnej (np. ekskomuniką)."},
+      {"key": "C", "text": "W demokratycznym państwie świeckim (neutralnym światopoglądowo) wszystkie normy religijne obowiązują bezpośrednio jako ustawy państwowe wobec każdego obywatela."},
+      {"key": "D", "text": "Państwo i wspólnoty wyznaniowe mogą regulować swoje wzajemne relacje w drodze ustaw lub umów (np. konkordatu), a wiele norm prawnych i religijnych jest treściowo zbieżnych."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "Normy religijne opierają się na autorytecie sakralnym lub wyznaniowym i własnych sankcjach (duchowych, kościelnych). W państwach świeckich są oddzielone od prawa państwowego, choć często pokrywają się z nim treściowo w podstawowych kwestiach etycznych, a status kościołów regulują akty prawa państwowego i umowy (np. konkordat)."
+  },
+  {
+    "id": "r04_015",
+    "chapter": 4,
+    "question": "Normy organizacji społecznych i korporacji zawodowych (np. statuty stowarzyszeń, kodeksy etyki adwokatów, radców prawnych czy lekarzy):",
+    "options": [
+      {"key": "A", "text": "wiążą powszechnie wszystkich obywateli państwa, niezależnie od tego, czy należą do danej organizacji lub zawodu,"},
+      {"key": "B", "text": "skierowane są co do zasady do członków danej organizacji lub samorządu zawodowego i przewidują sankcje organizacyjne lub dyscyplinarne (np. upomnienie, naganę, wykluczenie z korporacji),"},
+      {"key": "C", "text": "nie mogą podlegać żadnej kontroli pod kątem zgodności z prawem państwowym,"},
+      {"key": "D", "text": "w przypadku samorządów zawodów zaufania publicznego są często powiązane z delegacją ustawową i systemem odpowiedzialności dyscyplinarnej podlegającej kontroli sądowej."}
+    ],
+    "correct": ["B", "D"],
+    "explanation": "Normy korporacyjne i organizacyjne mają charakter wewnątrzorganizacyjny (wiążą członków danej zbiorowości) i nie mogą być sprzeczne z prawem państwowym. W zawodach zaufania publicznego (np. adwokaci, radcowie prawni, lekarze) kodeksy etyki zawodowej stanowią podstawę odpowiedzialności dyscyplinarnej."
+  },
+  {
+    "id": "r04_016",
+    "chapter": 4,
+    "question": "Wskaż zdanie prawidłowo charakteryzujące normy (reguły) techniczne i prakseologiczne (np. reguły sztuki budowlanej, instrukcje obsługi, zasady wiedzy medycznej):",
+    "options": [
+      {"key": "A", "text": "Są to normy moralne regulujące wyłącznie relacje rodzinne i religijne."},
+      {"key": "B", "text": "Mają zawsze moc równą Konstytucji, niezależnie od tego, czy prawo się do nich odwołuje."},
+      {"key": "C", "text": "Nigdy nie mogą nabrać znaczenia prawnego, ponieważ prawo nie odsyła do standardów technicznych ani wiedzy fachowej."},
+      {"key": "D", "text": "Są dyrektywami celowościowymi wskazującymi, jak postępować, by osiągnąć określony rezultat praktyczny; same w sobie nie są normami prawnymi, ale mogą uzyskać doniosłość prawną poprzez odesłanie w przepisach (np. wymóg działania zgodnie z zasadami wiedzy technicznej lub medycznej)."}
+    ],
+    "correct": ["D"],
+    "explanation": "Reguły techniczne i prakseologiczne mają strukturę celowościową („jeśli chcesz osiągnąć X, zrób Y”). Nie są z natury normami prawnymi, lecz prawodawca często do nich odsyła (np. w prawie budowlanym, medycznym, BHP), nadając ich przestrzeganiu znaczenie prawne."
+  },
+  {
+    "id": "r04_017",
+    "chapter": 4,
+    "question": "Do przykładów klauzul generalnych odsyłających do ocen i norm pozaprawnych w polskim systemie prawnym należą:",
+    "options": [
+      {"key": "A", "text": "„zasady współżycia społecznego” (np. w art. 5 Kodeksu cywilnego dotyczącym nadużycia prawa podmiotowego),"},
+      {"key": "B", "text": "sztywny termin dwutygodniowy na wniesienie apelacji w postępowaniu cywilnym,"},
+      {"key": "C", "text": "„dobre obyczaje” (np. w prawie ochrony konsumentów i w ustawie o zwalczaniu nieuczciwej konkurencji),"},
+      {"key": "D", "text": "„względy słuszności” oraz „dobro dziecka” (np. w Kodeksie rodzinnym i opiekuńczym)."}
+    ],
+    "correct": ["A", "C", "D"],
+    "explanation": "Klauzule generalne to zwroty niedookreślone odsyłające do pozaprawnych kryteriów ocennych (zasady współżycia społecznego, dobre obyczaje, względy słuszności, dobro dziecka). Sztywny termin procesowy jest natomiast przepisem ostro sformułowanym, a nie klauzulą generalną."
+  },
+  {
+    "id": "r04_018",
+    "chapter": 4,
+    "question": "Jakie główne napięcie aksjologiczne wiąże się ze stosowaniem klauzul generalnych w prawie?",
+    "options": [
+      {"key": "A", "text": "Klauzule generalne całkowicie eliminują jakikolwiek luz decyzyjny sądu, czyniąc stosowanie prawa czysto mechanicznym."},
+      {"key": "B", "text": "Klauzule generalne pozwalają na sprawiedliwe, elastyczne rozstrzyganie nietypowych spraw (ochrona przed skrajnym formalizmem), ale ich nadużywanie może zagrażać pewności prawa i jednolitości orzecznictwa."},
+      {"key": "C", "text": "Klauzule generalne uniemożliwiają uwzględnienie jakichkolwiek wartości moralnych przy wykładni i stosowaniu prawa."},
+      {"key": "D", "text": "Klauzule generalne powodują automatyczne uchylenie Konstytucji w sprawach cywilnych."}
+    ],
+    "correct": ["B"],
+    "explanation": "Klauzule generalne równoważą sztywność prawa stanowionego i chronią przed skrajnym formalizmem (summum ius summa iniuria), lecz poszerzają uznaniowość organów stosujących prawo, co w razie nadużycia osłabia przewidywalność i pewność prawa."
+  },
+  {
+    "id": "r04_019",
+    "chapter": 4,
+    "question": "Wśród mechanizmów włączania lub uwzględniania norm pozaprawnych przez prawodawcę w systemie prawa stanowionego występują:",
+    "options": [
+      {"key": "A", "text": "inkorporacja treści normy moralnej bezpośrednio do przepisu prawnego (np. zakaz kradzieży, obowiązek alimentacyjny),"},
+      {"key": "B", "text": "możliwość skazania obywatela przez sąd karny za czyn niezakazany w ustawie wyłącznie na podstawie niepisanej normy obyczajowej,"},
+      {"key": "C", "text": "odesłanie w przepisach prawnych do pozaprawnych reguł poprzez klauzule generalne lub bezpośrednie odesłanie do ustalonych zwyczajów (np. w prawie cywilnym i handlowym),"},
+      {"key": "D", "text": "automatyczne nadanie mocy ustawy każdemu regulaminowi prywatnego stowarzyszenia bez podstawy ustawowej."}
+    ],
+    "correct": ["A", "C"],
+    "explanation": "Prawodawca uwzględnia normy pozaprawne głównie przez recepcję/inkorporację ich treści w przepisach albo przez odesłania (klauzule generalne, odesłania do ustalonych zwyczajów czy zasad wiedzy technicznej). W prawie karnym zasada nullum crimen sine lege wyklucza karanie wyłącznie na podstawie niepisanego obyczaju."
+  },
+  {
+    "id": "r04_020",
+    "chapter": 4,
+    "question": "Porównanie sankcji w prawie oraz w pozaprawnych systemach normatywnych wskazuje, że:",
+    "options": [
+      {"key": "A", "text": "sankcje prawne są zinstytucjonalizowane, sformalizowane i wymierzane przez upoważnione organy państwa w określonym trybie,"},
+      {"key": "B", "text": "sankcje moralne mogą przybierać postać wewnętrzną (wyrzuty sumienia) albo zewnętrzną rozproszoną (potępienie moralne ze strony otoczenia),"},
+      {"key": "C", "text": "sankcje obyczajowe mają charakter rozproszony i nieformalny (np. śmieszność, brak akceptacji, bojkot towarzyski),"},
+      {"key": "D", "text": "sankcje organizacyjne i korporacyjne są sformalizowane w ramach danej struktury i wymierzane przez jej organy (np. sądy dyscyplinarne, zarząd stowarzyszenia)."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Sposób egzekwowania norm (rodzaj i stopień sformalizowania sankcji) stanowi jedno z podstawowych kryteriów odróżniania prawa od moralności, obyczajów oraz norm organizacji społecznych i korporacji zawodowych."
+  }
+]

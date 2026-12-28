@@ -1,0 +1,288 @@
+[
+  {
+    "id": "r08_001",
+    "chapter": 8,
+    "question": "Cechy generalności i abstrakcyjności normy prawnej oznaczają, że:",
+    "options": [
+      {"key": "A", "text": "Norma generalna wskazuje adresata za pomocą cech rodzajowych (klasy podmiotów), a nie imiennie."},
+      {"key": "B", "text": "Norma abstrakcyjna określa zachowanie jako wzorzec powtarzalny, który nie wyczerpuje się w jednorazowym zastosowaniu."},
+      {"key": "C", "text": "Norma skierowana do „Prezydenta Rzeczypospolitej Polskiej” jest zawsze normą indywidualną, ponieważ w danej chwili urząd pełni jedna osoba."},
+      {"key": "D", "text": "Wyrok sądowy lub decyzja administracyjna zawierają co do zasady normy indywidualne i konkretne."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "W prawoznawstwie norma określająca adresata przez nazwę urzędu/funkcji (np. „Prezydent RP”, „Rzecznik Praw Obywatelskich”) jest uznawana za normę generalną (określenie rodzajowe, niezależne od konkretnej osoby fizycznej), mimo że w danym momencie funkcję pełni jedna osoba."
+  },
+  {
+    "id": "r08_002",
+    "chapter": 8,
+    "question": "W trójelementowej koncepcji budowy normy prawnej (hipoteza – dyspozycja – sankcja):",
+    "options": [
+      {"key": "A", "text": "Hipoteza określa adresata normy oraz okoliczności, w jakich norma znajduje zastosowanie."},
+      {"key": "B", "text": "Dyspozycja wyznacza treść nakazanego, zakazanego lub dozwolonego zachowania adresata."},
+      {"key": "C", "text": "Sankcja wskazuje ujemne konsekwencje przewidziane w razie naruszenia dyspozycji."},
+      {"key": "D", "text": "Wszystkie trzy elementy muszą być zawsze zapisane w jednym zdaniu tego samego artykułu ustawy."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "Jedna norma prawna (wraz z hipotezą, dyspozycją i sankcją) niezwykle rzadko mieści się w jednym przepisie — najczęściej rekonstruuje się ją z wielu przepisów rozsianych w różnych miejscach tego samego lub nawet kilku aktów normatywnych."
+  },
+  {
+    "id": "r08_003",
+    "chapter": 8,
+    "question": "W koncepcji norm sprzężonych (Jerzego Landego):",
+    "options": [
+      {"key": "A", "text": "Wyodrębnia się dwie odrębne, lecz powiązane ze sobą normy: normę sankcjonowaną i normę sankcjonującą."},
+      {"key": "B", "text": "Adresatem normy sankcjonowanej jest podmiot (np. obywatel), od którego wymaga się określonego zachowania."},
+      {"key": "C", "text": "Adresatem normy sankcjonującej jest co do zasady organ władzy publicznej uprawniony i zobowiązany do wymierzenia sankcji w razie naruszenia normy sankcjonowanej."},
+      {"key": "D", "text": "Każda z norm sprzężonych ma budowę dwuelementową (hipoteza i dyspozycja)."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Koncepcja norm sprzężonych rozbija klasyczną normę trójelementową na dwie normy dwuelementowe (H+D): sankcjonowaną (skierowaną do adresata pierwotnego) oraz sankcjonującą (skierowaną do organu państwa, uruchamianą po naruszeniu pierwszej)."
+  },
+  {
+    "id": "r08_004",
+    "chapter": 8,
+    "question": "Do podstawowych rodzajów sankcji prawnych wyróżnianych w podręczniku należą:",
+    "options": [
+      {"key": "A", "text": "sankcja karna (represyjna) — polegająca na wyrządzeniu sprawcy określonej dolegliwości,"},
+      {"key": "B", "text": "sankcja egzekucyjna — zmierzająca do przymusowego doprowadzenia do stanu zgodnego z prawem (wykonania obowiązku),"},
+      {"key": "C", "text": "sankcja nieważności (bezskuteczności) — polegająca na pozbawieniu czynności konwencjonalnej zamierzonych skutków prawnych,"},
+      {"key": "D", "text": "sankcja wyrzutów sumienia — jako główna sankcja prawa administracyjnego."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "Wyróżnia się trzy zasadnicze typy sankcji prawnych: karną (represyjną), egzekucyjną oraz nieważności (bezskuteczności). Wyrzuty sumienia to wewnętrzna sankcja moralna, a nie sankcja prawna."
+  },
+  {
+    "id": "r08_005",
+    "chapter": 8,
+    "question": "Które z poniższych stwierdzeń prawidłowo opisują pojęcie normy postępowania i normy prawnej?",
+    "options": [
+      {"key": "A", "text": "Norma postępowania to wypowiedź dyrektywalna wyznaczająca określonemu adresatowi w określonych okolicznościach powinność określonego zachowania."},
+      {"key": "B", "text": "Norma prawna jest zawsze tożsama z pojedynczym artykułem lub paragrafem tekstu ustawy."},
+      {"key": "C", "text": "Norma prawna różni się od innych norm społecznych (np. moralnych) przede wszystkim ustanowieniem lub uznaniem przez państwo oraz zabezpieczeniem zinstytucjonalizowanym przymusem państwowym."},
+      {"key": "D", "text": "Normy postępowania opisują wyłącznie prawidłowości przyrodnicze, takie jak prawo grawitacji."}
+    ],
+    "correct": ["A", "C"],
+    "explanation": "Norma postępowania jest regułą powinności (w odróżnieniu od praw przyrody będących zdaniami opisowymi). Normę prawną (regułę postępowania) należy odróżniać od przepisu prawnego (jednostki redakcyjnej tekstu)."
+  },
+  {
+    "id": "r08_006",
+    "chapter": 8,
+    "question": "Który z poniższych przykładów ilustruje normę indywidualną i konkretną?",
+    "options": [
+      {"key": "A", "text": "„Każdy obywatel jest obowiązany do ponoszenia ciężarów i świadczeń publicznych, w tym podatków, określonych w ustawie.”"},
+      {"key": "B", "text": "„Prezydent Rzeczypospolitej Polskiej zwołuje pierwsze posiedzenie nowo wybranego Sejmu.”"},
+      {"key": "C", "text": "„Sąd zasądza od Jana Kowalskiego na rzecz Anny Nowak kwotę 5000 zł z tytułu faktury nr 12/2025 w terminie 14 dni od uprawomocnienia się wyroku.”"},
+      {"key": "D", "text": "„Kierujący pojazdem zbliżający się do przejścia dla pieszych jest obowiązany zachować szczególną ostrożność.”"}
+    ],
+    "correct": ["C"],
+    "explanation": "Norma indywidualna wskazuje adresata imiennie (Jan Kowalski), a konkretna dotyczy jednorazowego, skonkretyzowanego zachowania (zapłata 5000 zł z konkretnej faktury). Pozostałe przykłady to normy generalne i abstrakcyjne (w tym norma dotycząca urzędu Prezydenta RP)."
+  },
+  {
+    "id": "r08_007",
+    "chapter": 8,
+    "question": "W terminologii prawoznawstwa pojęcia „zakres zastosowania” i „zakres normowania” normy prawnej oznaczają odpowiednio:",
+    "options": [
+      {"key": "A", "text": "Zakres zastosowania to wyłącznie wysokość kary grzywny przewidzianej za naruszenie przepisu."},
+      {"key": "B", "text": "Zakres zastosowania to klasa możliwych przyszłych sytuacji (okoliczności wraz z cechami adresata), w których norma znajduje zastosowanie — odpowiada on hipotezie normy."},
+      {"key": "C", "text": "Zakres normowania oznacza obszar geograficzny (terytorium), na którym obowiązuje ustawa."},
+      {"key": "D", "text": "Zakres normowania to klasa przyszłych zachowań adresata, które są przez normę nakazane, zakazane albo dozwolone — odpowiada on dyspozycji normy."}
+    ],
+    "correct": ["B", "D"],
+    "explanation": "Zakres zastosowania normy wyznacza jej hipoteza (kto i w jakich okolicznościach), natomiast zakres normowania wyznacza jej dyspozycja (jakie zachowanie jest nakazane, zakazane lub dozwolone)."
+  },
+  {
+    "id": "r08_008",
+    "chapter": 8,
+    "question": "W koncepcji norm sprzężonych Jerzego Landego hipoteza normy sankcjonującej (H₂) obejmuje przede wszystkim:",
+    "options": [
+      {"key": "A", "text": "sytuację, w której adresat normy sankcjonowanej w pełni i terminowo wykonał swój obowiązek,"},
+      {"key": "B", "text": "okoliczności ziszczenia się hipotezy normy sankcjonowanej (H₁) oraz naruszenia jej dyspozycji (D₁) przez adresata pierwotnego, a także wskazanie właściwego organu państwa jako adresata normy sankcjonującej,"},
+      {"key": "C", "text": "wyłącznie określenie rodzaju i wysokości kary, jaką organ państwa ma wymierzyć sprawcy,"},
+      {"key": "D", "text": "wyłącznie wykaz dowodów zgłoszonych przez oskarżonego w toku procesu."}
+    ],
+    "correct": ["B"],
+    "explanation": "W koncepcji norm sprzężonych norma sankcjonująca uruchamia się dopiero w razie naruszenia normy sankcjonowanej — dlatego H₂ zawiera elementy H₁ i fakt przekroczenia D₁ oraz wskazuje właściwy organ, natomiast sama treść wymierzanej sankcji stanowi dyspozycję normy sankcjonującej (D₂)."
+  },
+  {
+    "id": "r08_009",
+    "chapter": 8,
+    "question": "W klasyfikacji sposobów wyznaczania zachowania adresata w dyspozycji normy prawnej:",
+    "options": [
+      {"key": "A", "text": "Nakaz zobowiązuje adresata do podjęcia określonego działania, natomiast zakaz zobowiązuje do powstrzymania się od określonego działania (zaniechania)."},
+      {"key": "B", "text": "W prawie nie występują dozwolenia, ponieważ każda norma prawna może ustanawiać wyłącznie nakaz albo zakaz."},
+      {"key": "C", "text": "Uprawnienie polega na bezwzględnym przymusie prawnym zobowiązującym uprawnionego do wykonania czynności pod groźbą kary pozbawienia wolności."},
+      {"key": "D", "text": "Dozwolenie (w sensie fakultatywności / dozwolenia dwustronnego) oznacza, że określone zachowanie nie jest ani nakazane, ani zakazane — adresat może je podjąć albo go zaniechać."}
+    ],
+    "correct": ["A", "D"],
+    "explanation": "Dyspozycja może wyznaczać zachowanie poprzez nakaz (obowiązek działania), zakaz (obowiązek zaniechania) albo dozwolenie (możność działania lub zaniechania, obejmującą m.in. wolności, uprawnienia i upoważnienia)."
+  },
+  {
+    "id": "r08_010",
+    "chapter": 8,
+    "question": "Rozróżniając uprawnienie i upoważnienie (kompetencję) w obrębie dozwolonych zachowań adresata normy:",
+    "options": [
+      {"key": "A", "text": "Uprawnienie wiąże się z korelatywnym obowiązkiem innego podmiotu (np. wierzyciel ma uprawnienie do żądania zapłaty, a dłużnik obowiązek spełnienia świadczenia)."},
+      {"key": "B", "text": "Upoważnienie (kompetencja) przyznaje podmiotowi zdolność do dokonania czynności konwencjonalnej doniosłej prawnie (np. wydania decyzji, uchwalenia ustawy, zawarcia umowy), z której skorzystanie wywołuje skutki prawne (aktualizuje obowiązki adresata podległego kompetencji)."},
+      {"key": "C", "text": "Każda dozwolona czynność faktyczna (np. spacer w parku) stanowi wykonywanie kompetencji prawnej."},
+      {"key": "D", "text": "Upoważnienie (kompetencja) może przysługiwać wyłącznie osobom fizycznym, nigdy organom władzy publicznej."}
+    ],
+    "correct": ["A", "B"],
+    "explanation": "Uprawnieniu odpowiada obowiązek innego podmiotu, natomiast upoważnienie (kompetencja) dotyczy dokonywania czynności konwencjonalnych doniosłych prawnie i przysługuje zarówno organom państwa, jak i podmiotom prywatnym. Czynność psychofizyczna (np. spacer) nie jest wykonywaniem kompetencji."
+  },
+  {
+    "id": "r08_011",
+    "chapter": 8,
+    "question": "W podziale na normy merytoryczne oraz normy kompetencyjne (upoważniające):",
+    "options": [
+      {"key": "A", "text": "Normy merytoryczne bezpośrednio nakazują, zakazują lub dozwalają określone zachowania w stosunkach społecznych."},
+      {"key": "B", "text": "Normy kompetencyjne przyznają określonemu podmiotowi upoważnienie do dokonania czynności konwencjonalnej doniosłej prawnie (np. stanowienia prawa, wydania wyroku, sporządzenia testamentu)."},
+      {"key": "C", "text": "W przypadku organów władzy publicznej przyznanie kompetencji wiąże się co do zasady z obowiązkiem czynienia z niej użytku, gdy zajdą przewidziane prawem okoliczności (tzw. prawo-obowiązek)."},
+      {"key": "D", "text": "Dokonanie czynności konwencjonalnej bez kompetencji zawsze wywołuje pełne skutki prawne i pociąga za sobą wyłącznie sankcję karną."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "Brak kompetencji do dokonania czynności konwencjonalnej (np. wydanie decyzji przez organ niewłaściwy lub zawarcie umowy przez osobę nieumocowaną) prowadzi zasadniczo do jej nieważności albo bezskuteczności, a nie do pełnej skuteczności."
+  },
+  {
+    "id": "r08_012",
+    "chapter": 8,
+    "question": "Które z poniższych stwierdzeń najtrafniej charakteryzuje sankcję karną (represyjną)?",
+    "options": [
+      {"key": "A", "text": "Zmierza wyłącznie do przymusowego wykonania niezapłaconego zobowiązania i nigdy nie wyrządza sprawcy osobistej dolegliwości."},
+      {"key": "B", "text": "Polega wyłącznie na pozbawieniu umowy skutków prawnych z powodu niezachowania formy pisemnej."},
+      {"key": "C", "text": "Polega na wyrządzeniu sprawcy naruszenia określonej dolegliwości (osobistej lub majątkowej, np. pozbawienie wolności, grzywna, kara porządkowa), pełniącej funkcje odpłaty, prewencji i resocjalizacji; występuje nie tylko w prawie karnym, lecz także m.in. w prawie wykroczeń czy prawie administracyjnym."},
+      {"key": "D", "text": "Może być wymierzana wyłącznie w postępowaniu cywilnym na żądanie wierzyciela."}
+    ],
+    "correct": ["C"],
+    "explanation": "Sankcja karna (represyjna) polega na zastosowaniu dolegliwości wobec sprawcy naruszenia i występuje w wielu gałęziach prawa publicznego (prawo karne, wykroczeń, skarbowe, administracyjne, dyscyplinarne)."
+  },
+  {
+    "id": "r08_013",
+    "chapter": 8,
+    "question": "Które z poniższych stwierdzeń prawidłowo opisują sankcję egzekucyjną?",
+    "options": [
+      {"key": "A", "text": "Polega wyłącznie na wymierzeniu dłużnikowi kary pozbawienia wolności za niezapłacony dług cywilny."},
+      {"key": "B", "text": "Jej celem jest przymusowe doprowadzenie do wykonania obowiązku lub usunięcia stanu niezgodnego z prawem (np. egzekucja komornicza świadczenia pieniężnego, eksmisja, rozbiórka samowoli budowlanej)."},
+      {"key": "C", "text": "Może przybrać postać wykonania bezpośredniego (np. odebranie rzeczy) albo wykonania zastępczego na koszt zobowiązanego."},
+      {"key": "D", "text": "Występuje wyłącznie w prawie międzynarodowym publicznym i nie jest stosowana w prawie krajowym."}
+    ],
+    "correct": ["B", "C"],
+    "explanation": "Sankcja egzekucyjna zmierza do przymusowego zrealizowania treści naruszonej normy (bezpośrednio albo przez wykonanie zastępcze na koszt dłużnika) i jest szeroko stosowana w prawie cywilnym oraz administracyjnym."
+  },
+  {
+    "id": "r08_014",
+    "chapter": 8,
+    "question": "W odniesieniu do sankcji nieważności (bezskuteczności) oraz jej szczegółowych postaci w prawie (zwłaszcza cywilnym) prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "Nieważność bezwzględna oznacza, że czynność prawna nie wywołuje skutków prawnych od samego początku (ex tunc) z mocy samego prawa (np. sprzedaż nieruchomości bez formy aktu notarialnego)."},
+      {"key": "B", "text": "Nieważność bezwzględna może zostać usunięta dowolnym jednostronnym, ustnym oświadczeniem jednej ze stron potwierdzającym wadliwą umowę."},
+      {"key": "C", "text": "Wzruszalność (nieważność względna) oznacza, że czynność wywołuje skutki prawne, lecz może zostać ich pozbawiona na skutek działania uprawnionego podmiotu (np. uchylenia się od oświadczenia woli złożonego pod wpływem błędu lub groźby)."},
+      {"key": "D", "text": "Bezskuteczność zawieszona występuje wtedy, gdy skuteczność czynności zależy od potwierdzenia przez inny podmiot (np. przedstawiciela ustawowego małoletniego mającego ograniczoną zdolność do czynności prawnych), a bezskuteczność względna oznacza, że czynność jest skuteczna wobec ogółu, lecz bezskuteczna wobec określonej osoby (np. wierzyciela w skardze pauliańskiej)."}
+    ],
+    "correct": ["A", "C", "D"],
+    "explanation": "Czynność bezwzględnie nieważna nie wywołuje skutków ex tunc i nie można jej konwalidować dowolnym oświadczeniem strony. Pozostałe trzy opcje prawidłowo opisują nieważność bezwzględną, wzruszalność oraz bezskuteczność zawieszoną i względną."
+  },
+  {
+    "id": "r08_015",
+    "chapter": 8,
+    "question": "Czy w świetle ustaleń prawoznawstwa każda pojedyncza norma prawna musi być opatrzona sankcją wymierzaną przez aparat przymusu państwa?",
+    "options": [
+      {"key": "A", "text": "Tak — bez wyjątku każda norma w systemie prawnym (łącznie z normami konstytucyjnymi i ustrojowymi) musi zawierać sankcję karną."},
+      {"key": "B", "text": "Nie — sankcje prawne występują wyłącznie w kodeksie karnym, a prawo cywilne i administracyjne nie znają sankcji."},
+      {"key": "C", "text": "Tak — brak sankcji przy pojedynczej normie powoduje automatycznie nieważność całej ustawy."},
+      {"key": "D", "text": "Nie — w systemie prawnym występują także normy pozbawione sankcji (leges imperfectae), a także normy zadaniowe czy programowe; sankcja jest cechą systemu prawa jako całości, niekoniecznie każdej pojedynczej normy."}
+    ],
+    "correct": ["D"],
+    "explanation": "Choć przymus państwowy i sankcje są cechą systemu prawa jako całości, wiele pojedynczych norm (np. leges imperfectae, część norm konstytucyjnych, normy programowe) nie posiada bezpośredniej sankcji przymusowej."
+  },
+  {
+    "id": "r08_016",
+    "chapter": 8,
+    "question": "W podziale norm prawnych ze względu na stopień związania adresatów (szczególnie doniosłym w prawie prywatnym):",
+    "options": [
+      {"key": "A", "text": "Normy bezwzględnie wiążące (ius cogens) nie mogą zostać wyłączone ani zmodyfikowane wolą stron (np. wymóg aktu notarialnego przy przeniesieniu własności nieruchomości)."},
+      {"key": "B", "text": "Normy semiimperatywne (jednostronnie bezwzględnie wiążące) pozwalają stronom wyłącznie na pogarszanie sytuacji prawnej strony słabszej (np. pracownika lub konsumenta)."},
+      {"key": "C", "text": "Normy względnie wiążące (ius dispositivum) znajdują zastosowanie wówczas, gdy strony w umowie nie uregulowały danej kwestii w sposób odmienny."},
+      {"key": "D", "text": "W prawie karnym przeważają normy dyspozytywne, które sprawca i pokrzywdzony mogą swobodnie zmieniać umową."}
+    ],
+    "correct": ["A", "C"],
+    "explanation": "Normy semiimperatywne wyznaczają minimum ochrony strony słabszej (odstępstwo jest dopuszczalne wyłącznie na korzyść pracownika lub konsumenta). W prawie karnym i szerzej w prawie publicznym dominują normy bezwzględnie wiążące (ius cogens)."
+  },
+  {
+    "id": "r08_017",
+    "chapter": 8,
+    "question": "W głośnym rozróżnieniu reguł i zasad prawa sformułowanym przez Ronalda Dworkina:",
+    "options": [
+      {"key": "A", "text": "Zasady prawa są jedynie niewiążącymi postulatami filozoficznymi, nienależącymi do systemu prawa i niemogącymi stanowić podstawy argumentacji sądowej."},
+      {"key": "B", "text": "Reguły prawa działają na zasadzie „wszystko albo nic” (all-or-nothing) — jeśli spełnią się warunki reguły i jest ona ważna, jej skutek musi zostać zastosowany (chyba że zachodzi przewidziany wyjątek)."},
+      {"key": "C", "text": "Zasady prawa mają wymiar „wagi” (doniosłości) — nie przesądzają rozstrzygnięcia mechanicznie, lecz dostarczają racji przemawiających za określonym kierunkiem decyzji."},
+      {"key": "D", "text": "W razie kolizji dwóch reguł jedna musi zostać uznana za nieważną lub ograniczona wyjątkiem, natomiast przy kolizji dwóch zasad sąd waży je w danej sprawie, nie pozbawiając zasady ustępującej mocy obowiązującej."}
+    ],
+    "correct": ["B", "C", "D"],
+    "explanation": "Ronald Dworkin (w polemice z pozytywizmem H.L.A. Harta) dowodził, że zasady prawa są wiążącym elementem systemu prawa i są stosowane przez sądy w drodze ważenia, w odróżnieniu od reguł działających w trybie „wszystko albo nic”."
+  },
+  {
+    "id": "r08_018",
+    "chapter": 8,
+    "question": "W teorii Roberta Alexy’ego zasady prawa definiuje się jako:",
+    "options": [
+      {"key": "A", "text": "nakazy optymalizacji (Optimierungsgebote), czyli normy wymagające urzeczywistnienia określonego stanu rzeczy w możliwie najwyższym stopniu, stosownie do możliwości faktycznych i prawnych,"},
+      {"key": "B", "text": "normy kategoryczne realizowane wyłącznie w schemacie „wszystko albo nic”, bez możliwości stopniowania,"},
+      {"key": "C", "text": "wyłącznie normy prawa międzynarodowego ratyfikowane za uprzednią zgodą wyrażoną w ustawie,"},
+      {"key": "D", "text": "reguły techniczne określające sposób numeracji artykułów w ustawach."}
+    ],
+    "correct": ["A"],
+    "explanation": "Robert Alexy ujmuje zasady prawa jako nakazy optymalizacji, które mogą być spełniane w różnym stopniu — w przeciwieństwie do reguł, które mogą zostać albo spełnione, albo niespełnione."
+  },
+  {
+    "id": "r08_019",
+    "chapter": 8,
+    "question": "W odniesieniu do rozstrzygania kolizji zasad prawa oraz stosowania zasady proporcjonalności:",
+    "options": [
+      {"key": "A", "text": "Zasada prawa, która w danej sprawie ustąpiła przed inną zasadą, zostaje na stałe uchylona (derogowana) z porządku prawnego."},
+      {"key": "B", "text": "W demokratycznym państwie prawnym kolizje między zasadami (np. wolnością słowa a ochroną prywatności) nigdy nie występują."},
+      {"key": "C", "text": "Rozstrzyganie kolizji zasad polega na ich ważeniu (wyważaniu) w okolicznościach konkretnego przypadku, tak aby w jak najmniejszym stopniu ograniczyć każdą z kolidujących wartości."},
+      {"key": "D", "text": "Test proporcjonalności (stosowany m.in. przez sądy konstytucyjne i analizowany przez R. Alexy’ego) obejmuje badanie przydatności środka, jego konieczności oraz proporcjonalności w ścisłym znaczeniu (sensu stricto)."}
+    ],
+    "correct": ["C", "D"],
+    "explanation": "Zasady prawa często ze sobą kolidują (np. wolność prasy vs ochrona czci). Ich kolizję rozwiązuje się przez ważenie i test proporcjonalności (przydatność, konieczność, proporcjonalność sensu stricto), przy czym obie zasady nadal obowiązują w systemie prawa."
+  },
+  {
+    "id": "r08_020",
+    "chapter": 8,
+    "question": "W polskiej teorii prawa odróżnia się zasady prawa w znaczeniu opisowym od zasad prawa w znaczeniu dyrektywalnym. Zasada prawa w znaczeniu dyrektywalnym to:",
+    "options": [
+      {"key": "A", "text": "uogólniony opis wzorca ukształtowania danej instytucji prawnej (np. teoretyczny model procesu karnego),"},
+      {"key": "B", "text": "wiążąca norma prawna o szczególnym, fundamentalnym znaczeniu dla całego systemu prawa lub jego gałęzi (np. zasada domniemania niewinności, zasada swobody umów),"},
+      {"key": "C", "text": "wyłącznie niepisany zwyczaj towarzyski pozbawiony doniosłości prawnej,"},
+      {"key": "D", "text": "wyłącznie wskazówka redakcyjna z zakresu interpunkcji w aktach prawnych."}
+    ],
+    "correct": ["B"],
+    "explanation": "Zasada prawa w znaczeniu opisowym charakteryzuje ogólny wzorzec ukształtowania jakiejś instytucji (zdanie opisowe), natomiast zasada prawa w znaczeniu dyrektywalnym to obowiązująca norma prawna o nadrzędnej lub podstawowej doniosłości aksjologicznej i systemowej."
+  },
+  {
+    "id": "r08_021",
+    "chapter": 8,
+    "question": "Które z poniższych stwierdzeń prawidłowo opisują relację między przepisem prawnym a normą prawną?",
+    "options": [
+      {"key": "A", "text": "Przepis prawny jest jednostką redakcyjną tekstu aktu normatywnego (np. artykułem, paragrafem, ustępem) wyodrębnioną w postaci zdania lub grupy zdań."},
+      {"key": "B", "text": "Norma prawna jest regułą postępowania (wypowiedzią dyrektywalną) wyinterpretowaną (zrekonstruowaną) z przepisów prawnych."},
+      {"key": "C", "text": "Z jednego przepisu prawnego można niekiedy wyinterpretować więcej niż jedną normę, jak również jedna pełna norma prawna bywa rekonstruowana z wielu przepisów rozsianych w różnych aktach normatywnych."},
+      {"key": "D", "text": "Istnieją przepisy (np. definicje legalne, przepisy derogacyjne, przepisy o wejściu ustawy w życie), które nie wyrażają samodzielnie pełnej normy postępowania, lecz współwyznaczają treść lub obowiązywanie innych norm."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Odróżnienie przepisu prawnego (elementu tekstu) od normy prawnej (reguły postępowania rekonstruowanej w wykładni) jest fundamentalne dla prawoznawstwa — między przepisami a normami nie zachodzi prosta relacja jeden do jednego."
+  },
+  {
+    "id": "r08_022",
+    "chapter": 8,
+    "question": "W odniesieniu do norm programowych (zadaniowych) zamieszczanych zwłaszcza w konstytucjach (np. nakazujących władzom publicznym prowadzenie polityki sprzyjającej ochronie środowiska lub pełnemu zatrudnieniu):",
+    "options": [
+      {"key": "A", "text": "Wyznaczają one organom władzy publicznej określony cel (kierunek działania), pozostawiając ustawodawcy pewien margines swobody w doborze środków jego realizacji."},
+      {"key": "B", "text": "Co do zasady nie stanowią samodzielnej podstawy do bezpośredniego dochodzenia przez jednostkę konkretnych roszczeń materialnych przed sądem bez uprzedniej konkretyzacji ustawowej."},
+      {"key": "C", "text": "Mają jednak realne znaczenie prawne — wyznaczają granice swobody ustawodawcy, zakazują działań oczywiście sprzecznych z celem konstytucyjnym oraz służą jako wskazówka interpretacyjna."},
+      {"key": "D", "text": "Różnią się od klasycznych reguł postępowania tym, że wskazują przede wszystkim stan docelowy do osiągnięcia, a nie zamknięte, szczegółowo opisane zachowanie."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Normy programowe (zadaniowe) zobowiązują władze publiczne do dążenia do określonych celów społecznych lub gospodarczych; choć co do zasady wymagają konkretyzacji w ustawach, są wiążącymi normami konstytucyjnymi wyznaczającymi kierunek ustawodawstwa i wykładni."
+  }
+]

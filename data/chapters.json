@@ -1,0 +1,141 @@
+{
+  "textbook": "T. Chauvin, T. Stawecki, P. Winczorek, Wstęp do prawoznawstwa (C.H. Beck)",
+  "parts": [
+    {
+      "id": 1,
+      "roman": "I",
+      "title": "Prawo jako przedmiot nauk prawnych"
+    },
+    {
+      "id": 2,
+      "roman": "II",
+      "title": "Prawo jako system norm"
+    },
+    {
+      "id": 3,
+      "roman": "III",
+      "title": "Funkcjonowanie prawa"
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "roman": "I",
+      "part_id": 1,
+      "title": "Podstawowe koncepcje prawa",
+      "file": "01_podstawowe_koncepcje_prawa.json"
+    },
+    {
+      "id": 2,
+      "roman": "II",
+      "part_id": 1,
+      "title": "Wieloznaczność terminu „prawo”",
+      "file": "02_wieloznacznosc_terminu_prawo.json"
+    },
+    {
+      "id": 3,
+      "roman": "III",
+      "part_id": 1,
+      "title": "Prawo jako przedmiot badań naukowych",
+      "file": "03_prawo_jako_przedmiot_badan.json"
+    },
+    {
+      "id": 4,
+      "roman": "IV",
+      "part_id": 1,
+      "title": "Prawo a inne regulatory zachowań",
+      "file": "04_prawo_a_inne_regulatory.json"
+    },
+    {
+      "id": 5,
+      "roman": "V",
+      "part_id": 1,
+      "title": "Sprawiedliwość jako podstawowa wartość prawa",
+      "file": "05_sprawiedliwosc.json"
+    },
+    {
+      "id": 6,
+      "roman": "VI",
+      "part_id": 1,
+      "title": "Prawo jako zjawisko polityczne",
+      "file": "06_prawo_jako_zjawisko_polityczne.json"
+    },
+    {
+      "id": 7,
+      "roman": "VII",
+      "part_id": 2,
+      "title": "Język prawa",
+      "file": "07_jezyk_prawa.json"
+    },
+    {
+      "id": 8,
+      "roman": "VIII",
+      "part_id": 2,
+      "title": "Norma prawna",
+      "file": "08_norma_prawna.json"
+    },
+    {
+      "id": 9,
+      "roman": "IX",
+      "part_id": 2,
+      "title": "Rodzaje norm i przepisów. Akt normatywny",
+      "file": "09_rodzaje_norm_i_akt_normatywny.json"
+    },
+    {
+      "id": 10,
+      "roman": "X",
+      "part_id": 2,
+      "title": "System prawa",
+      "file": "10_system_prawa.json"
+    },
+    {
+      "id": 11,
+      "roman": "XI",
+      "part_id": 2,
+      "title": "Obowiązywanie prawa",
+      "file": "11_obowiazywanie_prawa.json"
+    },
+    {
+      "id": 12,
+      "roman": "XII",
+      "part_id": 3,
+      "title": "Funkcje prawa. Przestrzeganie prawa",
+      "file": "12_funkcje_i_przestrzeganie_prawa.json"
+    },
+    {
+      "id": 13,
+      "roman": "XIII",
+      "part_id": 3,
+      "title": "Tworzenie prawa",
+      "file": "13_tworzenie_prawa.json"
+    },
+    {
+      "id": 14,
+      "roman": "XIV",
+      "part_id": 3,
+      "title": "Stosowanie prawa",
+      "file": "14_stosowanie_prawa.json"
+    },
+    {
+      "id": 15,
+      "roman": "XV",
+      "part_id": 3,
+      "title": "Wykładnia prawa i rozumowania prawnicze",
+      "file": "15_wykladnia_prawa.json"
+    },
+    {
+      "id": 16,
+      "roman": "XVI",
+      "part_id": 3,
+      "title": "Stosunki prawne",
+      "file": "16_stosunki_prawne.json"
+    },
+    {
+      "id": 17,
+      "roman": "XVII",
+      "part_id": 3,
+      "title": "Odpowiedzialność prawna",
+      "file": "17_odpowiedzialnosc_prawna.json"
+    }
+  ]
+}

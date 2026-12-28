@@ -1,0 +1,101 @@
+{% extends "base.html" %}
+{% set letters = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'] %}
+{% block title %}Protokół wyniku: {{ sess.title }} — Testownik WdP{% endblock %}
+{% block breadcrumb %}
+    <a href="{{ url_for('main.index') }}">Strona główna</a> &raquo;
+    Protokół wyniku ({{ sess.title }})
+{% endblock %}
+
+{% block content %}
+<h2>Protokół z sesji: {{ sess.title }}</h2>
+
+<div class="summary-grid">
+    <div class="summary-box">
+        <span class="big">{{ sess.score }} / {{ sess.total }}</span>
+        <span class="lbl">Uzyskane punkty (0/1)</span>
+    </div>
+    <div class="summary-box">
+        <span class="big">{{ percent }}%</span>
+        <span class="lbl">Wynik procentowy</span>
+    </div>
+    <div class="summary-box">
+        <span class="big">{{ grade }}</span>
+        <span class="lbl">Ocena orientacyjna ({{ grade_label }})</span>
+    </div>
+    <div class="summary-box">
+        <span class="big">{{ wrong_count }}</span>
+        <span class="lbl">Pytań z wynikiem 0 pkt</span>
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-body" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
+        <div class="muted" style="font-size: 11.5px;">
+            Rozpoczęto: <strong>{{ sess.started_at }} UTC</strong> &nbsp;|&nbsp;
+            Zakończono: <strong>{{ sess.finished_at }} UTC</strong>
+        </div>
+        <div>
+            {% if wrong_count > 0 %}
+                <form action="{{ url_for('main.start_mistakes') }}" method="post" class="form-inline">
+                    <input type="hidden" name="from_session_id" value="{{ sess.id }}">
+                    <button type="submit" class="btn btn-danger">Powtórz tylko błędne z tej sesji ({{ wrong_count }})</button>
+                </form>
+            {% endif %}
+            <a href="{{ url_for('main.exam_config') }}" class="btn">Nowy egzamin</a>
+            <a href="{{ url_for('main.index') }}" class="btn btn-primary">Spis działów</a>
+        </div>
+    </div>
+</div>
+
+<h3>Szczegółowe sprawdzenie odpowiedzi</h3>
+<p class="muted" style="margin-top: 0;">
+    Legenda:
+    <span class="tag tag-ok">[+] Poprawnie zaznaczona</span>
+    <span class="tag tag-bad">[-] Błędnie zaznaczona</span>
+    <span class="tag tag-warn">[!] Pominięta poprawna</span>
+</p>
+
+{% for item in review_items %}
+<div class="panel">
+    <div class="panel-header">
+        <span>
+            Pytanie {{ item.num }}
+            {% if item.chapter %}
+                &mdash; <span class="muted">Rozdział {{ item.chapter.roman }}: {{ item.chapter.title }}</span>
+            {% endif %}
+        </span>
+        <span>
+            {% if item.eval.is_correct %}
+                <span class="tag tag-ok">1 pkt (POPRAWNA)</span>
+            {% else %}
+                <span class="tag tag-bad">0 pkt (BŁĘDNA)</span>
+            {% endif %}
+        </span>
+    </div>
+    <div class="panel-body">
+        <p class="question-text" style="font-size: 13px;">{{ item.question.question }}</p>
+        <div class="option-list" style="margin-bottom: 10px;">
+            {% for opt in item.options %}
+                {% set st = item.eval.option_states[opt.key] %}
+                <div class="option-row opt-{{ st.replace('_', '-') }}">
+                    <input type="checkbox" disabled {% if opt.key in item.eval.selected %}checked{% endif %}>
+                    <span class="option-key">{{ letters[loop.index0] }}.</span>
+                    <span>{{ opt.text }}</span>
+                    <span class="opt-tag">
+                        {% if st == 'correct_selected' %}[+] Poprawna
+                        {% elif st == 'wrong_selected' %}[-] Błędnie zaznaczona
+                        {% elif st == 'missed' %}[!] Pominięta poprawna
+                        {% endif %}
+                    </span>
+                </div>
+            {% endfor %}
+        </div>
+        {% if item.question.explanation %}
+            <div class="explanation-box" style="margin-bottom: 0;">
+                <strong>Komentarz:</strong> {{ item.question.explanation }}
+            </div>
+        {% endif %}
+    </div>
+</div>
+{% endfor %}
+{% endblock %}

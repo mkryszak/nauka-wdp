@@ -1,0 +1,236 @@
+[
+  {
+    "id": "r03_001",
+    "chapter": 3,
+    "question": "W klasyfikacji nauk prawnych (m.in. w ujęciu T. Chauvin, T. Staweckiego i P. Winczorka) wyróżnia się:",
+    "options": [
+      {"key": "A", "text": "nauki dogmatyczne (szczegółowe), takie jak prawo cywilne, karne czy administracyjne,"},
+      {"key": "B", "text": "nauki ogólnoteoretyczne, do których należy teoria i filozofia prawa,"},
+      {"key": "C", "text": "nauki historycznoprawne, np. prawo rzymskie i historia doktryn politycznych i prawnych,"},
+      {"key": "D", "text": "nauki empiryczne (pomocnicze), takie jak socjologia prawa czy kryminologia."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Podręcznik Chauvin, Staweckiego i Winczorka wyodrębnia cztery zasadnicze grupy nauk prawnych: dogmatyczne (szczegółowe), ogólnoteoretyczne, historycznoprawne oraz empiryczne/pomocnicze."
+  },
+  {
+    "id": "r03_002",
+    "chapter": 3,
+    "question": "Słynna teza Juliusa Hermanna von Kirchmanna („Trzy słowa ustawodawcy i całe biblioteki stają się makulaturą”) wyrażała:",
+    "options": [
+      {"key": "A", "text": "pochwałę wysokiej stabilności przedmiotu badań dogmatyki prawa,"},
+      {"key": "B", "text": "sceptycyzm wobec naukowości prawoznawstwa z uwagi na zmienność i przygodność prawa pozytywnego,"},
+      {"key": "C", "text": "postulat zastąpienia ustawodawstwa parlamentarnego wyłącznym prawem precedensowym,"},
+      {"key": "D", "text": "zarzut, że dogmatyka prawnicza nie odkrywa trwałych praw przyrody ani niezmiennych prawidłowości."}
+    ],
+    "correct": ["B", "D"],
+    "explanation": "J.H. von Kirchmann w 1847 r. zakwestionował naukową wartość prawoznawstwa, wskazując na niestałość jego przedmiotu — zależnego od arbitralnych decyzji prawodawcy."
+  },
+  {
+    "id": "r03_003",
+    "chapter": 3,
+    "question": "Podstawowymi zadaniami szczegółowych nauk dogmatycznych (dogmatyki prawa) są:",
+    "options": [
+      {"key": "A", "text": "ustalanie, jakie normy obowiązują w danej gałęzi prawa, oraz ich wykładnia,"},
+      {"key": "B", "text": "systematyzacja obowiązujących przepisów i pojęć prawnych,"},
+      {"key": "C", "text": "formułowanie postulatów zmian prawa (wniosków de lege ferenda),"},
+      {"key": "D", "text": "wyłącznie przeprowadzanie badań ankietowych dotyczących społecznego prestiżu prawa."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "Dogmatyka prawa bada obowiązujące teksty prawne (analiza logiczno-językowa, wykładnia, systematyzacja) oraz zgłasza postulaty de lege ferenda. Badania ankietowe należą przede wszystkim do socjologii prawa."
+  },
+  {
+    "id": "r03_004",
+    "chapter": 3,
+    "question": "W prawoznawstwie wykorzystuje się następujące metody badawcze:",
+    "options": [
+      {"key": "A", "text": "metodę formalno-dogmatyczną (logiczno-językową) — właściwą m.in. analizie tekstów aktów normatywnych,"},
+      {"key": "B", "text": "metodę prawnoporównawczą (komparatystyczną) — polegającą na zestawianiu różnych porządków prawnych,"},
+      {"key": "C", "text": "metodę historyczną — badającą ewolucję instytucji prawnych w czasie,"},
+      {"key": "D", "text": "metody empiryczne — stosowane np. przy badaniu rzeczywistego działania i skuteczności prawa."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Prawoznawstwo ma charakter wielopłaszczyznowy i posługuje się różnorodnymi metodami: logiczno-językową (dogmatyczną), komparatystyczną, historyczną, empiryczną (socjologiczną) oraz aksjologiczną."
+  },
+  {
+    "id": "r03_005",
+    "chapter": 3,
+    "question": "Do grupy nauk historycznoprawnych zalicza się:",
+    "options": [
+      {"key": "A", "text": "prawo rzymskie oraz powszechną historię państwa i prawa,"},
+      {"key": "B", "text": "prawo podatkowe oraz prawo postępowania administracyjnego,"},
+      {"key": "C", "text": "historię ustroju i prawa Polski oraz historię doktryn politycznych i prawnych,"},
+      {"key": "D", "text": "kryminalistykę oraz medycynę sądową."}
+    ],
+    "correct": ["A", "C"],
+    "explanation": "Nauki historycznoprawne badają dawne systemy prawne, ustroje i myśl prawną (prawo rzymskie, powszechna historia państwa i prawa, historia ustroju i prawa Polski, historia doktryn politycznych i prawnych). Prawo podatkowe i postępowanie administracyjne to nauki dogmatyczne, a kryminalistyka i medycyna sądowa — empiryczne/pomocnicze."
+  },
+  {
+    "id": "r03_006",
+    "chapter": 3,
+    "question": "W grupie nauk empirycznych i pomocniczych prawoznawstwa znajdują się m.in.:",
+    "options": [
+      {"key": "A", "text": "kryminologia — badająca zjawisko przestępczości, jej uwarunkowania społeczne i sylwetki sprawców,"},
+      {"key": "B", "text": "kryminalistyka — opracowująca metody wykrywania przestępstw, zabezpieczania śladów i dowodzenia,"},
+      {"key": "C", "text": "prawo konstytucyjne — badające treść obowiązującej ustawy zasadniczej metodą formalno-dogmatyczną,"},
+      {"key": "D", "text": "socjologia prawa, psychologia sądowa oraz medycyna sądowa."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "Nauki empiryczne i pomocnicze (socjologia prawa, kryminologia, kryminalistyka, psychologia sądowa/prawnicza, medycyna sądowa, psychiatria sądowa) dostarczają wiedzy o faktycznym funkcjonowaniu prawa i faktach istotnych w jego stosowaniu. Prawo konstytucyjne jest nauką dogmatyczną."
+  },
+  {
+    "id": "r03_007",
+    "chapter": 3,
+    "question": "Jaki status w strukturze nauk prawnych i kształcenia prawniczego ma „Wstęp do prawoznawstwa”?",
+    "options": [
+      {"key": "A", "text": "Stanowi odrębną, skodyfikowaną gałąź prawa pozytywnego regulującą procedurę ustawodawczą."},
+      {"key": "B", "text": "Jest przedmiotem propedeutycznym (wprowadzającym), który syntetyzuje podstawową aparaturę pojęciową i wiedzę o prawie zaczerpniętą z nauk ogólnoteoretycznych i dogmatycznych."},
+      {"key": "C", "text": "Zastępuje całkowicie szczegółowe nauki dogmatyczne, ponieważ wyczerpująco omawia wszystkie obowiązujące ustawy."},
+      {"key": "D", "text": "Należy wyłącznie do nauk przyrodniczych i opiera się na badaniach laboratoryjnych."}
+    ],
+    "correct": ["B"],
+    "explanation": "Wstęp do prawoznawstwa pełni funkcję propedeutyczną i syntetyzującą: wprowadza w elementarną terminologię, strukturę i funkcjonowanie prawa (czerpiąc głównie z teorii i filozofii prawa), aby ułatwić studiowanie szczegółowych dyscyplin dogmatycznych."
+  },
+  {
+    "id": "r03_008",
+    "chapter": 3,
+    "question": "W odniesieniu do relacji między teorią prawa, filozofią prawa a jurysprudencją prawdziwe są zdania:",
+    "options": [
+      {"key": "A", "text": "Filozofia prawa skupia się przede wszystkim na ogólnych zagadnieniach ontologicznych (istota prawa), epistemologicznych (poznanie prawa) oraz aksjologicznych (sprawiedliwość, wartości w prawie)."},
+      {"key": "B", "text": "Teoria prawa kładzie zwykle większy nacisk na analizę pojęć prawnych, budowę systemu prawa, wykładnię oraz procesy tworzenia i stosowania prawa (często z wykorzystaniem analizy językowej i empirycznej)."},
+      {"key": "C", "text": "W literaturze anglosaskiej termin „jurysprudencja” (jurisprudence) używany jest zazwyczaj na określenie ogólnej refleksji nad prawem, obejmującej teorię i filozofię prawa."},
+      {"key": "D", "text": "Między filozofią prawa a teorią prawa istnieje absolutny zakaz podejmowania wspólnych tematów, takich jak obowiązywanie prawa czy relacja prawa i moralności."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "Filozofia prawa i teoria prawa tworzą grupę nauk ogólnoteoretycznych i ich zakresy częściowo się pokrywają (różnią się głównie akcentami metodologicznymi i poziomem refleksji aksjologicznej). Termin „jurysprudencja” w tradycji anglosaskiej oznacza właśnie ogólną teorię/filozofię prawa (bywa też odnoszony do orzecznictwa lub prawoznawstwa w ogóle)."
+  },
+  {
+    "id": "r03_009",
+    "chapter": 3,
+    "question": "W sporze o naukowość prawoznawstwa istotne znaczenie ma przyjęty model (ideał) nauki. W tym kontekście prawdziwe jest, że:",
+    "options": [
+      {"key": "A", "text": "Według modelu scjentystycznego (pozytywizmu metodologicznego) wzorcem nauki są nauki przyrodnicze, nastawione na empiryczną weryfikację i wykrywanie ogólnych praw przyczynowych."},
+      {"key": "B", "text": "Model scjentystyczny uznaje dogmatykę prawniczą za wzór najbardziej ścisłej nauki empirycznej."},
+      {"key": "C", "text": "Model humanistyczny (nauk o kulturze) zakłada, że jedyną dopuszczalną metodą badawczą w prawie jest eksperyment fizyczny."},
+      {"key": "D", "text": "W ujęciu nauk humanistycznych i praktycznych status naukowy prawoznawstwa uzasadnia się jego zadaniami rozumienia tekstów i znaczeń oraz racjonalnego rozwiązywania problemów społecznych."}
+    ],
+    "correct": ["A", "D"],
+    "explanation": "Wąski, scjentystyczny model nauki (wzorowany na fizyce i naukach przyrodniczych) prowadzi do kwestionowania naukowości dogmatyki prawa (jak u Kirchmanna). Natomiast szerszy model nauk humanistycznych i praktycznych w pełni uznaje naukowość badań nad tekstami, normami i wartościami."
+  },
+  {
+    "id": "r03_010",
+    "chapter": 3,
+    "question": "Który argument stanowi trafną odpowiedź współczesnego prawoznawstwa na zarzut J.H. von Kirchmanna podważający jego naukowość?",
+    "options": [
+      {"key": "A", "text": "Ustawodawca nigdy nie zmienia uchwalonych kodeksów, więc przedmiot dogmatyki prawa jest absolutnie niezmienny."},
+      {"key": "B", "text": "Naukowość prawoznawstwa nie wymaga stosowania żadnych metod ani kontroli poprawności twierdzeń."},
+      {"key": "C", "text": "O naukowym charakterze prawoznawstwa decydują przede wszystkim racjonalne, intersubiektywnie komunikowalne i kontrolowalne metody badawcze oraz trwały dorobek pojęciowy i metodologiczny, a nie niezmienność pojedynczych ustaw."},
+      {"key": "D", "text": "Prawoznawstwo zajmuje się wyłącznie odkrywaniem praw fizyki i biologii, dlatego zmiany ustaw go nie dotyczą."}
+    ],
+    "correct": ["C"],
+    "explanation": "Choć konkretne przepisy ulegają zmianom, siatka pojęciowa, instytucje prawne (sięgające często prawa rzymskiego), reguły wykładni, logika prawnicza oraz intersubiektywnie kontrolowalne metody badawcze zachowują trwałość i decydują o naukowości prawoznawstwa."
+  },
+  {
+    "id": "r03_011",
+    "chapter": 3,
+    "question": "Zgodnie z polską koncepcją wielopłaszczyznowego badania prawa (rozwijaną m.in. przez K. Opałka i J. Wróblewskiego):",
+    "options": [
+      {"key": "A", "text": "Prawo jest zjawiskiem złożonym, które wymaga badania z kilku komplementarnych perspektyw metodologicznych."},
+      {"key": "B", "text": "Wyróżnia się m.in. płaszczyznę logiczno-językową, socjologiczną, psychologiczną oraz aksjologiczną."},
+      {"key": "C", "text": "Płaszczyzny badawcze wzajemnie się wykluczają, więc prawnik może wybrać wyłącznie jedną z nich i odrzucić pozostałe jako nienaukowe."},
+      {"key": "D", "text": "Podejście wielopłaszczyznowe sprzeciwia się redukcjonizmowi, czyli sprowadzaniu prawa wyłącznie do jednego jego wymiaru (np. samych przepisów albo samych przeżyć psychicznych)."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "Koncepcja wielopłaszczyznowości (K. Opałek, J. Wróblewski) zakłada, że prawo obejmuje wymiar językowy (normatywny), społeczny, psychologiczny i aksjologiczny, a pełne jego poznanie wymaga integracji tych płaszczyzn zamiast redukcjonizmu."
+  },
+  {
+    "id": "r03_012",
+    "chapter": 3,
+    "question": "Badanie prawa w płaszczyźnie logiczno-językowej polega przede wszystkim na:",
+    "options": [
+      {"key": "A", "text": "przeprowadzaniu badań ankietowych dotyczących stopnia zaufania obywateli do sądów,"},
+      {"key": "B", "text": "analizie tekstów prawnych jako zbioru wypowiedzi normatywnych oraz rekonstrukcji norm z przepisów,"},
+      {"key": "C", "text": "badaniu formalnych relacji między normami (niesprzeczności, spójności, zupełności systemu) oraz reguł wykładni i wnioskowań prawniczych,"},
+      {"key": "D", "text": "wyłącznie historycznej rekonstrukcji dawnych procesów karnych w starożytnym Rzymie."}
+    ],
+    "correct": ["B", "C"],
+    "explanation": "Płaszczyzna logiczno-językowa koncentruje się na języku prawnym i prawniczym, strukturze norm, wykładni tekstów aktów normatywnych oraz formalnych właściwościach systemu prawa (spójność, zupełność). Jest to główna płaszczyzna pracy dogmatyki prawa."
+  },
+  {
+    "id": "r03_013",
+    "chapter": 3,
+    "question": "Wskaż zdanie prawidłowo rozróżniające płaszczyznę socjologiczną i płaszczyznę psychologiczną w badaniu prawa:",
+    "options": [
+      {"key": "A", "text": "Płaszczyzna socjologiczna bada prawo jako zjawisko społeczne (m.in. jego genezę społeczną, prestiż i skuteczność w grupach), natomiast psychologiczna skupia się na indywidualnych przeżyciach psychicznych, postawach i motywacji związanej z normami prawnymi."},
+      {"key": "B", "text": "Płaszczyzna socjologiczna zajmuje się wyłącznie wykładnią językową kodeksów, a psychologiczna — hierarchią źródeł prawa w Konstytucji."},
+      {"key": "C", "text": "Obie płaszczyzny wykluczają stosowanie jakichkolwiek metod empirycznych."},
+      {"key": "D", "text": "Płaszczyzna psychologiczna zajmuje się wyłącznie badaniem budżetu państwa, a socjologiczna — wyłącznie analizą logiki formalnej."}
+    ],
+    "correct": ["A"],
+    "explanation": "Zarówno płaszczyzna socjologiczna, jak i psychologiczna mają charakter empiryczny: pierwsza ujmuje prawo jako fakt społeczny (oddziaływanie na zbiorowości, skuteczność, społeczne źródła prawa), druga zaś analizuje wymiar przeżyć psychicznych, świadomości prawnej i motywacyjnego oddziaływania norm na jednostki."
+  },
+  {
+    "id": "r03_014",
+    "chapter": 3,
+    "question": "Płaszczyzna aksjologiczna badań nad prawem dotyczy:",
+    "options": [
+      {"key": "A", "text": "wartości, które prawo chroni i realizuje (np. sprawiedliwość, wolność, równość, godność człowieka, bezpieczeństwo prawne),"},
+      {"key": "B", "text": "wyłącznie statystycznego pomiaru liczby rozpraw sądowych przeprowadzanych w ciągu roku,"},
+      {"key": "C", "text": "wyłącznie technicznych zasad redagowania numeracji artykułów i paragrafów w ustawie,"},
+      {"key": "D", "text": "oceny obowiązujących lub projektowanych regulacji prawnych z punktu widzenia przyjętych systemów wartości (np. moralnych czy konstytucyjnych)."}
+    ],
+    "correct": ["A", "D"],
+    "explanation": "Płaszczyzna aksjologiczna (wartościująca) obejmuje badanie wartości leżących u podstaw prawa oraz ocenianie prawa pozytywnego z punktu widzenia kryteriów słuszności, sprawiedliwości i praw człowieka."
+  },
+  {
+    "id": "r03_015",
+    "chapter": 3,
+    "question": "Które z poniższych stwierdzeń prawidłowo wyjaśnia rozróżnienie między wnioskami de lege lata a wnioskami de lege ferenda?",
+    "options": [
+      {"key": "A", "text": "Wnioski de lege lata to postulaty zmian przyszłego prawa, a wnioski de lege ferenda to opis prawa obecnie obowiązującego."},
+      {"key": "B", "text": "Oba pojęcia są synonimami i oznaczają wyłącznie wyroki wydane przez sądy w starożytnym Rzymie."},
+      {"key": "C", "text": "Wnioski de lege ferenda wiążą sądy powszechne z mocą ustawy bezpośrednio od chwili ich opublikowania w czasopiśmie naukowym."},
+      {"key": "D", "text": "Wnioski de lege lata odnoszą się do stanu prawa obecnie obowiązującego (jakie prawo jest), natomiast wnioski de lege ferenda stanowią postulaty dotyczące pożądanego kształtu przyszłego prawa (jakie prawo powinno być)."}
+    ],
+    "correct": ["D"],
+    "explanation": "De lege lata oznacza „z punktu widzenia prawa obowiązującego”, a de lege ferenda — „z punktu widzenia prawa, które powinno zostać ustanowione” (propozycje nowelizacji lub nowych rozwiązań prawnych, niemające same w sobie mocy wiążącej)."
+  },
+  {
+    "id": "r03_016",
+    "chapter": 3,
+    "question": "Metoda prawnoporównawcza (komparatystyka prawnicza) w badaniach nad prawem:",
+    "options": [
+      {"key": "A", "text": "polega na zestawianiu i analizowaniu całych systemów lub kultur prawnych (makrokomparatystyka) albo konkretnych instytucji prawnych z różnych państw (mikrokomparatystyka),"},
+      {"key": "B", "text": "może dostarczać ustawodawcy inspiracji legislacyjnych oraz wspierać procesy harmonizacji i unifikacji prawa (np. w ramach Unii Europejskiej),"},
+      {"key": "C", "text": "pozwala lepiej zrozumieć specyfikę i funkcjonowanie własnego porządku prawnego na tle rozwiązań zagranicznych,"},
+      {"key": "D", "text": "jest metodą zakazaną w naukach dogmatycznych, gdyż prawnikowi wolno badać wyłącznie przepisy jednego państwa."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "Komparatystyka prawnicza obejmuje makro- i mikrokomparatystykę; ma zarówno walor poznawczy (lepsze rozumienie własnego i obcych systemów), jak i praktyczny (przygotowywanie reform legislacyjnych, harmonizacja i ujednolicanie prawa)."
+  },
+  {
+    "id": "r03_017",
+    "chapter": 3,
+    "question": "W odniesieniu do metody historycznej w prawoznawstwie prawdziwe są twierdzenia, że:",
+    "options": [
+      {"key": "A", "text": "ma zastosowanie wyłącznie przy badaniu prawa państw starożytnych i nie ma żadnego znaczenia dla rozumienia współczesnych instytucji prawnych,"},
+      {"key": "B", "text": "pozwala prześledzić genezę, ciągłość oraz przemiany instytucji i pojęć prawnych w czasie,"},
+      {"key": "C", "text": "zastępuje całkowicie wykładnię językową w procesie stosowania obowiązujących ustaw,"},
+      {"key": "D", "text": "może pełnić funkcję pomocniczą w wykładni prawa (np. poprzez analizę materiałów legislacyjnych i wcześniejszych wersji przepisów)."}
+    ],
+    "correct": ["B", "D"],
+    "explanation": "Metoda historyczna służy badaniu rozwoju prawa w czasie (nauk historycznoprawnych), a także pomaga w zrozumieniu współczesnych instytucji prawnych i bywa wykorzystywana pomocniczo przy wykładni (wykładnia historyczna), choć nie zastępuje wykładni językowej."
+  },
+  {
+    "id": "r03_018",
+    "chapter": 3,
+    "question": "Polityka prawa (rozwijana m.in. przez Leona Petrażyckiego) jest dyscypliną, której głównym celem jest:",
+    "options": [
+      {"key": "A", "text": "prowadzenie kampanii wyborczych przez partie polityczne,"},
+      {"key": "B", "text": "wyłącznie opis dawnych ustrojów politycznych bez formułowania zaleceń na przyszłość,"},
+      {"key": "C", "text": "formułowanie — w oparciu o wiedzę naukową o działaniu prawa — racjonalnych wskazań co do doboru środków prawnych pozwalających skutecznie osiągać założone cele społeczne,"},
+      {"key": "D", "text": "zastąpienie wszystkich sądów organami administracji rządowej."}
+    ],
+    "correct": ["C"],
+    "explanation": "Polityka prawa jest nauką praktyczną (stosowaną), zajmującą się racjonalnym projektowaniem prawa: wskazuje, jakie regulacje prawne należy przyjąć, aby skutecznie i przy akceptowalnych kosztach społecznych realizować założone cele (np. ograniczenie przestępczości, poprawę bezpieczeństwa obrotu)."
+  }
+]

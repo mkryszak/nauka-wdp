@@ -1,0 +1,288 @@
+[
+  {
+    "id": "r10_001",
+    "chapter": 10,
+    "question": "Do podstawowych reguł kolizyjnych pierwszego stopnia służących usuwaniu sprzeczności norm w systemie prawa należą:",
+    "options": [
+      {"key": "A", "text": "reguła hierarchiczna: lex superior derogat legi inferiori,"},
+      {"key": "B", "text": "reguła chronologiczna: lex posterior derogat legi priori,"},
+      {"key": "C", "text": "reguła merytoryczna (treściowa): lex specialis derogat legi generali,"},
+      {"key": "D", "text": "reguła, zgodnie z którą akt niższej rangi uchyla wcześniejszy akt wyższej rangi."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "Akt niższej rangi nigdy nie może uchylić aktu wyższej rangi — reguła chronologiczna działa wyłącznie między aktami równej rangi (albo gdy późniejszy akt ma rangę wyższą)."
+  },
+  {
+    "id": "r10_002",
+    "chapter": 10,
+    "question": "Reguła kolizyjna drugiego stopnia „lex posterior generalis non derogat legi priori speciali” oznacza, że:",
+    "options": [
+      {"key": "A", "text": "Późniejsza norma ogólna co do zasady nie uchyla wcześniejszej normy szczególnej."},
+      {"key": "B", "text": "Wcześniejsza norma ogólna zawsze uchyla późniejszą normę szczególną."},
+      {"key": "C", "text": "W zbiegu reguły chronologicznej i merytorycznej pierwszeństwo przyznaje się z reguły normie szczególnej, chyba że prawodawca wyraźnie postanowi inaczej."},
+      {"key": "D", "text": "Konstytucja nie może uchylić wcześniejszej ustawy szczególnej."}
+    ],
+    "correct": ["A", "C"],
+    "explanation": "Zasada ta rozstrzyga kolizję między regułą chronologiczną a merytoryczną (przy normach tej samej rangi): późniejsza norma ogólna nie uchyla milcząco wcześniejszej normy szczególnej. Nie dotyczy to relacji hierarchicznej (Konstytucja jako lex superior ma pierwszeństwo przed ustawą)."
+  },
+  {
+    "id": "r10_003",
+    "chapter": 10,
+    "question": "W odniesieniu do luk w prawie prawdziwe są następujące twierdzenia:",
+    "options": [
+      {"key": "A", "text": "Luka konstrukcyjna (techniczna) występuje np. wtedy, gdy prawo przewiduje dokonanie czynności konwencjonalnej lub powołanie organu, lecz brakuje przepisów określających procedurę."},
+      {"key": "B", "text": "Luka aksjologiczna (pozorna) wynika z oceny, że pewien stan rzeczy powinien być uregulowany (lub uregulowany inaczej), choć na gruncie obowiązujących norm nie ma braku uniemożliwiającego stosowanie prawa."},
+      {"key": "C", "text": "Luki aksjologiczne powinny być wypełniane przede wszystkim w drodze interwencji prawodawcy (de lege ferenda), a nie dowolnego prawotwórstwa sądów."},
+      {"key": "D", "text": "W prawie karnym materialnym dopuszczalne jest swobodne wypełnianie luk na niekorzyść sprawcy za pomocą analogii."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "W prawie karnym materialnym obowiązuje zakaz stosowania analogii na niekorzyść oskarżonego (wynikający z zasady nullum crimen sine lege). Luki konstrukcyjne (rzeczywiste) różnią się od luk aksjologicznych (pozornych)."
+  },
+  {
+    "id": "r10_004",
+    "chapter": 10,
+    "question": "Wyróżniając prawo publiczne i prawo prywatne, w nauce prawa stosuje się tradycyjnie następujące kryteria:",
+    "options": [
+      {"key": "A", "text": "kryterium interesu (Ulpiana) — ochrona interesu publicznego (państwa) vs interesu poszczególnych jednostek,"},
+      {"key": "B", "text": "kryterium podmiotowe — udział organu władzy publicznej w stosunku prawnym,"},
+      {"key": "C", "text": "kryterium metody regulacji — władcze podporządkowanie vs równorzędność stron i autonomia woli,"},
+      {"key": "D", "text": "kryterium objętości aktu — akty liczące ponad 100 artykułów należą wyłącznie do prawa publicznego."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "Wyróżnia się trzy główne kryteria podziału na prawo publiczne i prywatne: interesu (Ulpian), podmiotowe oraz metody regulacji (współcześnie uznawane za najbardziej operatywne). Podział ten nie jest jednak całkowicie ostry (zjawisko publicyzacji prawa prywatnego)."
+  },
+  {
+    "id": "r10_005",
+    "chapter": 10,
+    "question": "W teorii prawa rozróżnia się pojęcie konkretnego systemu prawa oraz typu systemu prawa. Prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "system konkretny to zbiór norm prawnych obowiązujących w danym państwie w określonym czasie (np. współczesny system prawa polskiego),"},
+      {"key": "B", "text": "typ systemu prawa oznacza wyłącznie zbiór ustaw uchwalonych podczas jednej kadencji parlamentu,"},
+      {"key": "C", "text": "każde państwo na świecie tworzy całkowicie odrębny, niepowtarzalny typ systemu prawa bez cech wspólnych z innymi porządkami,"},
+      {"key": "D", "text": "typ systemu prawa (rodzina prawna) jest kategorią uogólniającą systemy o wspólnych cechach i tradycji (np. system prawa stanowionego — civil law oraz system common law)."}
+    ],
+    "correct": ["A", "D"],
+    "explanation": "System konkretny odnosi się do prawa obowiązującego w konkretnym państwie i czasie (np. prawo polskie w XXI w.), natomiast typ systemu prawa (kultura lub rodzina prawna) grupuje systemy wykazujące wspólne cechy strukturalne i historyczne."
+  },
+  {
+    "id": "r10_006",
+    "chapter": 10,
+    "question": "W nawiązaniu do koncepcji Hansa Kelsena (system statyczny i system dynamiczny) prawdziwe są twierdzenia, że:",
+    "options": [
+      {"key": "A", "text": "w systemie statycznym (typowym dla systemów moralnych) normy niższego rzędu wynikają treściowo z norm wyższego rzędu (więzi treściowe),"},
+      {"key": "B", "text": "w systemie dynamicznym (typowym dla prawa) o obowiązywaniu normy niższej decyduje jej ustanowienie przez kompetentny organ upoważniony przez normę wyższą (więzi kompetencyjne),"},
+      {"key": "C", "text": "według H. Kelsena współczesne systemy prawa pozytywnego są czystymi systemami statycznymi, całkowicie pozbawionymi więzi kompetencyjnych,"},
+      {"key": "D", "text": "współczesne systemy prawa mają w istocie charakter mieszany (dynamiczno-statyczny), ponieważ łączą więzi kompetencyjne z wymogiem treściowej zgodności z normami wyższego rzędu."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "Kelsen przeciwstawiał systemy statyczne (oparte na więziach treściowych) systemom dynamicznym (opartym na więziach kompetencyjnych). Współczesne demokratyczne systemy prawa łączą oba elementy: wymagają zarówno kompetencji organu, jak i zgodności treściowej (np. z Konstytucją)."
+  },
+  {
+    "id": "r10_007",
+    "chapter": 10,
+    "question": "Do podstawowych cech (postulatów) idealnego systemu prawa omawianych w podręczniku należą:",
+    "options": [
+      {"key": "A", "text": "zupełność — dążenie do braku luk i zapewnienia możliwości rozstrzygania spraw prawnych,"},
+      {"key": "B", "text": "spójność (niesprzeczność) — eliminowanie niezgodności norm za pomocą reguł kolizyjnych i spójnej aksjologii,"},
+      {"key": "C", "text": "hierarchiczność (zróżnicowanie pionowe) — uporządkowanie aktów normatywnych według ich mocy prawnej,"},
+      {"key": "D", "text": "zróżnicowanie poziome — podział systemu prawa na gałęzie prawa."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "System prawa charakteryzuje się czterema kluczowymi cechami (postulatami): zupełnością, spójnością (niesprzecznością), zróżnicowaniem pionowym (hierarchicznością) oraz zróżnicowaniem poziomym (podziałem na gałęzie)."
+  },
+  {
+    "id": "r10_008",
+    "chapter": 10,
+    "question": "Porównując dwa główne współczesne typy systemów prawa — kulturę prawa stanowionego (civil law) oraz kulturę common law — należy wskazać, że:",
+    "options": [
+      {"key": "A", "text": "w systemie civil law podstawowym źródłem prawa są akty normatywne (zwłaszcza ustawy i kodeksy), a sądy co do zasady stosują prawo, lecz go nie stanowią,"},
+      {"key": "B", "text": "w systemie common law ogromną rolę jako źródło prawa odgrywają wiążące precedensy sądowe (zasada stare decisis), przy mniejszym znaczeniu całościowych kodyfikacji,"},
+      {"key": "C", "text": "w państwach kultury common law parlament nigdy nie uchwala żadnych ustaw (statute law),"},
+      {"key": "D", "text": "współcześnie obserwuje się stopniowe zbliżanie obu kultur prawnych — wzrost znaczenia ustawodawstwa w państwach common law oraz roli orzecznictwa sądów najwyższych w państwach civil law."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "System civil law (kontynentalny) opiera się na prymacie prawa stanowionego i kodyfikacji, natomiast common law (anglosaski) na wiążącym precedensie (stare decisis), choć prawo stanowione (statute law) również w nim obowiązuje i stale zyskuje na znaczeniu."
+  },
+  {
+    "id": "r10_009",
+    "chapter": 10,
+    "question": "W teorii prawa wyróżnia się trzy podstawowe rodzaje niezgodności norm w systemie prawa:",
+    "options": [
+      {"key": "A", "text": "niezgodność estetyczną — zachodzącą wówczas, gdy dwa przepisy różnią się długością zdań,"},
+      {"key": "B", "text": "sprzeczność logiczną — np. gdy w tych samych okolicznościach jedna norma zakazuje adresatowi określonego czynu, a druga wyraźnie mu na ten czyn zezwala,"},
+      {"key": "C", "text": "przeciwieństwo logiczne — gdy dwie normy nakazują adresatowi zachowania wzajemnie się wykluczające (których nie da się jednocześnie spełnić, choć można naruszyć obie),"},
+      {"key": "D", "text": "niezgodność prakseologiczną — gdy realizacja jednej normy unicestwia lub niweczy skutek (cel) realizacji drugiej normy."}
+    ],
+    "correct": ["B", "C", "D"],
+    "explanation": "Podręcznik (za Z. Ziembińskim) wyróżnia niezgodność logiczną w postaci sprzeczności i przeciwieństwa oraz niezgodność prakseologiczną (skutki realizacji jednej normy niweczą sens realizacji drugiej)."
+  },
+  {
+    "id": "r10_010",
+    "chapter": 10,
+    "question": "Która z poniższych par norm stanowi przykład niezgodności prakseologicznej (w odróżnieniu od sprzeczności lub przeciwieństwa logicznego)?",
+    "options": [
+      {"key": "A", "text": "Jedna norma nakazuje w tych samych okolicznościach złożyć wniosek do urzędu, a druga wyraźnie zakazuje złożenia tego samego wniosku."},
+      {"key": "B", "text": "Jedna norma nakazuje adresatowi przebywać o godz. 12:00 w Warszawie, a druga nakazuje mu przebywać o tej samej godzinie w Krakowie."},
+      {"key": "C", "text": "Jedna norma nakazuje pracownikowi o godz. 8:00 otworzyć okna w celu wywietrzenia pomieszczenia, a druga nakazuje mu natychmiast zamknąć te okna, przez co skutek wykonania pierwszej normy zostaje zniweczony."},
+      {"key": "D", "text": "Jedna norma reguluje wysokość podatku dochodowego, a druga zasady dziedziczenia ustawowego w Kodeksie cywilnym."}
+    ],
+    "correct": ["C"],
+    "explanation": "Opcja C to klasyczny przykład niezgodności prakseologicznej (obie normy da się formalnie spełnić, lecz wykonanie drugiej niweczy cel pierwszej). Opcja A ilustruje sprzeczność logiczną, opcja B — przeciwieństwo logiczne, a w opcji D nie zachodzi niezgodność."
+  },
+  {
+    "id": "r10_011",
+    "chapter": 10,
+    "question": "Rozstrzygając kolizje norm za pomocą reguł kolizyjnych pierwszego i drugiego stopnia w polskim systemie prawa, należy przyjąć, że:",
+    "options": [
+      {"key": "A", "text": "w razie niezgodności między wcześniejszą ustawą a późniejszym rozporządzeniem wykonawczym pierwszeństwo ma wcześniejsza ustawa (reguła hierarchiczna przed chronologiczną),"},
+      {"key": "B", "text": "w razie niezgodności między wcześniejszym rozporządzeniem o charakterze szczególnym a późniejszą ustawą o charakterze ogólnym pierwszeństwo ma późniejsza ustawa (reguła hierarchiczna przed merytoryczną),"},
+      {"key": "C", "text": "w razie niezgodności między dwiema ustawami o tym samym zakresie regulacji uchwalonymi w różnych latach pierwszeństwo ma co do zasady ustawa późniejsza (lex posterior derogat legi priori),"},
+      {"key": "D", "text": "w razie niezgodności między Konstytucją RP z 1997 r. a ustawą z 2024 r. pierwszeństwo ma ustawa z 2024 r. jako akt późniejszy."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "Reguła hierarchiczna (lex superior) ma zawsze pierwszeństwo przed regułą chronologiczną i merytoryczną — dlatego ustawa wyprzedza rozporządzenie, a Konstytucja wyprzedza każdą późniejszą ustawę. Między aktami równej rangi o tym samym zakresie działa reguła chronologiczna."
+  },
+  {
+    "id": "r10_012",
+    "chapter": 10,
+    "question": "Zastosowanie merytorycznej reguły kolizyjnej „lex specialis derogat legi generali” skutkuje tym, że:",
+    "options": [
+      {"key": "A", "text": "norma ogólna traci moc obowiązującą w całym systemie prawa i zostaje usunięta z Dziennika Ustaw,"},
+      {"key": "B", "text": "norma szczególna traci moc obowiązującą na rzecz normy ogólnej,"},
+      {"key": "C", "text": "obie normy tracą moc obowiązującą i powstaje luka konstrukcyjna,"},
+      {"key": "D", "text": "norma ogólna nadal obowiązuje, lecz jej zastosowanie zostaje wyłączone w węższym zakresie uregulowanym przez normę szczególną."}
+    ],
+    "correct": ["D"],
+    "explanation": "Wbrew dosłownemu brzmieniu słowa „derogat”, reguła lex specialis nie usuwa normy ogólnej z systemu prawa — ogranicza jedynie jej zakres zastosowania na rzecz regulacji szczególnej."
+  },
+  {
+    "id": "r10_013",
+    "chapter": 10,
+    "question": "W rozważaniach nad postulatem zupełności systemu prawa oraz obszarami nieuregulowanymi przez prawo prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "zupełność kwalifikacyjna oznacza możliwość zakwalifikowania każdego rozpatrywanego zachowania jako nakazanego, zakazanego albo dozwolonego (prawnie indyferentnego) na gruncie norm systemu,"},
+      {"key": "B", "text": "zupełność decyzyjna (proceduralna) wyraża zakaz odmowy rozstrzygnięcia sprawy prawnej przez sąd z powodu niejasności lub braku wyraźnego przepisu (zakaz non liquet),"},
+      {"key": "C", "text": "każde zachowanie nieuregulowane przez prawo (obszar prawnie indyferentny, np. sposób spędzania wolnego czasu) stanowi lukę konstrukcyjną wymagającą niezwłocznej interwencji sądu,"},
+      {"key": "D", "text": "luka logiczna (kolizyjna) wiąże się w teorii prawa ze sprzecznością między obowiązującymi normami, której usunięciu służą reguły kolizyjne."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "Teoria prawa odróżnia zupełność kwalifikacyjną (kwalifikacja zachowań) od zupełności decyzyjnej (zakaz non liquet). Obszar prawnie indyferentny (przestrzeń wolna od regulacji) nie stanowi luki w prawie, natomiast luka logiczna (kolizyjna) dotyczy sprzeczności norm."
+  },
+  {
+    "id": "r10_014",
+    "chapter": 10,
+    "question": "W polskim porządku prawnym bezwzględny zakaz wypełniania luk w drodze analogii na niekorzyść jednostki dotyczy w szczególności:",
+    "options": [
+      {"key": "A", "text": "prawa cywilnego w zakresie umów nienazwanych,"},
+      {"key": "B", "text": "prawa handlowego w zakresie wykładni umów spółek,"},
+      {"key": "C", "text": "prawa karnego materialnego (zasada nullum crimen sine lege) oraz prawa podatkowego w zakresie nakładania obowiązków daninowych,"},
+      {"key": "D", "text": "prawa pracy w zakresie wykładni na korzyść pracownika."}
+    ],
+    "correct": ["C"],
+    "explanation": "Analogia (analogia legis i analogia iuris) jest dopuszczalna m.in. w prawie cywilnym, natomiast w prawie karnym materialnym i w prawie podatkowym obowiązuje zakaz stosowania analogii na niekorzyść oskarżonego lub podatnika (tzw. zakaz analogii in malam partem)."
+  },
+  {
+    "id": "r10_015",
+    "chapter": 10,
+    "question": "W odniesieniu do podziału systemu prawa na gałęzie prawa w Polsce prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "podstawowymi kryteriami wyodrębniania gałęzi są przedmiot regulacji (rodzaj stosunków społecznych) oraz metoda regulacji,"},
+      {"key": "B", "text": "pomocniczym kryterium bywa także kryterium podmiotowe (szczególna kategoria adresatów norm),"},
+      {"key": "C", "text": "do podstawowych gałęzi prawa w Polsce należą m.in. prawo konstytucyjne, administracyjne, karne, cywilne, rodzinne, pracy i finansowe,"},
+      {"key": "D", "text": "podział na gałęzie ewoluuje historycznie, a współcześnie rozwijają się tzw. gałęzie kompleksowe (np. prawo ochrony środowiska, prawo medyczne)."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Wszystkie cztery stwierdzenia oddają podręcznikowe ujęcie poziomego zróżnicowania systemu prawa — kryteriów wyodrębniania gałęzi, katalogu głównych gałęzi oraz rozwoju regulacji kompleksowych."
+  },
+  {
+    "id": "r10_016",
+    "chapter": 10,
+    "question": "Wśród podstawowych metod regulacji prawnej wyróżnianych przy podziale na gałęzie prawa prawdziwe są charakterystyki:",
+    "options": [
+      {"key": "A", "text": "metoda cywilistyczna opiera się na równorzędności stron stosunku prawnego i autonomii ich woli,"},
+      {"key": "B", "text": "metoda administracyjnoprawna opiera się na stosunku władczego podporządkowania, w którym organ jednostronnie rozstrzyga o prawach i obowiązkach adresata,"},
+      {"key": "C", "text": "metoda karnoprawna polega na swobodnym negocjowaniu rodzaju przestępstw w umowach między obywatelami,"},
+      {"key": "D", "text": "metoda cywilistyczna zakłada zawsze jednostronne narzucenie obowiązków przez organ administracji w drodze decyzji."}
+    ],
+    "correct": ["A", "B"],
+    "explanation": "Wyróżnia się trzy zasadnicze metody regulacji: cywilistyczną (równorzędność i autonomia woli), administracyjnoprawną (władztwo i podporządkowanie) oraz karnoprawną/penalną (zakazy i nakazy obwarowane sankcjami karnymi)."
+  },
+  {
+    "id": "r10_017",
+    "chapter": 10,
+    "question": "W odniesieniu do zjawiska publicyzacji prawa prywatnego oraz współczesnej granicy między prawem publicznym a prywatnym prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "współczesne państwa demokratyczne całkowicie zlikwidowały prawo cywilne i własność prywatną,"},
+      {"key": "B", "text": "w dziedziny tradycyjnie zaliczane do prawa prywatnego coraz szerzej wkraczają regulacje bezwzględnie wiążące (ius cogens) oraz instrumenty nadzoru państwa (np. w ochronie konsumentów czy prawie pracy),"},
+      {"key": "C", "text": "podział na prawo publiczne i prywatne został sformułowany dopiero w XX wieku w systemie common law,"},
+      {"key": "D", "text": "współczesna granica między prawem publicznym a prawem prywatnym ma charakter nieostry i przenikający się."}
+    ],
+    "correct": ["B", "D"],
+    "explanation": "Choć rozróżnienie prawa publicznego i prywatnego wywodzi się z prawa rzymskiego (Ulpian), dziś podział ten nie jest całkowicie rozłączny — obserwuje się zarówno publicyzację prawa prywatnego, jak i prywatyzację wybranych sfer zadań publicznych."
+  },
+  {
+    "id": "r10_018",
+    "chapter": 10,
+    "question": "W zestawieniu prawa materialnego i prawa procesowego (formalnego) prawdziwe są twierdzenia, że:",
+    "options": [
+      {"key": "A", "text": "prawo materialne określa bezpośrednio uprawnienia i obowiązki podmiotów oraz sankcje za ich naruszenie (np. Kodeks cywilny, Kodeks karny),"},
+      {"key": "B", "text": "normy prawa procesowego mogą być stanowione wyłącznie w rozporządzeniach wykonawczych, nigdy w ustawach,"},
+      {"key": "C", "text": "prawo procesowe określa tryb postępowania przed organami państwa (sądami, organami administracji) służący realizacji i ochronie norm prawa materialnego,"},
+      {"key": "D", "text": "prawo procesowe pełni rolę służebną wobec prawa materialnego, ale zawiera również istotne samodzielne gwarancje (np. prawo do obrony i sprawiedliwego procesu)."}
+    ],
+    "correct": ["A", "C", "D"],
+    "explanation": "Prawo materialne wyznacza treść praw i obowiązków, natomiast prawo procesowe (formalne — np. k.p.c., k.p.k., k.p.a., p.p.s.a., będące ustawami) reguluje procedurę ich dochodzenia, ochrony i egzekwowania."
+  },
+  {
+    "id": "r10_019",
+    "chapter": 10,
+    "question": "W odniesieniu do relacji między prawem krajowym a prawem międzynarodowym publicznym prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "na gruncie Konstytucji RP (art. 9 i art. 87 ust. 1) Rzeczpospolita Polska przestrzega wiążącego ją prawa międzynarodowego, a ratyfikowane umowy międzynarodowe są częścią krajowego porządku prawnego,"},
+      {"key": "B", "text": "koncepcja dualistyczna zakłada, że prawo międzynarodowe i prawo krajowe tworzą jeden jednolity system prawny,"},
+      {"key": "C", "text": "w Polsce umowa międzynarodowa ratyfikowana za uprzednią zgodą wyrażoną w ustawie ma niższą moc prawną niż zwykła ustawa,"},
+      {"key": "D", "text": "prawo międzynarodowe publiczne wiąże wyłącznie osoby fizyczne i nie nakłada żadnych obowiązków na państwa."}
+    ],
+    "correct": ["A"],
+    "explanation": "Koncepcja jedności obu porządków to monizm (dualizm traktuje je jako dwa odrębne systemy). Zgodnie z art. 91 ust. 2 Konstytucji RP umowa ratyfikowana za uprzednią zgodą wyrażoną w ustawie ma pierwszeństwo przed ustawą."
+  },
+  {
+    "id": "r10_020",
+    "chapter": 10,
+    "question": "W odniesieniu do prawa Unii Europejskiej i jego relacji z prawem polskim prawdziwe są twierdzenia, że:",
+    "options": [
+      {"key": "A", "text": "prawo UE dzieli się na prawo pierwotne (m.in. traktaty założycielskie i Karta Praw Podstawowych) oraz prawo wtórne (pochodne, m.in. rozporządzenia, dyrektywy i decyzje),"},
+      {"key": "B", "text": "zasada pierwszeństwa (prymatu) prawa UE nakazuje sądowi krajowemu w razie kolizji odmówić zastosowania przepisu krajowego i zastosować bezpośrednio skuteczną normę unijną,"},
+      {"key": "C", "text": "zasada bezpośredniego skutku pozwala jednostkom powoływać się przed sądami krajowymi na jasne, precyzyjne i bezwarunkowe normy prawa UE,"},
+      {"key": "D", "text": "art. 91 ust. 3 Konstytucji RP stanowi, że prawo stanowione przez organizację międzynarodową (jeżeli wynika to z ratyfikowanej umowy ją konstytuującej) jest stosowane bezpośrednio, mając pierwszeństwo w przypadku kolizji z ustawami."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Wszystkie cztery stwierdzenia prawidłowo opisują strukturę prawa UE oraz zasady jego pierwszeństwa i bezpośredniego skutku w polskim systemie prawnym."
+  },
+  {
+    "id": "r10_021",
+    "chapter": 10,
+    "question": "Porównując rozporządzenie i dyrektywę w prawie wtórnym Unii Europejskiej, należy wskazać, że:",
+    "options": [
+      {"key": "A", "text": "dyrektywa UE jest aktem całkowicie niewiążącym i ma jedynie charakter politycznej rekomendacji,"},
+      {"key": "B", "text": "rozporządzenie UE wymaga każdorazowej implementacji (transpozycji) do prawa krajowego w drodze odrębnej ustawy parlamentu,"},
+      {"key": "C", "text": "rozporządzenie UE ma zasięg ogólny, wiąże w całości i jest bezpośrednio stosowane we wszystkich państwach członkowskich,"},
+      {"key": "D", "text": "dyrektywa UE wiąże państwa członkowskie co do rezultatu, pozostawiając organom krajowym wybór formy i środków jej wdrożenia (transpozycji)."}
+    ],
+    "correct": ["C", "D"],
+    "explanation": "Zgodnie z art. 288 TFUE rozporządzenie wiąże w całości i jest bezpośrednio stosowane bez transpozycji, natomiast dyrektywa wiąże co do zamierzonego rezultatu i wymaga wdrożenia do porządku krajowego w określonym terminie."
+  },
+  {
+    "id": "r10_022",
+    "chapter": 10,
+    "question": "W dyskusji nad zupełnością systemu prawa reguła „co nie jest przez prawo zakazane, jest dozwolone”:",
+    "options": [
+      {"key": "A", "text": "odnosi się przede wszystkim do organów władzy publicznej, które mogą podejmować dowolne działania niewymienione w ustawach,"},
+      {"key": "B", "text": "dotyczy sfery wolności obywateli (jednostek), podczas gdy wobec organów władzy publicznej obowiązuje zasada legalizmu (działanie wyłącznie na podstawie i w granicach prawa),"},
+      {"key": "C", "text": "wyklucza istnienie jakichkolwiek norm nakazujących i zakazujących w demokratycznym państwie prawnym,"},
+      {"key": "D", "text": "jest zasadą prawa karnego nakazującą sądowi wymierzać kary za czyny nieopisane w ustawie."}
+    ],
+    "correct": ["B"],
+    "explanation": "W demokratycznym państwie prawnym sfera aktywności jednostki podlega domniemaniu wolności (co nie jest zakazane, jest dozwolone), natomiast organy władzy publicznej mogą działać wyłącznie w ramach przyznanych im kompetencji (art. 7 Konstytucji RP)."
+  }
+]

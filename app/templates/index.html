@@ -1,0 +1,141 @@
+{% extends "base.html" %}
+{% block title %}Spis działów — Wstęp do prawoznawstwa (WPiA UW){% endblock %}
+{% block breadcrumb %}Strona główna &raquo; Spis działów podręcznika{% endblock %}
+
+{% block content %}
+<div class="quick-actions">
+    <div class="action-card">
+        <h3>Egzamin próbny (symulacja)</h3>
+        <p>Losowa pula pytań z wybranych lub wszystkich rozdziałów, opcjonalny limit czasu i protokół z oceną.</p>
+        <a href="{{ url_for('main.exam_config') }}" class="btn btn-primary">Skonfiguruj egzamin &raquo;</a>
+    </div>
+
+    <div class="action-card">
+        <h3>Nauka — cały materiał</h3>
+        <p>Rozwiązuj wszystkie pytania z bazy ({{ nav_total_questions }} pyt.) z natychmiastowym sprawdzeniem i komentarzem.</p>
+        <form action="{{ url_for('main.start_study') }}" method="post">
+            <input type="hidden" name="shuffle_questions" value="1">
+            <input type="hidden" name="shuffle_options" value="1">
+            <button type="submit" class="btn">Rozpocznij naukę &raquo;</button>
+        </form>
+    </div>
+
+    <div class="action-card">
+        <h3>Powtórka błędnych pytań</h3>
+        <p>
+            {% if nav_mistakes_count > 0 %}
+                Masz obecnie <strong>{{ nav_mistakes_count }}</strong> pyt. z wynikiem 0 pkt w ostatnim podejściu.
+            {% else %}
+                Brak zaległych błędnych pytań — dobra robota lub pora rozwiązać pierwszy dział!
+            {% endif %}
+        </p>
+        <form action="{{ url_for('main.start_mistakes') }}" method="post">
+            <button type="submit" class="btn {% if nav_mistakes_count > 0 %}btn-danger{% endif %}" {% if nav_mistakes_count == 0 %}disabled{% endif %}>
+                Powtórz błędne ({{ nav_mistakes_count }})
+            </button>
+        </form>
+    </div>
+</div>
+
+<h2>Spis rozdziałów — Chauvin, Stawecki, Winczorek</h2>
+
+<table class="classic-table">
+    <thead>
+        <tr>
+            <th style="width: 70px;" class="text-center">Rozdział</th>
+            <th>Tytuł rozdziału</th>
+            <th style="width: 75px;" class="text-center">Pytań</th>
+            <th style="width: 110px;" class="text-center">Opanowane</th>
+            <th style="width: 95px;" class="text-center">Skuteczność</th>
+            <th style="width: 195px;" class="text-center">Akcje</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for part in parts %}
+            <tr class="part-row">
+                <td colspan="6">CZĘŚĆ {{ part.roman }}. {{ part.title }}</td>
+            </tr>
+            {% for ch in part.chapters %}
+                <tr>
+                    <td class="text-center"><strong>Rozdz. {{ ch.roman }}</strong></td>
+                    <td>
+                        <a href="{{ url_for('main.chapter_detail', chapter_id=ch.id) }}"><strong>{{ ch.title }}</strong></a>
+                        {% if ch.wrong > 0 %}
+                            <span class="tag tag-bad">błędy: {{ ch.wrong }}</span>
+                        {% endif %}
+                    </td>
+                    <td class="text-center">{{ ch.total }}</td>
+                    <td class="text-center">
+                        {% if ch.total > 0 %}
+                            <strong>{{ ch.mastered }}</strong> / {{ ch.total }}
+                        {% else %}
+                            <span class="muted">0</span>
+                        {% endif %}
+                    </td>
+                    <td class="text-center">
+                        {% if ch.accuracy is not none %}
+                            <span class="tag {% if ch.accuracy >= 80 %}tag-ok{% elif ch.accuracy >= 60 %}tag-warn{% else %}tag-bad{% endif %}">
+                                {{ ch.accuracy }}%
+                            </span>
+                        {% else %}
+                            <span class="muted">—</span>
+                        {% endif %}
+                    </td>
+                    <td class="text-center">
+                        <form action="{{ url_for('main.start_study') }}" method="post" class="form-inline">
+                            <input type="hidden" name="chapter_id" value="{{ ch.id }}">
+                            <input type="hidden" name="shuffle_questions" value="1">
+                            <input type="hidden" name="shuffle_options" value="1">
+                            <button type="submit" class="btn btn-primary btn-sm" {% if ch.total == 0 %}disabled{% endif %}>Ucz się</button>
+                        </form>
+                        <a href="{{ url_for('main.chapter_detail', chapter_id=ch.id) }}" class="btn btn-sm">Podgląd</a>
+                    </td>
+                </tr>
+            {% endfor %}
+        {% endfor %}
+    </tbody>
+</table>
+
+{% if recent_sessions %}
+<div class="panel">
+    <div class="panel-header">
+        <span>Ostatnie sesje nauki i egzaminy</span>
+        <a href="{{ url_for('main.stats') }}" style="font-size: 11px; font-weight: normal;">Zobacz całą historię &raquo;</a>
+    </div>
+    <div class="panel-body" style="padding: 0;">
+        <table class="classic-table" style="margin: 0; border: none;">
+            <thead>
+                <tr>
+                    <th>Data (UTC)</th>
+                    <th>Zakres / Tryb</th>
+                    <th class="text-center" style="width: 110px;">Wynik</th>
+                    <th class="text-center" style="width: 120px;">Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for s in recent_sessions %}
+                <tr>
+                    <td style="width: 150px;">{{ s.started_at }}</td>
+                    <td>{{ s.title }}</td>
+                    <td class="text-center">
+                        {% if s.finished_at %}
+                            <strong>{{ s.score }} / {{ s.total }}</strong>
+                        {% else %}
+                            <span class="muted">w trakcie</span>
+                        {% endif %}
+                    </td>
+                    <td class="text-center">
+                        {% if s.finished_at %}
+                            <a href="{{ url_for('main.session_result', session_id=s.id) }}" class="btn btn-sm">Protokół</a>
+                        {% else %}
+                            <a href="{{ url_for('main.view_session', session_id=s.id) }}" class="btn btn-primary btn-sm">Kontynuuj</a>
+                        {% endif %}
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endif %}
+{% endblock %}

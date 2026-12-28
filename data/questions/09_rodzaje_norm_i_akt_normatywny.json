@@ -1,0 +1,288 @@
+[
+  {
+    "id": "r09_001",
+    "chapter": 9,
+    "question": "Ze względu na stopień wiążącego charakteru i zakres swobody stron w kształtowaniu swojej sytuacji prawnej wyróżnia się:",
+    "options": [
+      {"key": "A", "text": "normy bezwzględnie wiążące (ius cogens), których zastosowania strony nie mogą wyłączyć ani zmienić w drodze umowy,"},
+      {"key": "B", "text": "normy względnie wiążące (ius dispositivum), które znajdują zastosowanie, o ile strony nie uregulowały danej kwestii odmiennie,"},
+      {"key": "C", "text": "normy semiimperatywne (jednostronnie bezwzględnie wiążące), które dopuszczają odstępstwo wyłącznie na korzyść strony słabszej (np. pracownika lub konsumenta),"},
+      {"key": "D", "text": "normy ius cogens jako typowe wyłącznie dla prawa cywilnego, przy całkowitym ich braku w prawie karnym."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "W prawie karnym i administracyjnym dominują normy ius cogens, natomiast w prawie cywilnym (zwłaszcza w zobowiązaniach) szeroko występują normy ius dispositivum, a w prawie pracy i konsumenckim — semiimperatywne."
+  },
+  {
+    "id": "r09_002",
+    "chapter": 9,
+    "question": "Które z poniższych stwierdzeń trafnie charakteryzują relację między przepisem prawnym a normą prawną?",
+    "options": [
+      {"key": "A", "text": "Przepis prawny jest jednostką redakcyjną tekstu aktu normatywnego (np. artykułem, paragrafem, ustępem)."},
+      {"key": "B", "text": "Z jednego przepisu prawnego można niekiedy wyinterpretować więcej niż jedną normę prawną."},
+      {"key": "C", "text": "Często dopiero zespół kilku przepisów pozwala na odtworzenie jednej pełnej normy prawnej."},
+      {"key": "D", "text": "Pojęcia „przepis prawny” i „norma prawna” są w teorii prawa synonimami o identycznym znaczeniu."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "Rozróżnienie przepisu (jednostki redakcyjnej tekstu) i normy (zrekonstruowanej z tekstu reguły postępowania) jest fundamentalne w polskiej teorii prawa. Relacja między nimi nie jest relacją 1:1."
+  },
+  {
+    "id": "r09_003",
+    "chapter": 9,
+    "question": "W klasycznym podziale norm wywodzącym się z tradycji prawa rzymskiego ze względu na rodzaj sankcji:",
+    "options": [
+      {"key": "A", "text": "Lex imperfecta to norma pozbawiona sankcji prawnej."},
+      {"key": "B", "text": "Lex perfecta przewiduje sankcję nieważności czynności dokonanej wbrew normie."},
+      {"key": "C", "text": "Lex minus quam perfecta przewiduje karę dla sprawcy, ale czynność pozostaje ważna."},
+      {"key": "D", "text": "Lex plus quam perfecta łączy sankcję nieważności czynności z sankcją karną (dolegliwością)."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Wszystkie cztery definicje dokładnie odpowiadają klasycznemu podziałowi wywodzącemu się z tradycji prawa rzymskiego (gdzie trójpodział Ulpiana uzupełniono w późniejszej doktrynie o kategorię lex plus quam perfecta), przytaczanemu w podręczniku."
+  },
+  {
+    "id": "r09_004",
+    "chapter": 9,
+    "question": "W odniesieniu do tekstu jednolitego i tekstu ujednoliconego aktu normatywnego prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "Tekst jednolity jest ogłaszany urzędowo w dzienniku urzędowym (w formie obwieszczenia) przez uprawniony organ (np. Marszałka Sejmu)."},
+      {"key": "B", "text": "Tekst ujednolicony ma charakter nieurzędowy — jest sporządzany np. przez wydawnictwa prawnicze lub bazy danych."},
+      {"key": "C", "text": "Ogłoszenie tekstu jednolitego jest równoznaczne z uchwaleniem zupełnie nowej ustawy i automatycznie uchyla wszystkie wcześniejsze nowelizacje."},
+      {"key": "D", "text": "Tekst jednolity uwzględnia zmiany wprowadzone nowelizacjami aktu normatywnego i ułatwia ustalenie jego aktualnego brzmienia."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "Tekst jednolity ma charakter urzędowy (obwieszczenie), ale nie jest nowym aktem normatywnym — nie tworzy nowych norm, lecz porządkuje aktualne brzmienie aktu po nowelizacjach. Tekst ujednolicony jest opracowaniem nieurzędowym."
+  },
+  {
+    "id": "r09_005",
+    "chapter": 9,
+    "question": "W polskiej teorii prawa zjawisko rozczłonkowania normy prawnej w przepisach obejmuje:",
+    "options": [
+      {"key": "A", "text": "regułę, zgodnie z którą każdy pojedynczy artykuł ustawy musi zawierać kompletną hipotezę, dyspozycję i sankcję jednej normy,"},
+      {"key": "B", "text": "rozczłonkowanie syntaktyczne, polegające na umieszczeniu poszczególnych elementów strukturalnych normy (np. określenia adresata, okoliczności i nakazu/zakazu) w różnych przepisach,"},
+      {"key": "C", "text": "zakaz zamieszczania jakichkolwiek wyjątków lub definicji w odrębnych artykułach tej samej ustawy,"},
+      {"key": "D", "text": "rozczłonkowanie treściowe, w którym treść normy zawartej w przepisie zrębowym jest doprecyzowywana lub ograniczana przez przepisy modyfikujące (np. wyjątki, wyłączenia lub kontratypy)."}
+    ],
+    "correct": ["B", "D"],
+    "explanation": "Rozczłonkowanie norm w przepisach ma dwa podstawowe aspekty: syntaktyczny (rozbicie elementów struktury normy na różne przepisy) oraz treściowy (uzupełnianie lub ograniczanie przepisu zrębowego przez przepisy modyfikujące). Przeciwieństwem rozczłonkowania jest kondensacja."
+  },
+  {
+    "id": "r09_006",
+    "chapter": 9,
+    "question": "Zjawisko kondensacji norm prawnych w przepisach polega na tym, że:",
+    "options": [
+      {"key": "A", "text": "jedna norma prawna została rozbita na kilka odrębnych ustaw należących do różnych gałęzi prawa,"},
+      {"key": "B", "text": "akt normatywny nie zawiera żadnego przepisu o wejściu w życie,"},
+      {"key": "C", "text": "w jednym przepisie prawnym zawarto elementy (lub treść) więcej niż jednej normy prawnej,"},
+      {"key": "D", "text": "prawodawca połączył tekst jednolity ustawy z nieurzędowym komentarzem doktryny."}
+    ],
+    "correct": ["C"],
+    "explanation": "Kondensacja to zabieg techniki prawodawczej służący zwięzłości tekstu prawnego, polegający na zamieszczeniu w jednym przepisie prawnym treści (lub zrębów) kilku norm postępowania."
+  },
+  {
+    "id": "r09_007",
+    "chapter": 9,
+    "question": "Używana przez prawodawcę formuła odesłania wewnątrzsystemowego „przepisy ... stosuje się odpowiednio” oznacza, że podmiot stosujący prawo może w odniesieniu do poszczególnych odsyłanych przepisów:",
+    "options": [
+      {"key": "A", "text": "zastosować dany przepis wprost (bez żadnych zmian), jeżeli w pełni przystaje on do nowej regulacji,"},
+      {"key": "B", "text": "zastosować dany przepis z odpowiednimi modyfikacjami wynikającymi ze specyfiki regulowanej instytucji,"},
+      {"key": "C", "text": "odstąpić od zastosowania danego przepisu w całości, jeżeli okazuje się on bezprzedmiotowy albo sprzeczny z istotą nowej regulacji,"},
+      {"key": "D", "text": "zawsze bez wyjątku zastosować każdy odsyłany przepis w jego dosłownym brzmieniu bez możliwości jakiegokolwiek dostosowania."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "W polskiej teorii prawa (za J. Nowackim) odpowiednie stosowanie przepisów obejmuje trzy grupy przypadków: stosowanie wprost, stosowanie z modyfikacjami oraz niestosowanie z uwagi na bezprzedmiotowość lub sprzeczność z naturą danej instytucji."
+  },
+  {
+    "id": "r09_008",
+    "chapter": 9,
+    "question": "Które sformułowanie zamieszczone w przepisie Kodeksu cywilnego typowo wskazuje na względnie wiążący (dyspozytywny) charakter wyrażonej w nim normy?",
+    "options": [
+      {"key": "A", "text": "„Czynność prawna sprzeczna z ustawą jest bezwzględnie nieważna.”"},
+      {"key": "B", "text": "„W braku odmiennej umowy koszty wydania rzeczy obciążają sprzedawcę.”"},
+      {"key": "C", "text": "„Postanowienia umowne mniej korzystne dla konsumenta są nieważne z mocy prawa.”"},
+      {"key": "D", "text": "„Kto narusza niniejszy zakaz, podlega karze grzywny albo ograniczenia wolności.”"}
+    ],
+    "correct": ["B"],
+    "explanation": "Zwroty takie jak „w braku odmiennej umowy”, „chyba że strony postanowiły inaczej” sygnalizują normę ius dispositivum, która działa dopiero wtedy, gdy strony nie uregulowały danej kwestii samodzielnie."
+  },
+  {
+    "id": "r09_009",
+    "chapter": 9,
+    "question": "Ze względu na sposób wyznaczania zachowania (formę dyspozycji) w przepisach prawnych wyróżnia się:",
+    "options": [
+      {"key": "A", "text": "przepisy nakazujące — nakładające na adresata obowiązek określonego czynnego zachowania (działania),"},
+      {"key": "B", "text": "przepisy uprawniające wyłącznie organy ścigania, gdyż osobom fizycznym prawo nigdy nie przyznaje uprawnień,"},
+      {"key": "C", "text": "przepisy zakazujące — nakładające na adresata obowiązek powstrzymania się od określonego zachowania (zaniechania),"},
+      {"key": "D", "text": "przepisy uprawniające (dozwalające) — przyznające adresatowi możność wyboru określonego zachowania bez nakładania obowiązku jego podjęcia."}
+    ],
+    "correct": ["A", "C", "D"],
+    "explanation": "Podstawowy podział przepisów ze względu na sposób sformułowania dyspozycji obejmuje przepisy nakazujące (obowiązek działania), zakazujące (obowiązek zaniechania) oraz uprawniające/dozwalające (sfera wolności lub przyznana możność zachowania)."
+  },
+  {
+    "id": "r09_010",
+    "chapter": 9,
+    "question": "W odniesieniu do podziału przepisów na ogólne (lex generalis) i szczególne (lex specialis) prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "podział ten ma charakter względny — ten sam przepis może być przepisem szczególnym wobec jednego przepisu, a ogólnym wobec innego,"},
+      {"key": "B", "text": "przepis szczególny (lex specialis) może być zawarty wyłącznie w rozporządzeniu, nigdy w ustawie,"},
+      {"key": "C", "text": "przepisy szczególne ustanawiające wyjątki należy zawsze interpretować rozszerzająco,"},
+      {"key": "D", "text": "przepis szczególny reguluje węższą kategorię spraw lub adresatów w sposób odmienny od zasady wyrażonej w przepisie ogólnym."}
+    ],
+    "correct": ["A", "D"],
+    "explanation": "Relacja lex generalis – lex specialis jest relatywna (zależy od pary porównywanych przepisów) i może występować w obrębie jednej ustawy lub między ustawami. Wyjątków nie wolno interpretować rozszerzająco (exceptiones non sunt extendendae)."
+  },
+  {
+    "id": "r09_011",
+    "chapter": 9,
+    "question": "W zakresie przepisów odsyłających prawdziwe są następujące stwierdzenia:",
+    "options": [
+      {"key": "A", "text": "Przepisy odsyłające są w polskim prawodawstwie całkowicie zakazane przez zasady techniki prawodawczej."},
+      {"key": "B", "text": "Odesłania wewnątrzsystemowe wskazują inne przepisy tego samego lub innego aktu normatywnego w ramach systemu prawa (np. „stosuje się odpowiednio art. ...”)."},
+      {"key": "C", "text": "Odesłania wewnątrzsystemowe służą przede wszystkim unikaniu zbędnych powtórzeń i zapewnieniu zwięzłości oraz spójności tekstu prawnego."},
+      {"key": "D", "text": "Odesłania pozasystemowe kierują podmiot stosujący prawo do norm lub ocen spoza systemu prawa, np. norm moralnych, zwyczajów lub zasad wiedzy technicznej."}
+    ],
+    "correct": ["B", "C", "D"],
+    "explanation": "Przepisy odsyłające są powszechnie stosowanym narzędziem techniki prawodawczej. Dzielą się na odesłania wewnątrzsystemowe (do innych przepisów prawnych) oraz pozasystemowe (m.in. klauzule generalne odsyłające do pozaprawnych kryteriów ocennych)."
+  },
+  {
+    "id": "r09_012",
+    "chapter": 9,
+    "question": "Przepisem blankietowym w ścisłym znaczeniu przyjmowanym w teorii prawa nazywa się przepis, który:",
+    "options": [
+      {"key": "A", "text": "zawiera pełny i wyczerpujący opis wszystkich znamion czynu zabronionego bez odwoływania się do innych aktów,"},
+      {"key": "B", "text": "uchyla w całości wcześniejszą ustawę z dniem wejścia w życie nowego aktu,"},
+      {"key": "C", "text": "ustala wiążącą definicję legalną kluczowych pojęć używanych w ustawie,"},
+      {"key": "D", "text": "nie formułuje samodzielnie pełnej reguły postępowania, lecz wskazuje organ (lub akt), który ma tę regułę dopiero ustanowić (np. upoważnienie do wydania rozporządzenia)."}
+    ],
+    "correct": ["D"],
+    "explanation": "Przepis blankietowy (w odróżnieniu od zwykłego odesłania do już istniejących regulacji) nie określa sam pełnej treści powinności, lecz wskazuje organ lub akt, w którym reguły te mają zostać dopiero określone."
+  },
+  {
+    "id": "r09_013",
+    "chapter": 9,
+    "question": "Klauzule generalne (takie jak „zasady współżycia społecznego”, „dobro dziecka” czy „dobre obyczaje”):",
+    "options": [
+      {"key": "A", "text": "stanowią szczególny rodzaj przepisów odsyłających pozasystemowo za pomocą zwrotów niedookreślonych o charakterze ocennym,"},
+      {"key": "B", "text": "pozwalają uelastycznić stosowanie prawa i dostosować rozstrzygnięcie do okoliczności konkretnego przypadku bez nadmiernej kazuistyki,"},
+      {"key": "C", "text": "zobowiązują sąd do wydania wyroku wyłącznie na podstawie wykładni językowej, z pominięciem wszelkich ocen,"},
+      {"key": "D", "text": "eliminują całkowicie jakikolwiek luz decyzyjny organów stosujących prawo."}
+    ],
+    "correct": ["A", "B"],
+    "explanation": "Klauzule generalne są odesłaniami pozasystemowymi do wartości i norm moralnych lub obyczajowych. Świadomie stwarzają organom stosującym prawo określony luz decyzyjny, aby zapobiec skrajnej kazuistyce i niesprawiedliwym rozstrzygnięciom."
+  },
+  {
+    "id": "r09_014",
+    "chapter": 9,
+    "question": "W odniesieniu do przepisów definicyjnych (definicji legalnych) zamieszczanych w aktach normatywnych prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "ustalają wiążące prawnie znaczenie określonych wyrażeń używanych w akcie normatywnym, nawet jeżeli odbiega ono od ich znaczenia potocznego,"},
+      {"key": "B", "text": "mają charakter wyłącznie informacyjny i organ stosujący prawo może je pominąć na rzecz definicji ze słownika języka polskiego,"},
+      {"key": "C", "text": "mogą być umieszczane wyłącznie w preambule ustawy, nigdy w jej części artykułowej,"},
+      {"key": "D", "text": "są zakazane w kodeksach, ponieważ definicje tworzy wyłącznie nauka prawa."}
+    ],
+    "correct": ["A"],
+    "explanation": "Definicja legalna zawarta w przepisie definicyjnym (np. w „słowniczku” na początku ustawy) wiąże interpretatora — zgodnie z dyrektywami wykładni językowej ma ona pierwszeństwo przed językiem potocznym."
+  },
+  {
+    "id": "r09_015",
+    "chapter": 9,
+    "question": "Przepisy (normy) kompetencyjne charakteryzują się tym, że:",
+    "options": [
+      {"key": "A", "text": "odnoszą się wyłącznie do czynności faktycznych, takich jak kierowanie pojazdem lub prowadzenie robót budowlanych,"},
+      {"key": "B", "text": "upoważniają określony podmiot do dokonania czynności konwencjonalnej doniosłej prawnie (np. wydania decyzji, wyroku, uchwalenia aktu, zawarcia umowy),"},
+      {"key": "C", "text": "w odniesieniu do organów władzy publicznej przyznanie kompetencji wiąże się co do zasady także z obowiązkiem jej wykonywania w przewidzianych prawem sytuacjach,"},
+      {"key": "D", "text": "w polskim systemie prawnym mogą być swobodnie domniemywane przez organy administracji na zasadzie analogii."}
+    ],
+    "correct": ["B", "C"],
+    "explanation": "Normy kompetencyjne przyznają upoważnienie do dokonania czynności konwencjonalnej wywołującej skutki prawne. W sferze prawa publicznego obowiązuje zakaz domniemywania kompetencji organów władzy, a korzystanie z przyznanej kompetencji jest zazwyczaj zarazem obowiązkiem organu."
+  },
+  {
+    "id": "r09_016",
+    "chapter": 9,
+    "question": "W systematyce przepisów aktu normatywnego obok przepisów merytorycznych wyróżnia się także:",
+    "options": [
+      {"key": "A", "text": "przepisy zmieniające (nowelizujące), które wprowadzają zmiany w treści innych obowiązujących aktów normatywnych,"},
+      {"key": "B", "text": "przepisy przejściowe (intertemporalne), które regulują wpływ nowego aktu na stosunki prawne powstałe pod rządami dawnego prawa,"},
+      {"key": "C", "text": "przepisy dostosowujące, które określają sposób powołania nowych organów albo przekształcenia lub likwidacji dotychczasowych instytucji,"},
+      {"key": "D", "text": "przepisy uchylające (derogacyjne), które wskazują akty lub przepisy tracące moc obowiązującą."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Wszystkie cztery kategorie należą do klasycznej systematyki przepisów aktu normatywnego uregulowanej w Zasadach techniki prawodawczej i omawianej w podręczniku."
+  },
+  {
+    "id": "r09_017",
+    "chapter": 9,
+    "question": "W odniesieniu do przepisów wprowadzających oraz przepisu o wejściu w życie aktu normatywnego prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "przepisy wprowadzające zamieszcza się w odrębnej ustawie zazwyczaj przy uchwalaniu szczególnie obszernych lub zasadniczych aktów normatywnych, takich jak kodeksy,"},
+      {"key": "B", "text": "brak przepisu o wejściu w życie w treści ustawy czyni ją automatycznie nieważną z mocy prawa,"},
+      {"key": "C", "text": "przepis o wejściu w życie zamieszcza się w tytule aktu normatywnego, przed jego preambułą,"},
+      {"key": "D", "text": "przepis o wejściu w życie należy do przepisów końcowych i wyznacza moment, od którego akt zaczyna wywoływać skutki prawne."}
+    ],
+    "correct": ["A", "D"],
+    "explanation": "Przy uchwalaniu kodeksów (np. k.c., k.k.) towarzyszą im odrębne ustawy — Przepisy wprowadzające. Przepis o wejściu w życie znajduje się na końcu aktu (przepisy końcowe); w razie jego braku ustawa w Polsce nie jest nieważna, lecz wchodzi w życie po upływie 14 dni od dnia ogłoszenia."
+  },
+  {
+    "id": "r09_018",
+    "chapter": 9,
+    "question": "W zakresie budowy aktu normatywnego prawdziwe są twierdzenia, że:",
+    "options": [
+      {"key": "A", "text": "tytuł ustawy składa się z oznaczenia rodzaju aktu, daty jego uchwalenia oraz ogólnego określenia przedmiotu regulacji,"},
+      {"key": "B", "text": "preambuła (wstęp) ma charakter uroczysty, wskazuje motywy wydania aktu oraz podstawowe wartości przyświecające prawodawcy,"},
+      {"key": "C", "text": "każda ustawa i każde rozporządzenie musi obowiązkowo zawierać rozbudowaną preambułę pod rygorem niekonstytucyjności,"},
+      {"key": "D", "text": "preambułę zamieszcza się przede wszystkim w aktach szczególnie doniosłych, takich jak Konstytucja czy wybrane ustawy o fundamentalnym znaczeniu."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "Tytuł każdego aktu normatywnego obejmuje rodzaj aktu, datę i przedmiot. Preambuła jest elementem fakultatywnym — zamieszcza się ją w aktach szczególnej wagi (np. Konstytucji RP z 1997 r.)."
+  },
+  {
+    "id": "r09_019",
+    "chapter": 9,
+    "question": "Prawidłowa kolejność jednostek redakcyjnych w ramach struktury ustawy (od jednostki szerszej do najwęższej) to:",
+    "options": [
+      {"key": "A", "text": "ustęp → artykuł → litera → punkt → tiret,"},
+      {"key": "B", "text": "punkt → artykuł → ustęp → tiret → litera,"},
+      {"key": "C", "text": "artykuł → ustęp → punkt → litera → tiret,"},
+      {"key": "D", "text": "tiret → litera → punkt → ustęp → artykuł."}
+    ],
+    "correct": ["C"],
+    "explanation": "W polskich ustawach podstawową jednostką redakcyjną jest artykuł (art.), który może dzielić się na ustępy (ust.), punkty (pkt), litery (lit.) oraz tiret. Wyższymi jednostkami systematyzacyjnymi są m.in. oddział, rozdział, dział, tytuł i księga."
+  },
+  {
+    "id": "r09_020",
+    "chapter": 9,
+    "question": "W odniesieniu do pojęcia tekstu autentycznego aktu normatywnego prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "tekstem autentycznym nazywa się wyłącznie niepublikowany projekt ustawy złożony do laski marszałkowskiej,"},
+      {"key": "B", "text": "tekstem autentycznym jest oficjalny tekst aktu normatywnego ogłoszony we właściwym organie promulgacyjnym (dzienniku urzędowym),"},
+      {"key": "C", "text": "umowa międzynarodowa nigdy nie może posiadać więcej niż jednego tekstu autentycznego,"},
+      {"key": "D", "text": "akty prawa Unii Europejskiej oraz wielostronne umowy międzynarodowe mają zazwyczaj kilka równorzędnych tekstów autentycznych w różnych językach urzędowych."}
+    ],
+    "correct": ["B", "D"],
+    "explanation": "Tekst autentyczny to urzędowo ogłoszony tekst będący wiążącą podstawą odtwarzania norm prawnych. W prawie międzynarodowym i unijnym istnieje wiele równorzędnych wersji językowych mających walor tekstu autentycznego."
+  },
+  {
+    "id": "r09_021",
+    "chapter": 9,
+    "question": "W polskim systemie organów promulgacyjnych (dzienników urzędowych):",
+    "options": [
+      {"key": "A", "text": "w Dzienniku Ustaw RP ogłasza się m.in. Konstytucję, ustawy, rozporządzenia oraz umowy międzynarodowe ratyfikowane za uprzednią zgodą wyrażoną w ustawie,"},
+      {"key": "B", "text": "w Dzienniku Urzędowym RP „Monitor Polski” ogłasza się m.in. akty prawa wewnętrznego (takie jak uchwały Rady Ministrów i zarządzenia Prezydenta czy Prezesa RM) oraz wskazane ustawami obwieszczenia,"},
+      {"key": "C", "text": "w wojewódzkich dziennikach urzędowych ogłasza się przede wszystkim akty prawa miejscowego stanowione przez wojewodę i organy samorządu terytorialnego,"},
+      {"key": "D", "text": "dzienniki urzędowe wydawane są w Polsce w postaci elektronicznej."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Wszystkie cztery stwierdzenia wiernie odzwierciedlają strukturę i zasady funkcjonowania dzienników urzędowych w Polsce zgodnie z ustawą o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych."
+  },
+  {
+    "id": "r09_022",
+    "chapter": 9,
+    "question": "Który z poniższych dokumentów jest aktem normatywnym w rozumieniu teorii prawa?",
+    "options": [
+      {"key": "A", "text": "Prawomocny wyrok sądu okręgowego skazujący konkretną osobę za przestępstwo kradzieży."},
+      {"key": "B", "text": "Rozporządzenie Ministra Sprawiedliwości wydane na podstawie upoważnienia ustawowego, ustanawiające generalne i abstrakcyjne normy postępowania."},
+      {"key": "C", "text": "Decyzja administracyjna wójta przyznająca określonemu obywatelowi zezwolenie na wycinkę drzewa."},
+      {"key": "D", "text": "Umowa sprzedaży samochodu zawarta między dwiema osobami fizycznymi."}
+    ],
+    "correct": ["B"],
+    "explanation": "Akt normatywny zawiera generalne i abstrakcyjne normy prawne ustanowione przez kompetentny organ (np. ustawa, rozporządzenie). Wyrok sądu i decyzja administracyjna to akty stosowania prawa (normy indywidualno-konkretne), a umowa sprzedaży jest czynnością prawną."
+  }
+]

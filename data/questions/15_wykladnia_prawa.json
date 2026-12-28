@@ -1,0 +1,314 @@
+[
+  {
+    "id": "r15_001",
+    "chapter": 15,
+    "question": "W podziale wykładni prawa ze względu na podmiot dokonujący interpretacji:",
+    "options": [
+      {"key": "A", "text": "Wykładnia autentyczna dokonywana jest przez ten sam podmiot (prawodawcę), który ustanowił interpretowany przepis."},
+      {"key": "B", "text": "Wykładnia operatywna dokonywana jest przez sądy i inne organy w toku stosowania prawa i wiąże co do zasady w danej konkretnej sprawie."},
+      {"key": "C", "text": "Wykładnia doktrynalna (naukowa) ma formalnie powszechnie wiążący charakter równy ustawie."},
+      {"key": "D", "text": "Wykładnia doktrynalna oddziałuje w praktyce mocą zawartej w niej argumentacji i autorytetem nauki prawa."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "Wykładnia doktrynalna (naukowa) i prywatna nie mają formalnej mocy wiążącej — ich znaczenie wynika z siły argumentów (imperio rationis, a nie ratione imperii)."
+  },
+  {
+    "id": "r15_002",
+    "chapter": 15,
+    "question": "W odniesieniu do dyrektyw wykładni językowej, systemowej i funkcjonalnej prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "Wykładnia językowa stanowi zazwyczaj punkt wyjścia procesu interpretacji i wyznacza granice możliwego znaczenia tekstu."},
+      {"key": "B", "text": "Wykładnia systemowa uwzględnia miejsce przepisu w strukturze aktu normatywnego, hierarchię źródeł prawa (w tym wykładnię prokonstytucyjną) oraz zasady prawa."},
+      {"key": "C", "text": "Wykładnia funkcjonalna (celowościowa) odwołuje się m.in. do celu regulacji (ratio legis) oraz wartości przypisywanych racjonalnemu prawodawcy."},
+      {"key": "D", "text": "Zakaz wykładni synonimicznej oznacza, że różnym zwrotom użytym w tym samym akcie normatywnym nie należy co do zasady nadawać tego samego znaczenia."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Wszystkie cztery twierdzenia odpowiadają podstawowym kanonom wykładni omawianym w podręczniku (obok zakazu wykładni synonimicznej wyróżnia się też zakaz wykładni homonimicznej oraz zakaz wykładni per non est)."
+  },
+  {
+    "id": "r15_003",
+    "chapter": 15,
+    "question": "Ze względu na wynik wykładni (w porównaniu ze znaczeniem językowym przepisu) wyróżnia się wykładnię literalną, rozszerzającą i zwężającą. Które stwierdzenia są prawdziwe?",
+    "options": [
+      {"key": "A", "text": "Wykładnia literalna (stwierdzająca, interpretatio declarativa) zachodzi wówczas, gdy wynik interpretacji pokrywa się z dosłownym (językowym) znaczeniem przepisu."},
+      {"key": "B", "text": "Wykładnia rozszerzająca (interpretatio extensiva) prowadzi do ustalenia szerszego zakresu zastosowania lub normowania przepisu niż wynikający z jego brzmienia językowego."},
+      {"key": "C", "text": "Wykładnia zwężająca (interpretatio restrictiva) prowadzi do ustalenia węższego zakresu zastosowania lub normowania przepisu niż wynikający z jego dosłownego brzmienia."},
+      {"key": "D", "text": "Wykładnia rozszerzająca polega na przyjęciu węższego zakresu zastosowania normy niż wynikający z jej brzmienia językowego."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "Podział wykładni ze względu na wynik porównuje ostateczny rezultat interpretacji z dosłownym (językowym) znaczeniem przepisu: wykładnia literalna (interpretatio declarativa) jest z nim zbieżna, rozszerzająca (interpretatio extensiva) przyjmuje zakres szerszy, a zwężająca (interpretatio restrictiva) — węższy."
+  },
+  {
+    "id": "r15_004",
+    "chapter": 15,
+    "question": "Które z poniższych opisów wnioskowań prawniczych (reguł inferencyjnych) są prawidłowe?",
+    "options": [
+      {"key": "A", "text": "Argumentum a maiori ad minus: jeżeli komuś wolno czynić więcej, to tym bardziej wolno mu czynić mniej."},
+      {"key": "B", "text": "Argumentum a minori ad maius: jeżeli komuś zakazane jest czynić mniej, to tym bardziej zakazane jest mu czynić więcej."},
+      {"key": "C", "text": "Argumentum a contrario (z przeciwieństwa): wnioskowanie, że skutki przewidziane dla sytuacji A nie dotyczą sytuacji innych niż A (stosowane zwłaszcza przy wyliczeniach enumeratywnych)."},
+      {"key": "D", "text": "Analogia legis polega na zastosowaniu do nieuregulowanego stanu faktycznego przepisu regulującego stan faktyczny istotnie podobny."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Wszystkie cztery definicje (oba warianty wnioskowania a fortiori, wnioskowanie a contrario oraz analogia z ustawy — analogia legis) są klasycznymi regułami inferencyjnymi opisanymi w rozdziale o wykładni i rozumowaniach prawniczych."
+  },
+  {
+    "id": "r15_005",
+    "chapter": 15,
+    "question": "W odniesieniu do pojęcia wykładni sensu stricto i sensu largo oraz paremii clara non sunt interpretanda i omnia sunt interpretanda prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "Wykładnia sensu stricto (koncepcja klaryfikacyjna J. Wróblewskiego) opiera się na paremii clara non sunt interpretanda — interpretacji dokonuje się dopiero wówczas, gdy tekst prawny budzi wątpliwości znaczeniowe."},
+      {"key": "B", "text": "Paremia clara non sunt interpretanda oznacza, że każdy jasny przepis musi zostać uchylony przez sąd przed jego zastosowaniem."},
+      {"key": "C", "text": "Wykładnia sensu largo (koncepcja derywacyjna M. Zielińskiego) przyjmuje zasadę omnia sunt interpretanda — każdy tekst prawny wymaga wykładni, ponieważ „jasność” przepisu jest dopiero rezultatem przeprowadzonej interpretacji."},
+      {"key": "D", "text": "Koncepcja derywacyjna zakłada, że każda kompletna norma prawna jest zawsze w całości zawarta w jednym zdaniu jednego artykułu ustawy."}
+    ],
+    "correct": ["A", "C"],
+    "explanation": "Spór między koncepcją klaryfikacyjną (clara non sunt interpretanda — wykładnia tylko w razie wątpliwości) a derywacyjną M. Zielińskiego (omnia sunt interpretanda — wykładnia zawsze potrzebna do odkodowania normy z rozproszonych przepisów) należy do podstawowych wątków rozdziału o wykładni."
+  },
+  {
+    "id": "r15_006",
+    "chapter": 15,
+    "question": "Koncepcja (założenie) racjonalności ustawodawcy w procesie wykładni prawa:",
+    "options": [
+      {"key": "A", "text": "jest założeniem idealizacyjnym (kontrfaktycznym) przyjmowanym przez interpretatora, a nie empirycznym opisem rzeczywistych cech członków parlamentu,"},
+      {"key": "B", "text": "oznacza twierdzenie socjologiczne, że żaden parlament nigdy nie popełnia błędów legislacyjnych,"},
+      {"key": "C", "text": "nakazuje zakładać, że prawodawca używa w ustawie słów przypadkowo, zbędnie i w sposób wewnętrznie sprzeczny,"},
+      {"key": "D", "text": "obejmuje założenia, że prawodawca zna język i system prawny, kieruje się niesprzecznym systemem wartości oraz nie stanowi norm zbędnych ani sprzecznych."}
+    ],
+    "correct": ["A", "D"],
+    "explanation": "Racjonalność prawodawcy jest kluczowym założeniem interpretacyjnym (idealizacyjnym) uzasadniającym stosowanie dyrektyw wykładni językowej, systemowej i funkcjonalnej oraz reguł inferencyjnych."
+  },
+  {
+    "id": "r15_007",
+    "chapter": 15,
+    "question": "Jak przedstawia się kwestia powszechnie obowiązującej wykładni legalnej ustaw w Polsce pod rządami Konstytucji RP z 1997 r.?",
+    "options": [
+      {"key": "A", "text": "Trybunał Konstytucyjny nadal ustala powszechnie obowiązującą wykładnię wszystkich ustaw na wniosek Prezydenta lub RPO."},
+      {"key": "B", "text": "Wraz z wejściem w życie Konstytucji RP z 1997 r. Trybunał Konstytucyjny utracił kompetencję do ustalania powszechnie obowiązującej wykładni ustaw, co oznaczało rezygnację z klasycznej instytucji powszechnie obowiązującej wykładni legalnej ustaw."},
+      {"key": "C", "text": "Powszechnie obowiązującą wykładnię ustaw o mocy równej ustawie wydają obecnie rady wydziałów prawa uniwersytetów publicznych."},
+      {"key": "D", "text": "Wykładnia legalna to inna nazwa wykładni prywatnej dokonywanej przez strony umowy cywilnoprawnej."}
+    ],
+    "correct": ["B"],
+    "explanation": "Przed 1997 r. Trybunał Konstytucyjny ustalał powszechnie obowiązującą wykładnię ustaw. Konstytucja RP z 1997 r. zniosła tę kompetencję, uznając, że interpretacja ustaw należy do niezawisłych sądów (wykładnia operatywna), a ewentualna zmiana niejasnego prawa — do ustawodawcy."
+  },
+  {
+    "id": "r15_008",
+    "chapter": 15,
+    "question": "W odniesieniu do rozróżnienia między mocą wykładni ratione imperii a imperio rationis prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "Wykładnia doktrynalna (naukowa) wiąże formalnie sądy powszechne z mocy władzy państwowej (ratione imperii)."},
+      {"key": "B", "text": "Wykładnia doktrynalna (naukowa) oraz prywatna oddziałują na praktykę prawniczą wyłącznie siłą argumentacji i autorytetem rozumu (imperio rationis), nie posiadając formalnej mocy wiążącej."},
+      {"key": "C", "text": "Wykładnia autentyczna oraz wiążące zapatrywania prawne sądu wyższej instancji w konkretnej sprawie wiążą z mocy przyznanej kompetencji władczej (ratione imperii)."},
+      {"key": "D", "text": "Wykładnia operatywna sądu rejonowego w jednej sprawie automatycznie wiąże jako źródło prawa powszechnie obowiązującego wszystkie inne sądy w Polsce."}
+    ],
+    "correct": ["B", "C"],
+    "explanation": "Ratione imperii oznacza moc wiążącą wynikającą z władzy (kompetencji organu), natomiast imperio rationis — siłę przekonywania wynikającą z jakości argumentacji (typową dla wykładni naukowej/doktrynalnej i orzecznictwa w innych sprawach w systemie civil law)."
+  },
+  {
+    "id": "r15_009",
+    "chapter": 15,
+    "question": "W ramach dyrektyw wykładni językowej (językowo-logicznej) obowiązują następujące reguły:",
+    "options": [
+      {"key": "A", "text": "Jeżeli w akcie normatywnym zawarto definicję legalną danego terminu, interpretator jest co do zasady związany tym znaczeniem i nie może zastępować go znaczeniem potocznym."},
+      {"key": "B", "text": "W braku definicji legalnej należy uwzględnić utrwalone znaczenie specjalistyczne (prawnicze), a w razie jego braku — znaczenie w języku powszechnym (potocznym)."},
+      {"key": "C", "text": "Zakaz wykładni homonimicznej oznacza, że tym samym zwrotom użytym w jednym akcie normatywnym nie należy bez uzasadnionych powodów nadawać różnych znaczeń."},
+      {"key": "D", "text": "Zakaz wykładni per non est nakazuje pomijać podczas interpretacji przymiotniki i zdania podrzędne użyte w przepisie."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "Zakaz wykładni per non est oznacza dokładnie coś przeciwnego niż w opcji D: nie wolno interpretować przepisów tak, aby jakiekolwiek ich fragmenty okazały się zbędne (pozbawione znaczenia normatywnego)."
+  },
+  {
+    "id": "r15_010",
+    "chapter": 15,
+    "question": "Co oznacza dyrektywa wykładni językowej wyrażona paremią lege non distinguente nec nostrum est distinguere?",
+    "options": [
+      {"key": "A", "text": "Tam, gdzie ustawa przewiduje wyjątki, należy rozszerzać je na wszystkie zbliżone sytuacje."},
+      {"key": "B", "text": "W razie niejasności należy zawsze pomijać brzmienie tekstu i kierować się wyłącznie intuicją."},
+      {"key": "C", "text": "Tam, gdzie sama ustawa nie wprowadza rozróżnień, również interpretatorowi nie wolno ich wprowadzać (nie wolno dowolnie zawężać ani dzielić zakresu pojęcia ogólnego)."},
+      {"key": "D", "text": "Żaden organ stosujący prawo nie ma prawa dokonywać wykładni operatywnej ustawy."}
+    ],
+    "correct": ["C"],
+    "explanation": "Paremia lege non distinguente nec nostrum est distinguere („czego ustawa nie rozróżnia, tego i nam nie wolno rozróżniać”) zakazuje dowolnego różnicowania kategorii ujętej w przepisie w sposób jednolity i ogólny."
+  },
+  {
+    "id": "r15_011",
+    "chapter": 15,
+    "question": "Do dyrektyw wykładni systemowej należą m.in.:",
+    "options": [
+      {"key": "A", "text": "argumentum a rubrica — uwzględnienie miejsca przepisu w systematyce aktu normatywnego (np. w określonym dziale lub rozdziale kodeksu) oraz jego przynależności gałęziowej,"},
+      {"key": "B", "text": "zakaz uwzględniania Konstytucji RP i prawa Unii Europejskiej przy interpretacji ustaw zwykłych,"},
+      {"key": "C", "text": "wykładnia prokonstytucyjna (zgodna z Konstytucją) oraz wykładnia prounijna (przyjazna prawu UE), nakazujące wybór takiego znaczenia, które najpełniej odpowiada normom hierarchicznie wyższym i prawu unijnemu,"},
+      {"key": "D", "text": "postulat interpretowania przepisów tak, aby wykluczać sprzeczności w systemie prawa oraz zapewniać zgodność z zasadami prawa."}
+    ],
+    "correct": ["A", "C", "D"],
+    "explanation": "Wykładnia systemowa obejmuje zarówno argumentację z systematyki wewnętrznej aktu (a rubrica), jak i spójność pionową (hierarchia źródeł prawa, wykładnia prokonstytucyjna i prounijna) oraz poziomą (niesprzeczność z zasadami i innymi normami systemu)."
+  },
+  {
+    "id": "r15_012",
+    "chapter": 15,
+    "question": "W odniesieniu do wykładni funkcjonalnej (celowościowej) oraz wykładni porównawczej prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "Wykładnia funkcjonalna (celowościowa) odwołuje się do celu regulacji (ratio legis), funkcji spełnianych przez normę w życiu społecznym oraz wartości przypisywanych racjonalnemu prawodawcy."},
+      {"key": "B", "text": "Wykładnia porównawcza polega na odwołaniu się do rozumienia analogicznych instytucji i przepisów w obcych systemach prawnych lub w historycznych regulacjach własnego systemu."},
+      {"key": "C", "text": "Wykładnia celowościowa w prawie karnym materialnym pozwala tworzyć nowe typy przestępstw niewynikające z brzmienia ustawy, jeśli wymaga tego interes społeczny."},
+      {"key": "D", "text": "W wykładni celowościowej i historycznej bezwzględnie zakazane jest sięganie do uzasadnień projektów ustaw i materiałów z prac parlamentarnych."}
+    ],
+    "correct": ["A", "B"],
+    "explanation": "Wykładnia funkcjonalna bada ratio legis i wartości regulacji (często sięgając pomocniczo do materiałów legislacyjnych — travaux préparatoires), a wykładnia porównawcza wykorzystuje materiał komparatystyczny lub historyczny. W prawie karnym materialnym niedopuszczalne jest przełamywanie brzmienia ustawy na niekorzyść sprawcy."
+  },
+  {
+    "id": "r15_013",
+    "chapter": 15,
+    "question": "Porównując statyczną (subiektywną) oraz dynamiczną (obiektywną) teorię wykładni, należy stwierdzić, że:",
+    "options": [
+      {"key": "A", "text": "Teoria statyczna (subiektywna) uznaje, że celem wykładni jest odtworzenie rzeczywistej woli historycznego prawodawcy z momentu uchwalania aktu, co służy stabilności i pewności prawa."},
+      {"key": "B", "text": "Teoria statyczna zaleca ciągłe dostosowywanie sensu przepisów do aktualnych potrzeb społecznych w oderwaniu od intencji ich twórców."},
+      {"key": "C", "text": "Teoria dynamiczna utożsamia znaczenie przepisu wyłącznie z historycznymi poglądami twórców dawnych kodeksów."},
+      {"key": "D", "text": "Teoria dynamiczna (obiektywna) przyjmuje, że tekst prawny po uchwaleniu „odrywa się” od woli historycznego prawodawcy, a jego znaczenie powinno uwzględniać aktualne warunki i potrzeby społeczne (w wariancie teorii aktualnego ustawodawcy — wartości obecnego prawodawcy)."}
+    ],
+    "correct": ["A", "D"],
+    "explanation": "Teoria statyczna (subiektywna) orientuje się na wolę historycznego prawodawcy (wartość: pewność prawa), natomiast dynamiczna (obiektywna) i teoria aktualnego ustawodawcy — na dostosowanie znaczenia tekstu do współczesnych realiów i wartości (wartość: adekwatność i sprawiedliwość)."
+  },
+  {
+    "id": "r15_014",
+    "chapter": 15,
+    "question": "Zgodnie z dyrektywami preferencji (określającymi relacje między rodzajami wykładni) w polskiej kulturze prawnej:",
+    "options": [
+      {"key": "A", "text": "Przyjmuje się zasadę pierwszeństwa (prymatu) wykładni językowej, która służy pewności prawa i komunikatywności tekstu wobec obywateli."},
+      {"key": "B", "text": "Nawet pozornie jasny wynik wykładni językowej powinien zostać zweryfikowany w świetle dyrektyw wykładni systemowej i funkcjonalnej."},
+      {"key": "C", "text": "Od jednoznacznego brzmienia językowego nie wolno odstąpić nigdy, nawet gdy prowadzi ono do oczywistego absurdu lub rażącej sprzeczności z Konstytucją RP."},
+      {"key": "D", "text": "Odstąpienie od jednoznacznego sensu językowego (na rzecz wykładni systemowej lub funkcjonalnej) jest dopuszczalne tylko wyjątkowo — gdy wynik językowy prowadzi do absurdu, narusza wartości konstytucyjne lub przekreśla oczywiste ratio legis, przy zachowaniu zakazów (np. na niekorzyść sprawcy w prawie karnym)."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "Pierwszeństwo wykładni językowej nie ma charakteru absolutnego — po zweryfikowaniu jej wyniku za pomocą reguł systemowych i funkcjonalnych można ją wyjątkowo przełamać, gdy przemawiają za tym szczególnie doniosłe racje (np. uniknięcie absurdu lub niekonstytucyjności), o ile nie stoją temu na przeszkodzie zakazy wykładni rozszerzającej/na niekorzyść."
+  },
+  {
+    "id": "r15_015",
+    "chapter": 15,
+    "question": "W teorii prawa odróżnia się wykładnię w znaczeniu pragmatycznym oraz w znaczeniu apragmatycznym. Które stwierdzenia są prawdziwe?",
+    "options": [
+      {"key": "A", "text": "Wykładnia w znaczeniu pragmatycznym to proces (zespół czynności myślowych) zmierzający do ustalenia właściwego znaczenia tekstu prawnego."},
+      {"key": "B", "text": "Wykładnia w znaczeniu apragmatycznym to rezultat (wytwór) procesu interpretacji, czyli ustalone znaczenie przepisu (odkodowana norma prawna)."},
+      {"key": "C", "text": "Wykładnia w znaczeniu pragmatycznym oznacza wyłącznie ostateczny wynik wykładni, a w znaczeniu apragmatycznym — przebieg czynności interpretacyjnych."},
+      {"key": "D", "text": "Rozróżnienie na wykładnię w sensie pragmatycznym i apragmatycznym odnosi się do ujęcia czynnościowego i wynikowego wykładni, a nie do podziału według podmiotu jej dokonującego."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "W ujęciu pragmatycznym wykładnia jest czynnością (procesem ustalania sensu przepisów), natomiast w ujęciu apragmatycznym — rezultatem tej czynności (przypisanym znaczeniem lub zrekonstruowaną normą). Podział ten dotyczy aspektu czynnościowego i wynikowego, a nie kryterium podmiotowego."
+  },
+  {
+    "id": "r15_016",
+    "chapter": 15,
+    "question": "Wobec których kategorii przepisów obowiązuje co do zasady zakaz wykładni rozszerzającej (oraz analogii na niekorzyść jednostki)?",
+    "options": [
+      {"key": "A", "text": "Przepisów ustanawiających gwarancje procesowe na korzyść oskarżonego."},
+      {"key": "B", "text": "Przepisów o charakterze wyjątkowym (exceptiones non sunt extendendae) oraz przepisów przyznających kompetencje organom władzy publicznej."},
+      {"key": "C", "text": "Wszystkich przepisów prawa zobowiązań regulujących umowy cywilnoprawne."},
+      {"key": "D", "text": "Przepisów prawa karnego materialnego (na niekorzyść sprawcy) oraz przepisów nakładających ciężary publicznoprawne (np. podatki) i ograniczających konstytucyjne prawa człowieka."}
+    ],
+    "correct": ["B", "D"],
+    "explanation": "Zakaz wykładni rozszerzającej chroni przede wszystkim jednostkę przed nadmierną ingerencją władzy: dotyczy wyjątków, norm kompetencyjnych, przepisów karnych na niekorzyść sprawcy, nakładania danin publicznych oraz ograniczeń praw i wolności człowieka."
+  },
+  {
+    "id": "r15_017",
+    "chapter": 15,
+    "question": "Na czym polega różnica między analogia legis a analogia iuris?",
+    "options": [
+      {"key": "A", "text": "Analogia legis polega na odwołaniu się wyłącznie do norm moralnych, natomiast analogia iuris — do definicji słownikowych."},
+      {"key": "B", "text": "Analogia legis jest dopuszczalna wyłącznie w prawie karnym, a analogia iuris — wyłącznie w prawie podatkowym."},
+      {"key": "C", "text": "Oba pojęcia są pełnymi synonimami wnioskowania z przeciwieństwa (argumentum a contrario)."},
+      {"key": "D", "text": "Analogia legis (z ustawy) polega na zastosowaniu do nieuregulowanego stanu faktycznego konkretnego przepisu regulującego stan istotnie podobny, natomiast analogia iuris (z prawa) polega na wyprowadzeniu normy rozstrzygającej z ogólnych zasad całego systemu prawa lub danej gałęzi prawa."}
+    ],
+    "correct": ["D"],
+    "explanation": "Oba rodzaje analogii służą usuwaniu luk w prawie (tam, gdzie analogia jest dopuszczalna): analogia legis opiera się na jednym konkretnym podobnym przepisie, a analogia iuris — na ogólnych zasadach i wartościach systemu (gałęzi) prawa."
+  },
+  {
+    "id": "r15_018",
+    "chapter": 15,
+    "question": "Porównując wnioskowanie per analogiam (z podobieństwa) oraz argumentum a contrario (z przeciwieństwa), należy stwierdzić, że:",
+    "options": [
+      {"key": "A", "text": "Prowadzą one do przeciwstawnych rezultatów dla nieuregulowanego przypadku: analogia rozciąga nań skutek prawny normy, a wnioskowanie a contrario — ten skutek wyłącza."},
+      {"key": "B", "text": "Argumentum a contrario należy stosować obowiązkowo przy każdym wyliczeniu przykładowym (wprowadzonym zwrotem „w szczególności”)."},
+      {"key": "C", "text": "Argumentum a contrario znajduje typowe zastosowanie przy wyliczeniach wyczerpujących (enumeratywnych, np. ze zwrotami „tylko”, „wyłącznie”) oraz w dziedzinach objętych zakazem analogii."},
+      {"key": "D", "text": "Wybór między analogią a wnioskowaniem a contrario ma charakter czysto losowy i nie zależy od celu regulacji ani ocen systemowych."}
+    ],
+    "correct": ["A", "C"],
+    "explanation": "Analogia i a contrario są rozumowaniami konkurencyjnymi. Wyliczenie przykładowe („w szczególności”) otwiera drogę do podobnych przypadków (wyklucza a contrario), natomiast wyliczenie wyczerpujące („wyłącznie”) oraz zakaz analogii przemawiają za a contrario."
+  },
+  {
+    "id": "r15_019",
+    "chapter": 15,
+    "question": "Który z poniższych przykładów ilustruje poprawne zastosowanie wnioskowania argumentum a maiori ad minus (z większego na mniejsze)?",
+    "options": [
+      {"key": "A", "text": "Skoro nie wolno jeździć po parku rowerem, to tym bardziej nie wolno wjeżdżać do parku samochodem ciężarowym."},
+      {"key": "B", "text": "Skoro właścicielowi wolno rzecz sprzedać lub całkowicie nią rozporządzać, to tym bardziej wolno mu ją innej osobie wynająć lub użyczyć."},
+      {"key": "C", "text": "Skoro ustawa przyznaje ulgę wyłącznie studentom, to nie przysługuje ona osobom niebędącym studentami."},
+      {"key": "D", "text": "Skoro przepis zakazuje bicia zwierząt, to tym bardziej zakazuje ich okrutnego zabijania."}
+    ],
+    "correct": ["B"],
+    "explanation": "Argumentum a maiori ad minus dotyczy uprawnień/dozwoleń („jeżeli wolno więcej, to tym bardziej wolno mniej” — opcja B). Opcje A i D to przykłady a minori ad maius (dotyczące zakazów), a opcja C to argumentum a contrario."
+  },
+  {
+    "id": "r15_020",
+    "chapter": 15,
+    "question": "Który z poniższych przykładów ilustruje poprawne zastosowanie wnioskowania argumentum a minori ad maius (z mniejszego na większe)?",
+    "options": [
+      {"key": "A", "text": "Skoro parlament może uchwalić całą nową ustawę, to tym bardziej może zmienić jeden jej artykuł."},
+      {"key": "B", "text": "Skoro pracodawca ma prawo rozwiązać umowę bez wypowiedzenia za ciężkie naruszenie obowiązków, to tym bardziej może zastosować łagodniejszą karę upomnienia."},
+      {"key": "C", "text": "Skoro regulamin parku zakazuje wchodzenia na trawnik, to tym bardziej zakazuje wjeżdżania na ten trawnik samochodem."},
+      {"key": "D", "text": "Skoro ustawa wymaga dla przeniesienia własności nieruchomości formy aktu notarialnego, to zwykła umowa ustna jest w pełni ważna."}
+    ],
+    "correct": ["C"],
+    "explanation": "Argumentum a minori ad maius dotyczy zakazów („jeżeli zakazane jest czynić mniej, to tym bardziej zakazane jest czynić więcej” — opcja C). Opcje A i B to przykłady wnioskowania a maiori ad minus."
+  },
+  {
+    "id": "r15_021",
+    "chapter": 15,
+    "question": "W odniesieniu do wnioskowań (reguł) instrumentalnych w rozumowaniach prawniczych prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "Reguła instrumentalnego nakazu głosi, że jeżeli norma nakazuje realizację określonego celu (stanu rzeczy), to nakazuje również podjęcie działań niezbędnych do jego osiągnięcia."},
+      {"key": "B", "text": "Reguła instrumentalnego zakazu głosi, że jeżeli norma nakazuje realizację określonego celu, to zakazuje podejmowania działań uniemożliwiających osiągnięcie tego celu."},
+      {"key": "C", "text": "Wnioskowania instrumentalne zezwalają na osiąganie nakazanego celu za pomocą absolutnie dowolnych środków, w tym popełniania przestępstw."},
+      {"key": "D", "text": "Reguły instrumentalne są sprzeczne z założeniem racjonalności prawodawcy."}
+    ],
+    "correct": ["A", "B"],
+    "explanation": "Reguły instrumentalnego nakazu i zakazu wyprowadza się ze związków przyczynowych między środkami a nakazanym celem przy założeniu racjonalności prawodawcy — nie uprawniają one jednak do używania środków nielegalnych ani nieproporcjonalnych."
+  },
+  {
+    "id": "r15_022",
+    "chapter": 15,
+    "question": "Rozumowanie argumentum ad absurdum (sprowadzenie do absurdu) w wykładni prawa:",
+    "options": [
+      {"key": "A", "text": "polega na odrzuceniu takiego wariantu interpretacji przepisu, który prowadziłby do skutków oczywiście niedorzecznych, nielogicznych, niewykonalnych lub rażąco sprzecznych z podstawowymi wartościami systemu,"},
+      {"key": "B", "text": "opiera się na założeniu racjonalności prawodawcy,"},
+      {"key": "C", "text": "nakazuje zawsze wybierać ten wariant wykładni, który rodzi najbardziej niedorzeczne konsekwencje praktyczne,"},
+      {"key": "D", "text": "może uzasadniać odstąpienie od dosłownego (literalnego) brzmienia przepisu na rzecz wykładni zwężającej lub celowościowej."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "Argumentum ad absurdum eliminuje niedorzeczne wyniki interpretacji na podstawie założenia, że racjonalny prawodawca nie stanowi norm absurdalnych ani niemożliwych do wykonania (impossibilium nulla obligatio est)."
+  },
+  {
+    "id": "r15_023",
+    "chapter": 15,
+    "question": "Które z poniższych objaśnień klasycznych topików (paremii) prawniczych są prawidłowe?",
+    "options": [
+      {"key": "A", "text": "Audiatur et altera pars — należy wysłuchać także drugiej strony (zasada sprawiedliwego procesu)."},
+      {"key": "B", "text": "Nemo plus iuris in alium transferre potest quam ipse habet — nikt nie może przenieść na drugą osobę więcej praw, niż sam posiada."},
+      {"key": "C", "text": "In dubio pro reo — niedające się usunąć wątpliwości należy rozstrzygać na korzyść oskarżonego."},
+      {"key": "D", "text": "Pacta sunt servanda — każda ze stron umowy może ją jednostronnie i dowolnie złamać bez konsekwencji prawnych."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "Paremia pacta sunt servanda oznacza dokładnie coś przeciwnego niż w opcji D: „umów należy dotrzymywać”. Pozostałe trzy objaśnienia paremii łacińskich są całkowicie poprawne."
+  },
+  {
+    "id": "r15_024",
+    "chapter": 15,
+    "question": "Prawidłowe znaczenia poniższych paremii (topików) prawniczych to:",
+    "options": [
+      {"key": "A", "text": "Volenti non fit iniuria — chcącemu (temu, kto wyraził skuteczną zgodę) nie dzieje się krzywda."},
+      {"key": "B", "text": "Ignorantia iuris nocet — nieznajomość prawa szkodzi."},
+      {"key": "C", "text": "Nemo iudex in causa sua — nikt nie powinien być sędzią we własnej sprawie."},
+      {"key": "D", "text": "Lex retro non agit — prawo nie działa wstecz."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Wszystkie cztery klasyczne paremie łacińskie (wyrażające fundamentalne topiki prawnicze i zasady kultury prawnej) zostały objaśnione prawidłowo."
+  }
+]

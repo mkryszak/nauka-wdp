@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}Kod postępu — Testownik WdP{% endblock %}
+{% block breadcrumb %}<a href="{{ url_for('main.index') }}">Strona główna</a> &raquo; Kod postępu{% endblock %}
+
+{% block content %}
+<h2>Twój kod postępu (bez rejestracji i haseł)</h2>
+
+<div class="panel">
+    <div class="panel-header"><span>Aktualny identyfikator sesji</span></div>
+    <div class="panel-body">
+        <p style="margin-top: 0;">
+            Aplikacja automatycznie zapisuje Twoje wyniki, statystyki i listę błędnych pytań pod poniższym kodem.
+            Jeśli korzystasz z aplikacji online na komputerze i telefonie, zapisz ten kod i wpisz go na drugim urządzeniu,
+            aby mieć dostęp do tych samych postępów.
+        </p>
+        <p><span class="code-display">{{ user_token }}</span></p>
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-header"><span>Przenieś postępy z innego urządzenia</span></div>
+    <div class="panel-body">
+        <form action="{{ url_for('main.account_code') }}" method="post">
+            <input type="hidden" name="action" value="switch">
+            <div class="form-row">
+                <label for="code-input"><strong>Wpisz kod postępu (np. WDP-A7K2-9M3Q):</strong></label><br>
+                <input id="code-input" type="text" name="code" placeholder="WDP-XXXX-XXXX" style="width: 220px; margin-top: 5px; text-transform: uppercase;">
+                <button type="submit" class="btn btn-primary">Wczytaj postęp</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-header"><span>Zerowanie statystyk</span></div>
+    <div class="panel-body">
+        <p style="margin-top: 0;">
+            Chcesz przerobić cały podręcznik od zera? Możesz usunąć wszystkie zapisane podejścia i historię egzaminów dla bieżącego kodu.
+        </p>
+        <form action="{{ url_for('main.account_code') }}" method="post"
+              onsubmit="return confirm('Czy na pewno wyzerować wszystkie Twoje statystyki i historię sesji? Tej operacji nie można cofnąć.');">
+            <input type="hidden" name="action" value="reset">
+            <button type="submit" class="btn btn-danger">Wyzeruj moje statystyki</button>
+        </form>
+    </div>
+</div>
+{% endblock %}

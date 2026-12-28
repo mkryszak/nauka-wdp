@@ -1,0 +1,262 @@
+[
+  {
+    "id": "r12_001",
+    "chapter": 12,
+    "question": "Wśród podstawowych postaw adresatów wobec prawa (motywacji jego przestrzegania) w podręczniku wyróżnia się:",
+    "options": [
+      {"key": "A", "text": "postawę legalistyczną — przestrzeganie prawa z przekonania o powinności posłuszeństwa prawu jako wartości samej w sobie,"},
+      {"key": "B", "text": "postawę oportunistyczną — przestrzeganie prawa na skutek kalkulacji grożącej sankcji albo oczekiwanej nagrody,"},
+      {"key": "C", "text": "postawę konformistyczną — dostosowanie się do zachowań otoczenia lub nawyków społecznych bez głębszej refleksji,"},
+      {"key": "D", "text": "postawę skrajnie anarchistyczną — jako wzorcowy model przestrzegania prawa w państwie demokratycznym."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "Wyróżnia się trzy zasadnicze postawy prowadzące do przestrzegania prawa: legalistyczną, oportunistyczną i konformistyczną."
+  },
+  {
+    "id": "r12_002",
+    "chapter": 12,
+    "question": "Które z poniższych zachowań stanowią formy nieprzestrzegania prawa lub nieakceptowanego korzystania z prawa?",
+    "options": [
+      {"key": "A", "text": "Działanie contra legem — bezpośrednie, otwarte naruszenie nakazu lub zakazu prawnego."},
+      {"key": "B", "text": "Działanie in fraudem legis (obejście prawa) — osiągnięcie celu zakazanego przez prawo za pomocą czynności pozornie zgodnych z jego literą."},
+      {"key": "C", "text": "Nadużycie prawa podmiotowego — czynienie ze swego prawa użytku sprzecznego z jego społeczno-gospodarczym przeznaczeniem lub zasadami współżycia społecznego."},
+      {"key": "D", "text": "Korzystanie z uprawnienia w granicach wyznaczonych przez ustawę i zasady współżycia społecznego."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "Oprócz otwartego naruszenia prawa (contra legem) wyróżnia się obejście prawa (in fraudem legis) oraz nadużycie prawa podmiotowego (np. art. 5 Kodeksu cywilnego)."
+  },
+  {
+    "id": "r12_003",
+    "chapter": 12,
+    "question": "W odniesieniu do obywatelskiego nieposłuszeństwa (civil disobedience) prawdziwe są twierdzenia, że:",
+    "options": [
+      {"key": "A", "text": "Polega ono na jawnym, publicznym i pokojowym (bez użycia przemocy) naruszeniu prawa uznawanego za rażąco niesprawiedliwe."},
+      {"key": "B", "text": "Jego uczestnicy co do zasady wyrażają gotowość poniesienia przewidzianej prawem kary, aby zwrócić uwagę opinii publicznej na niesprawiedliwość regulacji."},
+      {"key": "C", "text": "Jest tożsame z każdym potajemnym popełnieniem przestępstwa dla własnej korzyści majątkowej."},
+      {"key": "D", "text": "Zmierza zazwyczaj do wywołania zmiany niesprawiedliwego prawa lub polityki władz, a nie do obalenia całego porządku konstytucyjnego przemocą."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "Obywatelskie nieposłuszeństwo (m.in. w ujęciu H.D. Thoreau, M. Gandhiego, M.L. Kinga, J. Rawlsa) cechuje jawność, pokojowy charakter, motywacja sumieniem/dobrem wspólnym oraz gotowość poniesienia konsekwencji prawnych."
+  },
+  {
+    "id": "r12_004",
+    "chapter": 12,
+    "question": "Rozróżniając skuteczność behawioralną i finistyczną prawa, należy wskazać, że:",
+    "options": [
+      {"key": "A", "text": "Skuteczność behawioralna zachodzi wtedy, gdy adresaci faktycznie zachowują się zgodnie z dyspozycją normy."},
+      {"key": "B", "text": "Skuteczność finistyczna (celowościowa) oznacza osiągnięcie zamierzonego przez prawodawcę celu społecznego lub gospodarczego."},
+      {"key": "C", "text": "Norma może być skuteczna behawioralnie, a mimo to nieskuteczna finistycznie (jeśli prawodawca dobrał niewłaściwe środki do zamierzonego celu)."},
+      {"key": "D", "text": "Osiągnięcie skuteczności behawioralnej zawsze automatycznie gwarantuje osiągnięcie skuteczności finistycznej."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "Skuteczność behawioralna dotyczy samego zachowania zgodnego z dyspozycją normy, a finistyczna — osiągnięcia zamierzonego celu społecznego lub gospodarczego. Jeżeli prawodawca błędnie dobrał środki, norma może być przestrzegana (skuteczna behawioralnie), lecz nie przynosić zamierzonego rezultatu (nieskuteczna finistycznie)."
+  },
+  {
+    "id": "r12_005",
+    "chapter": 12,
+    "question": "W teorii prawa rozróżnia się pojęcie celu prawa oraz funkcji prawa. Prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "cel prawa to zamierzony przez prawodawcę, przyszły stan rzeczy, który regulacja prawna ma osiągnąć,"},
+      {"key": "B", "text": "pojęcia celu prawa i funkcji prawa są całkowicie tożsame, ponieważ prawo wywołuje wyłącznie skutki przewidziane przez prawodawcę,"},
+      {"key": "C", "text": "funkcja prawa to obiektywne, rzeczywiste skutki i role, jakie prawo faktycznie wywiera w życiu społecznym — mogą one pokrywać się z celami albo od nich odbiegać,"},
+      {"key": "D", "text": "funkcją prawa nazywa się wyłącznie tekst preambuły umieszczonej na początku ustawy."}
+    ],
+    "correct": ["A", "C"],
+    "explanation": "Cel jest kategorią intencjonalną (zamierzeniem prawodawcy), natomiast funkcja odnosi się do rzeczywistego oddziaływania prawa w społeczeństwie, obejmując również skutki uboczne lub niezamierzone."
+  },
+  {
+    "id": "r12_006",
+    "chapter": 12,
+    "question": "W podziale funkcji prawa ze względu na kierunek zmian społecznych (funkcja stabilizacyjna i dynamizująca) prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "funkcja stabilizacyjna polega na ciągłym, rewolucyjnym zmienianiu podstawowych instytucji ustrojowych,"},
+      {"key": "B", "text": "funkcja stabilizacyjna polega na utrwalaniu istniejącego ładu społecznego, gospodarczego i politycznego oraz zapewnianiu przewidywalności obrotu,"},
+      {"key": "C", "text": "system prawa nie może pełnić funkcji stabilizacyjnej w jednej dziedzinie życia i dynamizującej w innej,"},
+      {"key": "D", "text": "funkcja dynamizująca (innowacyjna) polega na inicjowaniu, wspieraniu i stymulowaniu pożądanych przemian społecznych lub gospodarczych."}
+    ],
+    "correct": ["B", "D"],
+    "explanation": "Prawo jednocześnie stabilizuje pożądane elementy ładu społecznego (funkcja stabilizacyjna) oraz służy wprowadzaniu reform i zmian w wybranych obszarach (funkcja dynamizująca)."
+  },
+  {
+    "id": "r12_007",
+    "chapter": 12,
+    "question": "W klasyfikacji funkcji prawa ze względu na charakter (rodzaj) oddziaływania na życie społeczne wyróżnia się m.in.:",
+    "options": [
+      {"key": "A", "text": "funkcję ochronną — zabezpieczanie dóbr i wartości istotnych dla jednostki i wspólnoty (np. życia, zdrowia, własności, bezpieczeństwa),"},
+      {"key": "B", "text": "funkcję organizacyjną — tworzenie ram instytucjonalnych dla działania państwa, organów władzy oraz obrotu gospodarczego,"},
+      {"key": "C", "text": "funkcję kontrolną — poddawanie zachowań adresatów ocenie z punktu widzenia zgodności z normami i przeciwdziałanie zachowaniom dewiacyjnym,"},
+      {"key": "D", "text": "funkcję dystrybutywną — podział dóbr, świadczeń oraz ciężarów publicznych (np. podatków) w społeczeństwie."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Wszystkie cztery funkcje (ochronna, organizacyjna, kontrolna i dystrybutywna) należą do podstawowego katalogu funkcji prawa omawianego w podręczniku."
+  },
+  {
+    "id": "r12_008",
+    "chapter": 12,
+    "question": "W odniesieniu do funkcji represyjnej, wychowawczej oraz rozstrzygania konfliktów prawdziwe są twierdzenia, że:",
+    "options": [
+      {"key": "A", "text": "funkcja represyjna wyraża się w stosowaniu dolegliwości (kar) za naruszenie prawa oraz w działaniu odstraszającym (prewencyjnym),"},
+      {"key": "B", "text": "funkcja wychowawcza (socjalizacyjna) polega na kształtowaniu postaw szacunku wobec prawa oraz utrwalaniu społecznie akceptowanych wzorców postępowania,"},
+      {"key": "C", "text": "funkcja wychowawcza prawa realizowana jest wyłącznie poprzez orzekanie kary dożywotniego pozbawienia wolności,"},
+      {"key": "D", "text": "funkcja rozstrzygania konfliktów zapewnia pokojowe, zinstytucjonalizowane procedury rozwiązywania sporów (np. postępowanie sądowe, arbitraż, mediacja)."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "Funkcje represyjna, wychowawcza (socjalizacyjna) oraz rozstrzygania konfliktów uzupełniają katalog ról pełnionych przez prawo. Funkcja wychowawcza obejmuje szerokie oddziaływanie norm różnych gałęzi prawa, a nie wyłącznie najsurowsze kary."
+  },
+  {
+    "id": "r12_009",
+    "chapter": 12,
+    "question": "W socjologii i teorii prawa wyróżnia się funkcje zamierzone i niezamierzone oraz funkcje jawne i ukryte. Prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "funkcje niezamierzone (uboczne, niekiedy dysfunkcje) to skutki działania prawa nieprzewidziane lub niepożądane przez prawodawcę (np. rozrost szarej strefy wskutek nadmiernego opodatkowania),"},
+      {"key": "B", "text": "w demokratycznym państwie prawnym ustawy nigdy nie wywołują funkcji niezamierzonych,"},
+      {"key": "C", "text": "funkcje ukryte występują wyłącznie w ustawach tajnych, nieogłoszonych w Dzienniku Ustaw,"},
+      {"key": "D", "text": "funkcje jawne są otwarcie deklarowane i uświadamiane przez uczestników życia społecznego, natomiast funkcje ukryte realizują się poza oficjalnymi deklaracjami prawodawcy lub świadomością adresatów."}
+    ],
+    "correct": ["A", "D"],
+    "explanation": "Rozróżnienie funkcji jawnych i ukrytych (R. Merton) oraz zamierzonych i niezamierzonych pokazuje, że nawet jawnie ogłoszone prawo demokratyczne może wywoływać nieprzewidziane lub nieoficjalne skutki społeczne."
+  },
+  {
+    "id": "r12_010",
+    "chapter": 12,
+    "question": "Podstawowa różnica między przestrzeganiem prawa a stosowaniem prawa polega na tym, że:",
+    "options": [
+      {"key": "A", "text": "przestrzeganie prawa dotyczy wyłącznie sądów, a stosowanie prawa wyłącznie obywateli,"},
+      {"key": "B", "text": "przestrzeganie prawa to zachowanie adresata zgodne z dyspozycją normy, natomiast stosowanie prawa to władcze rozstrzyganie przez kompetentny organ o konsekwencjach prawnych konkretnego stanu faktycznego (np. wydanie wyroku lub decyzji),"},
+      {"key": "C", "text": "przestrzeganie prawa odnosi się wyłącznie do prawa cywilnego, a stosowanie prawa wyłącznie do prawa karnego,"},
+      {"key": "D", "text": "między przestrzeganiem a stosowaniem prawa nie ma w teorii prawa żadnej różnicy znaczeniowej."}
+    ],
+    "correct": ["B"],
+    "explanation": "Przestrzeganie prawa polega na postępowaniu zgodnie z normą (realizacji nakazu lub poszanowaniu zakazu). Stosowanie prawa jest zinstytucjonalizowanym procesem podejmowania wiążących decyzji indywidualno-konkretnych przez organy władzy publicznej."
+  },
+  {
+    "id": "r12_011",
+    "chapter": 12,
+    "question": "W pogłębionej charakterystyce postaw wobec prawa (w tym odmian legalizmu oraz postawy nihilistycznej) prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "legalizm krytyczny łączy szacunek dla prawa i gotowość jego przestrzegania z refleksją aksjologiczną oraz dążeniem do naprawy wadliwych przepisów legalnymi środkami (np. postulaty de lege ferenda),"},
+      {"key": "B", "text": "legalizm bezkrytyczny (ślepy) oznacza bezrefleksyjne posłuszeństwo wobec każdego ustanowionego przepisu, nawet rażąco niesprawiedliwego,"},
+      {"key": "C", "text": "postawa nihilistyczna wyraża odrzucenie szacunku dla prawa i negowanie jego wartości jako regulatora życia społecznego,"},
+      {"key": "D", "text": "legalizm krytyczny polega na łamaniu każdego przepisu dla osiągnięcia osobistej korzyści majątkowej."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "W obrębie postawy legalistycznej odróżnia się legalizm bezkrytyczny (ślepy) od legalizmu krytycznego (szacunek dla prawa połączony z oceną moralną i gotowością do legalnych reform). Przeciwieństwem szacunku dla prawa jest postawa nihilistyczna."
+  },
+  {
+    "id": "r12_012",
+    "chapter": 12,
+    "question": "W odniesieniu do obejścia prawa (działania in fraudem legis) prawdziwe są twierdzenia, że:",
+    "options": [
+      {"key": "A", "text": "stanowi ono w pełni dozwolony i chroniony przez prawo cywilne sposób unikania skutków norm bezwzględnie wiążących,"},
+      {"key": "B", "text": "polega na osiągnięciu rezultatu zakazanego przez prawo za pomocą czynności formalnie (pozornie) nienaruszających bezpośrednio literalnego brzmienia zakazu,"},
+      {"key": "C", "text": "w polskim prawie cywilnym czynność prawna mająca na celu obejście ustawy jest nieważna (art. 58 § 1 Kodeksu cywilnego),"},
+      {"key": "D", "text": "jest pojęciem synonimicznym z obywatelskim nieposłuszeństwem."}
+    ],
+    "correct": ["B", "C"],
+    "explanation": "Działanie in fraudem legis polega na instrumentalnym wykorzystaniu konstrukcji prawnych do osiągnięcia celu zakazanego przez prawo. Zgodnie z art. 58 § 1 k.c. czynność prawna mająca na celu obejście ustawy jest nieważna."
+  },
+  {
+    "id": "r12_013",
+    "chapter": 12,
+    "question": "Konstrukcja nadużycia prawa podmiotowego (wyrażona m.in. w art. 5 Kodeksu cywilnego) polega na tym, że:",
+    "options": [
+      {"key": "A", "text": "podmiot formalnie korzysta z przysługującego mu prawa, lecz czyni ze swego prawa użytek sprzeczny z jego społeczno-gospodarczym przeznaczeniem lub zasadami współżycia społecznego,"},
+      {"key": "B", "text": "podmiot działa bez jakiejkolwiek podstawy prawnej i nie posiada żadnego uprawnienia,"},
+      {"key": "C", "text": "znajduje ona zastosowanie wyłącznie w prawie karnym, a jest nieznana polskiemu prawu cywilnemu,"},
+      {"key": "D", "text": "takie działanie lub zaniechanie uprawnionego nie jest uważane za wykonywanie prawa i nie korzysta z ochrony prawnej."}
+    ],
+    "correct": ["A", "D"],
+    "explanation": "Art. 5 Kodeksu cywilnego zakazuje czynienia ze swego prawa użytku sprzecznego ze społeczno-gospodarczym przeznaczeniem prawa lub zasadami współżycia społecznego, pozbawiając takie zachowanie ochrony prawnej."
+  },
+  {
+    "id": "r12_014",
+    "chapter": 12,
+    "question": "Porównując obywatelskie nieposłuszeństwo (civil disobedience) ze sprzeciwem sumienia (conscientious objection) oraz zbrojnym oporem (rewolucją), należy stwierdzić, że:",
+    "options": [
+      {"key": "A", "text": "sprzeciw sumienia polega na odmowie wykonania konkretnego obowiązku prawnego ze względu na osobiste przekonania moralne lub religijne (np. klauzula sumienia lekarza lub odmowa służby wojskowej) i nie musi mieć charakteru publicznej akcji zmierzającej do zmiany prawa dla ogółu,"},
+      {"key": "B", "text": "obywatelskie nieposłuszeństwo różni się od zbrojnej rewolucji tym, że wyklucza użycie przemocy i nie zmierza do siłowego obalenia całego porządku konstytucyjnego,"},
+      {"key": "C", "text": "polskie prawo całkowicie wyklucza możliwość ustawowego uwzględnienia sprzeciwu sumienia w jakiejkolwiek dziedzinie życia,"},
+      {"key": "D", "text": "obywatelskie nieposłuszeństwo jest działaniem w pełni legalnym w świetle prawa pozytywnego i z definicji nigdy nie wiąże się z odpowiedzialnością prawną."}
+    ],
+    "correct": ["A", "B"],
+    "explanation": "Sprzeciw sumienia ma charakter indywidualnej odmowy wykonania obowiązku wbrew własnemu sumieniu (i bywa wprost regulowany przez prawo, np. art. 85 ust. 3 Konstytucji RP czy klauzula sumienia lekarza). Obywatelskie nieposłuszeństwo jest aktem bezprawia w świetle prawa pozytywnego (stąd gotowość poniesienia kary), ale pokojowym i odróżnianym od zbrojnej rewolucji."
+  },
+  {
+    "id": "r12_015",
+    "chapter": 12,
+    "question": "W odniesieniu do zasady ignorantia iuris nocet (fikcji powszechnej znajomości prawa) prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "oznacza ona, że nieznajomość należycie ogłoszonego prawa szkodzi i co do zasady nie zwalnia adresata z odpowiedzialności prawnej,"},
+      {"key": "B", "text": "stanowi rozwiązanie (fikcję) normatywne niezbędne dla pewności obrotu prawnego, a nie opis faktycznego stanu wiedzy obywateli o wszystkich ustawach,"},
+      {"key": "C", "text": "w polskim prawie karnym ma charakter absolutny i nigdy nie uwzględnia usprawiedliwionej nieświadomości bezprawności czynu,"},
+      {"key": "D", "text": "zwalnia organy państwa z konstytucyjnego obowiązku ogłaszania ustaw i rozporządzeń w dziennikach urzędowych."}
+    ],
+    "correct": ["A", "B"],
+    "explanation": "Zasada ignorantia iuris nocet jest fikcją normatywną opartą na dostępności należycie ogłoszonego prawa. Dopuszcza jednak ustawowe wyjątki — np. w prawie karnym usprawiedliwiona nieświadomość bezprawności wyłącza winę i przestępność czynu (art. 30 k.k.)."
+  },
+  {
+    "id": "r12_016",
+    "chapter": 12,
+    "question": "Do podstawowych elementów składających się na świadomość prawną społeczeństwa zalicza się w teorii i socjologii prawa:",
+    "options": [
+      {"key": "A", "text": "wiedzę (znajomość) o obowiązującym prawie oraz jego podstawowych zasadach,"},
+      {"key": "B", "text": "oceny obowiązującego prawa i funkcjonowania organów wymiaru sprawiedliwości,"},
+      {"key": "C", "text": "postawy wobec prawa (gotowość do jego przestrzegania lub kwestionowania),"},
+      {"key": "D", "text": "postulaty dotyczące pożądanych zmian w prawie (oczekiwania de lege ferenda)."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Świadomość prawna obejmuje cztery klasyczne składniki: element poznawczy (wiedza o prawie), ocenny (oceny prawa), behawioralno-motywacyjny (postawy wobec prawa) oraz postulatywny (postulaty zmian prawa)."
+  },
+  {
+    "id": "r12_017",
+    "chapter": 12,
+    "question": "W odniesieniu do rodzajów skuteczności prawa prawdziwe są następujące stwierdzenia:",
+    "options": [
+      {"key": "A", "text": "Skuteczność behawioralna zachodzi wyłącznie wtedy, gdy adresaci głęboko akceptują wartości moralne leżące u podstaw normy."},
+      {"key": "B", "text": "Skuteczność finistyczna (celowościowa) polega wyłącznie na nałożeniu jak największej liczby kar finansowych na obywateli."},
+      {"key": "C", "text": "Skuteczność aksjologiczna przejawia się w akceptacji i internalizacji przez adresatów wartości chronionych przez normę prawną."},
+      {"key": "D", "text": "Skuteczność społeczno-wychowawcza polega na utrwaleniu w społeczeństwie pożądanych postaw i nawyków pod wpływem oddziaływania prawa."}
+    ],
+    "correct": ["C", "D"],
+    "explanation": "Skuteczność behawioralna dotyczy samego faktu zachowania zgodnego z normą (niezależnie od motywacji), finistyczna — osiągnięcia zamierzonego celu społecznego, aksjologiczna — akceptacji wartości normy, a społeczno-wychowawcza — ukształtowania trwałych postaw i wzorców zachowań."
+  },
+  {
+    "id": "r12_018",
+    "chapter": 12,
+    "question": "W analizie rzeczywistych skutków działania prawa w społeczeństwie rozróżnia się skutki eufunkcjonalne oraz dysfunkcjonalne. Prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "skutki eufunkcjonalne sprzyjają utrzymaniu, sprawnemu funkcjonowaniu i rozwojowi ładu społecznego oraz realizacji społecznie akceptowanych wartości,"},
+      {"key": "B", "text": "skutki dysfunkcjonalne (dysfunkcje prawa) zakłócają funkcjonowanie systemu społecznego lub utrudniają realizację zakładanych celów (np. nadmierny formalizm procedur paraliżujący obrót gospodarczy),"},
+      {"key": "C", "text": "ta sama regulacja prawna nie może jednocześnie wywoływać skutków eufunkcjonalnych dla jednej grupy społecznej i dysfunkcjonalnych dla innej,"},
+      {"key": "D", "text": "każda ustawa uchwalona w demokratycznym parlamencie wywołuje w praktyce wyłącznie skutki eufunkcjonalne."}
+    ],
+    "correct": ["A", "B"],
+    "explanation": "W socjologii i teorii prawa (m.in. za R. Mertonem) odróżnia się skutki eufunkcjonalne (korzystne dla ładu społecznego) od dysfunkcjonalnych (zakłócających jego funkcjonowanie). Ta sama regulacja może wywoływać skutki eufunkcjonalne w jednym obszarze, a dysfunkcjonalne w innym."
+  },
+  {
+    "id": "r12_019",
+    "chapter": 12,
+    "question": "Do kluczowych warunków (czynników) sprzyjających skuteczności prawa należą:",
+    "options": [
+      {"key": "A", "text": "trafna diagnoza rzeczywistości społecznej i właściwy dobór środków prawnych do zamierzonych celów,"},
+      {"key": "B", "text": "jasność, komunikatywność, spójność oraz stabilność przepisów prawnych i ich należyte udostępnienie adresatom,"},
+      {"key": "C", "text": "zgodność norm prawnych z podstawowymi wartościami i normami moralnymi akceptowanymi w społeczeństwie,"},
+      {"key": "D", "text": "sprawne, sprawiedliwe i nieuchronne działanie organów stosujących prawo (w tym nieuchronność, a nie tylko surowość sankcji)."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Skuteczność prawa zależy zarówno od jakości legislacji (racjonalności instrumentalnej, jasności, stabilności), jak i od akceptacji aksjologicznej oraz sprawnego, nieuchronnego działania aparatu stosowania prawa."
+  },
+  {
+    "id": "r12_020",
+    "chapter": 12,
+    "question": "W świetle rozważań o granicach i uwarunkowaniach skuteczności prawa zjawisko tzw. inflacji prawa polega na tym, że:",
+    "options": [
+      {"key": "A", "text": "im częściej prawodawca zmienia ustawy, tym wyższa jest pewność prawa i świadomość prawna obywateli,"},
+      {"key": "B", "text": "nadprodukcja aktów normatywnych oraz ich częste, chaotyczne nowelizacje obniżają komunikatywność, stabilność i skuteczność prawa,"},
+      {"key": "C", "text": "prawo jest zawsze jedynym i najbardziej skutecznym narzędziem regulowania wszystkich sfer życia, w tym prywatnych uczuć,"},
+      {"key": "D", "text": "jedynym czynnikiem decydującym o przestrzeganiu prawa jest wysokość sankcji karnej, podczas gdy jej nieuchronność nie ma żadnego znaczenia."}
+    ],
+    "correct": ["B"],
+    "explanation": "Inflacja prawa (nadmiar szczegółowych regulacji i ich niestabilność) osłabia zaufanie do państwa, utrudnia znajomość norm oraz obniża skuteczność systemu prawnego. Ponadto prawo ma swoje granice — nie każdą sferę życia da się efektywnie uregulować przymusem prawnym."
+  }
+]

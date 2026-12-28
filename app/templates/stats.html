@@ -1,0 +1,138 @@
+{% extends "base.html" %}
+{% block title %}Statystyki i błędy — Testownik WdP{% endblock %}
+{% block breadcrumb %}<a href="{{ url_for('main.index') }}">Strona główna</a> &raquo; Statystyki i pytania błędne{% endblock %}
+
+{% block content %}
+<h2>Statystyki nauki i historia podejść</h2>
+
+<div class="summary-grid">
+    <div class="summary-box">
+        <span class="big">{{ nav_mastered_count }} / {{ nav_total_questions }}</span>
+        <span class="lbl">Opanowanych pytań</span>
+    </div>
+    <div class="summary-box">
+        <span class="big">{{ wrong_questions|length }}</span>
+        <span class="lbl">Pytań do powtórki (0 pkt)</span>
+    </div>
+    <div class="summary-box">
+        <span class="big">{{ total_attempts }}</span>
+        <span class="lbl">Wszystkich odpowiedzi</span>
+    </div>
+    <div class="summary-box">
+        <span class="big">{% if overall_accuracy is not none %}{{ overall_accuracy }}%{% else %}—{% endif %}</span>
+        <span class="lbl">Skuteczność łączna (0/1)</span>
+    </div>
+</div>
+
+{% if wrong_questions %}
+<div class="panel">
+    <div class="panel-header">
+        <span>Pytania wymagające powtórki ({{ wrong_questions|length }})</span>
+        <form action="{{ url_for('main.start_mistakes') }}" method="post" class="form-inline">
+            <button type="submit" class="btn btn-danger btn-sm">Powtórz wszystkie błędne &raquo;</button>
+        </form>
+    </div>
+    <div class="panel-body" style="padding: 0;">
+        <table class="classic-table" style="margin: 0; border: none;">
+            <thead>
+                <tr>
+                    <th style="width: 90px;" class="text-center">Rozdział</th>
+                    <th>Treść pytania</th>
+                    <th style="width: 90px;" class="text-center">ID</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for item in wrong_questions %}
+                <tr>
+                    <td class="text-center">
+                        <a href="{{ url_for('main.chapter_detail', chapter_id=item.chapter.id) }}">Rozdz. {{ item.chapter.roman }}</a>
+                    </td>
+                    <td>{{ item.question.question }}</td>
+                    <td class="text-center muted">{{ item.question.id }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endif %}
+
+<h3>Skuteczność w poszczególnych rozdziałach</h3>
+<table class="classic-table">
+    <thead>
+        <tr>
+            <th style="width: 75px;" class="text-center">Rozdz.</th>
+            <th>Tytuł rozdziału</th>
+            <th style="width: 95px;" class="text-center">Opanowane</th>
+            <th style="width: 90px;" class="text-center">Błędne</th>
+            <th style="width: 85px;" class="text-center">Podejść</th>
+            <th style="width: 100px;" class="text-center">Skuteczność</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for ch in chapter_rows %}
+        <tr>
+            <td class="text-center"><strong>{{ ch.roman }}</strong></td>
+            <td><a href="{{ url_for('main.chapter_detail', chapter_id=ch.id) }}">{{ ch.title }}</a></td>
+            <td class="text-center">{{ ch.mastered }} / {{ ch.total }}</td>
+            <td class="text-center">
+                {% if ch.wrong > 0 %}<span class="tag tag-bad">{{ ch.wrong }}</span>{% else %}0{% endif %}
+            </td>
+            <td class="text-center">{{ ch.attempts }}</td>
+            <td class="text-center">
+                {% if ch.accuracy is not none %}
+                    <strong>{{ ch.accuracy }}%</strong>
+                {% else %}
+                    <span class="muted">—</span>
+                {% endif %}
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+<h3>Historia sesji i egzaminów próbnych</h3>
+{% if recent_sessions %}
+<table class="classic-table">
+    <thead>
+        <tr>
+            <th style="width: 150px;">Data (UTC)</th>
+            <th style="width: 85px;" class="text-center">Tryb</th>
+            <th>Opis sesji</th>
+            <th style="width: 110px;" class="text-center">Wynik</th>
+            <th style="width: 110px;" class="text-center">Akcja</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for s in recent_sessions %}
+        <tr>
+            <td>{{ s.started_at }}</td>
+            <td class="text-center">
+                {% if s.mode == 'exam' %}<span class="tag">Egzamin</span>
+                {% elif s.mode == 'mistakes' %}<span class="tag tag-bad">Powtórka</span>
+                {% else %}<span class="tag tag-ok">Nauka</span>
+                {% endif %}
+            </td>
+            <td>{{ s.title }}</td>
+            <td class="text-center">
+                {% if s.finished_at %}
+                    <strong>{{ s.score }} / {{ s.total }}</strong>
+                {% else %}
+                    <span class="muted">w trakcie</span>
+                {% endif %}
+            </td>
+            <td class="text-center">
+                {% if s.finished_at %}
+                    <a href="{{ url_for('main.session_result', session_id=s.id) }}" class="btn btn-sm">Protokół</a>
+                {% else %}
+                    <a href="{{ url_for('main.view_session', session_id=s.id) }}" class="btn btn-primary btn-sm">Kontynuuj</a>
+                {% endif %}
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% else %}
+<p class="muted">Nie masz jeszcze żadnych zapisanych sesji. Wybierz rozdział na stronie głównej, aby zacząć naukę.</p>
+{% endif %}
+{% endblock %}

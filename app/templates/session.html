@@ -1,0 +1,256 @@
+{% extends "base.html" %}
+{% set letters = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'] %}
+{% block title %}{{ sess.title }} (Pytanie {{ q_index + 1 }}/{{ total }}) — Testownik WdP{% endblock %}
+{% block breadcrumb %}
+    <a href="{{ url_for('main.index') }}">Strona główna</a> &raquo;
+    {{ sess.title }} &raquo;
+    Pytanie {{ q_index + 1 }} z {{ total }}
+{% endblock %}
+
+{% block content %}
+<div class="panel">
+    <div class="panel-header">
+        <span>{{ sess.title }}</span>
+        <div style="display: flex; align-items: center; gap: 10px;">
+            {% if sess.mode == 'exam' %}
+                <span>Zapisano odpowiedzi: <strong>{{ answered_count }} / {{ total }}</strong></span>
+                {% if remaining_seconds is not none %}
+                    <span id="exam-timer" class="exam-timer" data-seconds="{{ remaining_seconds }}">--:--</span>
+                {% endif %}
+            {% else %}
+                <span>Wynik bieżący: <strong>{{ sess.score }} / {{ sess.checked|length }}</strong> pkt</span>
+            {% endif %}
+        </div>
+    </div>
+
+    <div class="panel-body">
+        {% set done_count = answered_count if sess.mode == 'exam' else sess.checked|length %}
+        {% set pct = ((done_count / total) * 100) | round | int if total > 0 else 0 %}
+        <div class="progress-bar">
+            <div class="progress-fill" style="width: {{ pct }}%;"></div>
+        </div>
+        <div class="progress-text">
+            Postęp sesji: {{ done_count }} / {{ total }} ({{ pct }}%)
+            &nbsp;|&nbsp;
+            Pytanie bieżące: <strong>{{ q_index + 1 }} z {{ total }}</strong>
+            {% if chapter %}
+                &nbsp;|&nbsp; Rozdział {{ chapter.roman }}: {{ chapter.title }}
+            {% endif %}
+        </div>
+    </div>
+</div>
+
+{% if sess.mode == 'exam' %}
+<form id="exam-form" action="{{ url_for('main.submit_answer', session_id=sess.id) }}" method="post">
+    <input type="hidden" name="q_index" value="{{ q_index }}">
+
+    <div class="panel">
+        <div class="panel-header">
+            <span>Nawigacja po pytaniach (kliknięcie numeru zapisuje bieżące zaznaczenia)</span>
+        </div>
+        <div class="panel-body" style="padding: 9px 12px;">
+            <div class="q-grid" style="margin-bottom: 0;">
+                {% for item in nav_items %}
+                    <button type="submit"
+                            name="action"
+                            value="goto:{{ item.index }}"
+                            class="q-cell {{ item.status }} {% if item.index == q_index %}current{% endif %}"
+                            title="Pytanie {{ item.num }}">
+                        {{ item.num }}
+                    </button>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+
+    <div class="panel">
+        <div class="panel-header">
+            <span>Pytanie {{ q_index + 1 }} z {{ total }}</span>
+            <span class="muted">ID: {{ question.id }}</span>
+        </div>
+        <div class="panel-body">
+            <p class="question-text">{{ question.question }}</p>
+            <p class="question-hint">Zaznacz wszystkie poprawne odpowiedzi (może być 1, kilka lub wszystkie; pełny punkt tylko za komplet).</p>
+
+            <div class="option-list">
+                {% for opt in options %}
+                    <label class="option-row">
+                        <input type="checkbox"
+                               name="selected"
+                               value="{{ opt.key }}"
+                               {% if opt.key in selected %}checked{% endif %}>
+                        <span class="option-key">{{ letters[loop.index0] }}.</span>
+                        <span>{{ opt.text }}</span>
+                    </label>
+                {% endfor %}
+            </div>
+
+            <div class="toolbar">
+                <div>
+                    {% if q_index > 0 %}
+                        <button type="submit" name="action" value="prev" class="btn">&laquo; Poprzednie</button>
+                    {% endif %}
+                    {% if q_index + 1 < total %}
+                        <button type="submit" name="action" value="next" class="btn btn-primary">Zapisz i następne &raquo;</button>
+                    {% else %}
+                        <button type="submit" name="action" value="goto:{{ q_index }}" class="btn">Zapisz odpowiedź</button>
+                    {% endif %}
+                </div>
+                <div>
+                    <button type="submit"
+                            name="action"
+                            value="finish"
+                            class="btn btn-danger"
+                            onclick="return confirm('Czy na pewno zakończyć egzamin i przejść do sprawdzenia wyników?');">
+                        Zakończ egzamin i sprawdź &raquo;
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</form>
+
+{% if remaining_seconds is not none %}
+<script>
+(function() {
+    var el = document.getElementById('exam-timer');
+    if (!el) return;
+    var secs = parseInt(el.getAttribute('data-seconds'), 10);
+    function render() {
+        var m = Math.floor(secs / 60);
+        var s = secs % 60;
+        el.textContent = 'Pozostały czas: ' + (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+        if (secs <= 180) {
+            el.classList.add('urgent');
+        }
+    }
+    render();
+    var interval = setInterval(function() {
+        secs -= 1;
+        if (secs <= 0) {
+            clearInterval(interval);
+            el.textContent = 'Czas minął — sprawdzanie...';
+            var form = document.getElementById('exam-form');
+            var hidden = document.createElement('input');
+            hidden.type = 'hidden';
+            hidden.name = 'action';
+            hidden.value = 'finish';
+            form.appendChild(hidden);
+            form.submit();
+            return;
+        }
+        render();
+    }, 1000);
+})();
+</script>
+{% endif %}
+
+{% else %}
+<!-- TRYB NAUKI / POWTÓRKI BŁĘDNYCH -->
+<div class="panel">
+    <div class="panel-header">
+        <span>Pytania w sesji</span>
+        <form action="{{ url_for('main.finish_session', session_id=sess.id) }}" method="post" class="form-inline">
+            <button type="submit" class="btn btn-sm">Zakończ i pokaż podsumowanie</button>
+        </form>
+    </div>
+    <div class="panel-body" style="padding: 9px 12px;">
+        <div class="q-grid" style="margin-bottom: 0;">
+            {% for item in nav_items %}
+                <a href="{{ url_for('main.view_session', session_id=sess.id, q=item.index) }}"
+                   class="q-cell {{ item.status }} {% if item.index == q_index %}current{% endif %}">
+                    {{ item.num }}
+                </a>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-header">
+        <span>Pytanie {{ q_index + 1 }} z {{ total }}</span>
+        <span class="muted">ID: {{ question.id }}</span>
+    </div>
+    <div class="panel-body">
+        <p class="question-text">{{ question.question }}</p>
+
+        {% if not is_checked %}
+            <p class="question-hint">Zaznacz wszystkie poprawne odpowiedzi i kliknij „Sprawdź odpowiedź”.</p>
+            <form action="{{ url_for('main.submit_answer', session_id=sess.id) }}" method="post">
+                <input type="hidden" name="q_index" value="{{ q_index }}">
+                <div class="option-list">
+                    {% for opt in options %}
+                        <label class="option-row">
+                            <input type="checkbox" name="selected" value="{{ opt.key }}">
+                            <span class="option-key">{{ letters[loop.index0] }}.</span>
+                            <span>{{ opt.text }}</span>
+                        </label>
+                    {% endfor %}
+                </div>
+                <div class="toolbar">
+                    <div>
+                        {% if q_index > 0 %}
+                            <a href="{{ url_for('main.view_session', session_id=sess.id, q=q_index - 1) }}" class="btn">&laquo; Poprzednie</a>
+                        {% endif %}
+                    </div>
+                    <div>
+                        <button type="submit" class="btn btn-primary">Sprawdź odpowiedź (0/1 pkt)</button>
+                    </div>
+                </div>
+            </form>
+        {% else %}
+            {% if eval_result.is_correct %}
+                <div class="verdict-box verdict-ok">
+                    [1 PKT] Odpowiedź w pełni poprawna!
+                </div>
+            {% else %}
+                <div class="verdict-box verdict-bad">
+                    [0 PKT] Odpowiedź niepełna lub błędna — do uzyskania 1 pkt wymagane są wszystkie i wyłącznie poprawne odpowiedzi.
+                </div>
+            {% endif %}
+
+            <div class="option-list">
+                {% for opt in options %}
+                    {% set st = eval_result.option_states[opt.key] %}
+                    <div class="option-row opt-{{ st.replace('_', '-') }}">
+                        <input type="checkbox" disabled {% if opt.key in eval_result.selected %}checked{% endif %}>
+                        <span class="option-key">{{ letters[loop.index0] }}.</span>
+                        <span>{{ opt.text }}</span>
+                        <span class="opt-tag">
+                            {% if st == 'correct_selected' %}[+] Poprawna
+                            {% elif st == 'wrong_selected' %}[-] Błędnie zaznaczona
+                            {% elif st == 'missed' %}[!] Pominięta poprawna
+                            {% endif %}
+                        </span>
+                    </div>
+                {% endfor %}
+            </div>
+
+            {% if question.explanation %}
+                <div class="explanation-box">
+                    <strong>Komentarz (Chauvin, Stawecki, Winczorek):</strong> {{ question.explanation }}
+                </div>
+            {% endif %}
+
+            <div class="toolbar">
+                <div>
+                    {% if q_index > 0 %}
+                        <a href="{{ url_for('main.view_session', session_id=sess.id, q=q_index - 1) }}" class="btn">&laquo; Poprzednie</a>
+                    {% endif %}
+                </div>
+                <div>
+                    {% if q_index + 1 < total %}
+                        <a href="{{ url_for('main.view_session', session_id=sess.id, q=q_index + 1) }}" class="btn btn-primary">Następne pytanie &raquo;</a>
+                    {% endif %}
+                    {% if all_checked or q_index + 1 == total %}
+                        <form action="{{ url_for('main.finish_session', session_id=sess.id) }}" method="post" class="form-inline">
+                            <button type="submit" class="btn {% if q_index + 1 == total %}btn-primary{% endif %}">Podsumowanie sesji &raquo;</button>
+                        </form>
+                    {% endif %}
+                </div>
+            </div>
+        {% endif %}
+    </div>
+</div>
+{% endif %}
+{% endblock %}

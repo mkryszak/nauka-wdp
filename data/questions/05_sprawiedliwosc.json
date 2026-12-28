@@ -1,0 +1,236 @@
+[
+  {
+    "id": "r05_001",
+    "chapter": 5,
+    "question": "W Arystotelesowskim podziale sprawiedliwości:",
+    "options": [
+      {"key": "A", "text": "Sprawiedliwość rozdzielcza (dystrybutywna) dotyczy podziału dóbr i ciężarów według przyjętego kryterium (np. zasług)."},
+      {"key": "B", "text": "Sprawiedliwość wyrównawcza (komutatywna) odnosi się m.in. do wymiany dóbr oraz naprawiania wyrządzonej szkody."},
+      {"key": "C", "text": "Sprawiedliwość wyrównawcza wymaga zawsze zróżnicowania statusu stron według ich pozycji społecznej."},
+      {"key": "D", "text": "Sprawiedliwość rozdzielcza opiera się na proporcji geometrycznej, a wyrównawcza — na proporcji arytmetycznej."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "Według Arystotelesa sprawiedliwość dystrybutywna (proporcja geometryczna) dzieli dobra i ciężary według zasług/kryterium, natomiast komutatywna (proporcja arytmetyczna) abstrahuje od statusu stron i zmierza do ekwiwalentności świadczeń lub wyrównania szkody."
+  },
+  {
+    "id": "r05_002",
+    "chapter": 5,
+    "question": "Zgodnie z ujęciem sprawiedliwości formalnej Chaima Perelmana:",
+    "options": [
+      {"key": "A", "text": "Istoty należące do tej samej kategorii istotnej powinny być traktowane jednakowo."},
+      {"key": "B", "text": "Sama formuła sprawiedliwości formalnej nie przesądza jeszcze, jakie kryterium (np. zasługi czy potrzeby) uznać za istotne."},
+      {"key": "C", "text": "Sprawiedliwość formalna nakazuje absolutne zrównanie wszystkich ludzi bez względu na jakiekolwiek różnice między nimi."},
+      {"key": "D", "text": "Wypełnienie formuły formalnej kryterium materialnym prowadzi do konkretnych formuł sprawiedliwości (np. każdemu według potrzeb)."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "Formuła formalna Ch. Perelmana wymaga jednakowego traktowania podmiotów w ramach tej samej kategorii istotnej; dopiero wybór kryterium (zasługi, potrzeby, dzieła, pozycja, prawo) nadaje jej treść materialną."
+  },
+  {
+    "id": "r05_003",
+    "chapter": 5,
+    "question": "W teorii sprawiedliwości Johna Rawlsa:",
+    "options": [
+      {"key": "A", "text": "Zasady sprawiedliwości wybierane są przez racjonalne podmioty w sytuacji pierwotnej za „zasłoną niewiedzy”."},
+      {"key": "B", "text": "Pierwsza zasada przyznaje każdej osobie równe prawo do jak najszerszego systemu podstawowych wolności, dającego się pogodzić z podobnym systemem wolności dla wszystkich."},
+      {"key": "C", "text": "Zasada zróżnicowania dopuszcza nierówności społeczne i ekonomiczne pod warunkiem, że przynoszą one możliwie największą korzyść najmniej uprzywilejowanym."},
+      {"key": "D", "text": "Proces sądowy stanowi przykład tzw. czystej sprawiedliwości proceduralnej, gwarantującej zawsze materialnie słuszny wyrok."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "Według J. Rawlsa proces sądowy jest przykładem niedoskonałej sprawiedliwości proceduralnej — istnieje niezależne kryterium słusznego wyniku (np. skazanie wyłącznie winnego), ale żadna procedura nie gwarantuje jego osiągnięcia w 100% przypadków."
+  },
+  {
+    "id": "r05_004",
+    "chapter": 5,
+    "question": "Wartościami często wchodzącymi w napięcie (konflikt) ze sprawiedliwością materialną w konkretnym przypadku są m.in.:",
+    "options": [
+      {"key": "A", "text": "pewność prawa i przewidywalność rozstrzygnięć,"},
+      {"key": "B", "text": "bezpieczeństwo prawne (np. instytucja przedawnienia lub powagi rzeczy osądzonej),"},
+      {"key": "C", "text": "celowość i sprawność funkcjonowania wymiaru sprawiedliwości,"},
+      {"key": "D", "text": "żadna z powyższych — wszystkie wartości prawa są ze sobą zawsze w pełni zbieżne."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "Jak podkreślają autorzy podręcznika (m.in. w nawiązaniu do triady Radbrucha: sprawiedliwość, celowość, pewność prawa), wartości prawa mogą pozostawać ze sobą w konflikcie — np. przedawnienie służy pewności prawa kosztem dochodzenia roszczeń."
+  },
+  {
+    "id": "r05_005",
+    "chapter": 5,
+    "question": "Które z poniższych stwierdzeń trafnie charakteryzują sześć formuł sprawiedliwości materialnej wyróżnionych przez Chaima Perelmana?",
+    "options": [
+      {"key": "A", "text": "Formuła „każdemu to samo” wyraża skrajny egalitaryzm (jednakowy udział w dobrach lub ciężarach bez różnicowania według zasług czy potrzeb) i znajduje odbicie np. w zasadzie równości głosów wyborców (jeden wyborca – jeden głos)."},
+      {"key": "B", "text": "Wszystkie sześć formuł materialnych Perelmana daje się zawsze pogodzić w każdym konkretnym rozstrzygnięciu bez konfliktu między nimi."},
+      {"key": "C", "text": "Formuła „każdemu według tego, co przyznaje mu prawo” utożsamia sprawiedliwość z legalizmem (postępowaniem zgodnym z obowiązującym prawem)."},
+      {"key": "D", "text": "Formuła „każdemu według pozycji” jest współcześnie uznawana za naczelną zasadę równości w demokratycznym państwie prawnym."}
+    ],
+    "correct": ["A", "C"],
+    "explanation": "Perelman wyróżnił sześć formuł sprawiedliwości materialnej: każdemu to samo, według zasług, według dzieł, według potrzeb, według pozycji oraz według tego, co przyznaje mu prawo. Formuły te często kolidują ze sobą (np. potrzeby vs dzieła), a formuła „według pozycji” była charakterystyczna dla społeczeństw stanowych, nie zaś współczesnej demokracji."
+  },
+  {
+    "id": "r05_006",
+    "chapter": 5,
+    "question": "W katalogu formuł sprawiedliwości materialnej Chaima Perelmana formuła „każdemu według jego dzieł” polega na rozdziale dóbr ze względu na:",
+    "options": [
+      {"key": "A", "text": "subiektywny wysiłek moralny, intencje oraz poświęcenie jednostki, niezależnie od osiągniętego efektu,"},
+      {"key": "B", "text": "przynależność do określonego stanu społecznego, rangi lub klasy,"},
+      {"key": "C", "text": "obiektywnie mierzalny rezultat (efekt) pracy lub działalności podmiotu, np. wynagrodzenie akordowe,"},
+      {"key": "D", "text": "indywidualne zapotrzebowanie życiowe człowieka, niezależnie od jego wkładu w wytwarzanie dóbr."}
+    ],
+    "correct": ["C"],
+    "explanation": "Formuła „każdemu według dzieł” bierze pod uwagę obiektywny, wymierny rezultat działania (odróżnia się tym od formuły „według zasług”, która uwzględnia również motywację, wysiłek i wartość moralną czynu). Opcja B opisuje formułę „według pozycji”, a opcja D — „według potrzeb”."
+  },
+  {
+    "id": "r05_007",
+    "chapter": 5,
+    "question": "W koncepcji „zasłony niewiedzy” Johna Rawlsa podmioty znajdujące się w sytuacji pierwotnej:",
+    "options": [
+      {"key": "A", "text": "znają swoją przyszłą pozycję społeczną, zamożność i talenty, aby negocjować warunki najkorzystniejsze dla swojej klasy,"},
+      {"key": "B", "text": "nie wiedzą, jakie miejsce zajmą w przyszłym społeczeństwie, jaki będzie ich status majątkowy, płeć, stan zdrowia ani wrodzone uzdolnienia,"},
+      {"key": "C", "text": "tworzą historycznie istniejące zgromadzenie konstytucyjne z okresu rewolucji amerykańskiej,"},
+      {"key": "D", "text": "kierują się racjonalnością i zasadą ostrożności (regułą maksyminu), dbając o to, by położenie osób najmniej uprzywilejowanych było możliwie najlepsze."}
+    ],
+    "correct": ["B", "D"],
+    "explanation": "Sytuacja pierwotna u J. Rawlsa jest hipotetycznym eksperymentem myślowym (nie wydarzeniem historycznym). Zasłona niewiedzy odcina podmioty od wiedzy o ich indywidualnej pozycji i cechach, co skłania je do bezstronnego wyboru zasad chroniących także najsłabszych."
+  },
+  {
+    "id": "r05_008",
+    "chapter": 5,
+    "question": "W teorii sprawiedliwości Johna Rawlsa relacja między pierwszą zasadą (równej wolności) a drugą zasadą (równości szans i zróżnicowania) polega na tym, że:",
+    "options": [
+      {"key": "A", "text": "obie zasady mają równą rangę, więc podstawowe wolności obywatelskie można swobodnie ograniczać w celu przyspieszenia wzrostu gospodarczego,"},
+      {"key": "B", "text": "zasada zróżnicowania ma bezwzględne pierwszeństwo przed zasadą równej wolności,"},
+      {"key": "C", "text": "druga zasada nakazuje wprowadzenie absolutnej równości dochodów wszystkich obywateli,"},
+      {"key": "D", "text": "pierwsza zasada ma pierwszeństwo (porządek leksykograficzny) przed drugą, co oznacza, że nie wolno poświęcać podstawowych wolności dla korzyści społeczno-ekonomicznych."}
+    ],
+    "correct": ["D"],
+    "explanation": "Rawls przyjmuje leksykograficzne pierwszeństwo zasady równej wolności nad zasadą równości szans i zasadą zróżnicowania — podstawowych wolności nie wolno ograniczać w imię wyższego dobrobytu materialnego, a nierówności ekonomiczne są dopuszczalne, o ile służą najmniej uprzywilejowanym i urzędy są dostępne dla wszystkich."
+  },
+  {
+    "id": "r05_009",
+    "chapter": 5,
+    "question": "Wyróżnione przez Johna Rawlsa trzy typy sprawiedliwości proceduralnej charakteryzują się tym, że:",
+    "options": [
+      {"key": "A", "text": "W czystej sprawiedliwości proceduralnej procedurę można pominąć, ponieważ organ zna z góry niezależne kryterium sprawiedliwego wyniku."},
+      {"key": "B", "text": "Doskonała sprawiedliwość proceduralna zachodzi wówczas, gdy istnieje niezależne kryterium sprawiedliwego wyniku oraz procedura gwarantująca jego osiągnięcie (np. podział tortu, w którym dzielący wybiera kawałek jako ostatni)."},
+      {"key": "C", "text": "Niedoskonała sprawiedliwość proceduralna zakłada istnienie niezależnego kryterium trafnego wyniku, lecz brak procedury dającej stuprocentową pewność jego uzyskania (np. proces karny)."},
+      {"key": "D", "text": "Czysta sprawiedliwość proceduralna oznacza brak niezależnego kryterium słusznego rezultatu — wynik jest sprawiedliwy wyłącznie dlatego, że został uzyskany w drodze rzetelnie przeprowadzonej, uczciwej procedury (np. uczciwa gra losowa)."}
+    ],
+    "correct": ["B", "C", "D"],
+    "explanation": "W czystej sprawiedliwości proceduralnej nie istnieje niezależne, materialne kryterium słuszności wyniku — to właśnie uczciwość samej procedury przenosi sprawiedliwość na rezultat. Pozostałe trzy charakterystyki są trafne."
+  },
+  {
+    "id": "r05_010",
+    "chapter": 5,
+    "question": "W libertariańskiej teorii sprawiedliwości Roberta Nozicka (przedstawionej w dziele „Anarchia, państwo, utopia”):",
+    "options": [
+      {"key": "A", "text": "Sprawiedliwość podziału dóbr ma charakter uprawnieniowy (historyczno-proceduralny) i opiera się na trzech zasadach: sprawiedliwego nabycia, sprawiedliwego przeniesienia oraz naprawienia dawnych niesprawiedliwości."},
+      {"key": "B", "text": "Przymusowa redystrybucja dochodów przez państwo na cele socjalne jest podstawowym moralnym obowiązkiem państwa sprawiedliwego."},
+      {"key": "C", "text": "Sprawiedliwość podziału należy oceniać wyłącznie na podstawie końcowego wzorca równości majątkowej, niezależnie od tego, jak poszczególne osoby doszły do swego majątku."},
+      {"key": "D", "text": "Jedynym moralnie legitymowanym modelem państwa jest państwo minimalne („stróż nocny”), chroniące przed przemocą, kradzieżą i oszustwem oraz egzekwujące dobrowolne umowy."}
+    ],
+    "correct": ["A", "D"],
+    "explanation": "Robert Nozick jest czołowym przedstawicielem libertarianizmu. Jego teoria uprawnieniowa odrzuca koncepcje wzorcowe i stanu docelowego oraz państwową redystrybucję (którą uważa za naruszenie wolności i własności), dopuszczając jedynie państwo minimalne."
+  },
+  {
+    "id": "r05_011",
+    "chapter": 5,
+    "question": "Czym zasadniczo różni się koncepcja sprawiedliwości Roberta Nozicka od koncepcji Johna Rawlsa?",
+    "options": [
+      {"key": "A", "text": "Nozick postuluje zniesienie własności prywatnej, podczas gdy Rawls jest zwolennikiem państwa minimalnego."},
+      {"key": "B", "text": "Rawls broni liberalnego egalitaryzmu dopuszczającego redystrybucję na rzecz najmniej uprzywilejowanych, natomiast Nozick odrzuca redystrybucję państwową jako naruszającą uprawnienia i prawa własności jednostki."},
+      {"key": "C", "text": "Rawls wywodzi zasady sprawiedliwości z objawionego prawa natury, a Nozick z hipotetycznej umowy społecznej zawieranej za zasłoną niewiedzy."},
+      {"key": "D", "text": "Obaj myśliciele opowiadają się za rozbudowanym państwem opiekuńczym o szerokiej interwencji socjalnej."}
+    ],
+    "correct": ["B"],
+    "explanation": "Rawls reprezentuje egalitarny liberalizm (zasada zróżnicowania uzasadnia korekty dystrybucyjne na rzecz najsłabszych), podczas gdy Nozick z pozycji libertariańskich sprzeciwia się redystrybucji i broni państwa minimalnego."
+  },
+  {
+    "id": "r05_012",
+    "chapter": 5,
+    "question": "Które z poniższych twierdzeń prawidłowo opisują pojęcie słuszności (aequitas / equity) w prawoznawstwie?",
+    "options": [
+      {"key": "A", "text": "Słuszność oznacza mechaniczne i bezwzględne stosowanie litery ustawy bez jakiegokolwiek uwzględniania okoliczności konkretnej sprawy."},
+      {"key": "B", "text": "Słuszność bywa rozumiana jako korygowanie surowości ogólnej normy prawnej w indywidualnym przypadku (tzw. sprawiedliwość zindywidualizowana, znana już Arystotelesowi jako epieikeia)."},
+      {"key": "C", "text": "W tradycji common law zasady słuszności (equity) wykształciły się historycznie jako odrębny zespół norm (rozwijany przez sąd kanclerski) łagodzący rygoryzm common law."},
+      {"key": "D", "text": "Współczesne prawo polskie całkowicie zakazuje ustawodawcy i sądom jakichkolwiek odwołań do względów słuszności."}
+    ],
+    "correct": ["B", "C"],
+    "explanation": "Słuszność (aequitas, epieikeia) służy korygowaniu rygoryzmu ogólnych norm w konkretnych sytuacjach; w Anglii doprowadziła do wykształcenia się odrębnego działu prawa (equity). W polskim prawie funkcjonują liczne odesłania do słuszności i zasad współżycia społecznego."
+  },
+  {
+    "id": "r05_013",
+    "chapter": 5,
+    "question": "W ujęciu Gustava Radbrucha dotyczącym idei prawa i relacji między wartościami prawa:",
+    "options": [
+      {"key": "A", "text": "Na ideę prawa składają się trzy fundamentalne wartości: sprawiedliwość, celowość oraz bezpieczeństwo prawne (pewność prawa)."},
+      {"key": "B", "text": "Wartości te mogą pozostawać ze sobą w napięciu, dlatego żadna z nich nie daje się zawsze zrealizować bez ograniczenia pozostałych."},
+      {"key": "C", "text": "W sytuacjach typowych pierwszeństwo przyznaje się pewności prawa (obowiązywaniu prawa pozytywnego), nawet jeśli regulacja budzi wątpliwości co do celowości lub sprawiedliwości."},
+      {"key": "D", "text": "Jeżeli jednak sprzeczność ustawy pozytywnej ze sprawiedliwością osiąga poziom nieznośny (rażąca niesprawiedliwość), ustawa jako „prawo niesprawiedliwe” musi ustąpić przed sprawiedliwością (tzw. formuła Radbrucha)."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Triada Radbrucha (sprawiedliwość, celowość, pewność prawa) ukazuje antynomię wartości prawa. Zasadniczo prymat ma bezpieczeństwo prawne, lecz w przypadkach skrajnego, nieznośnego bezprawia ustawa traci walor prawa (formuła Radbrucha)."
+  },
+  {
+    "id": "r05_014",
+    "chapter": 5,
+    "question": "W odniesieniu do rozróżnienia między równością formalną a równością materialną (faktyczną) prawdą jest, że:",
+    "options": [
+      {"key": "A", "text": "Równość formalna obejmuje równość wobec prawa (stosowanie prawa bez stronniczości) oraz równość w prawie (jednakowe traktowanie podmiotów podobnych bez nieuzasadnionej dyskryminacji)."},
+      {"key": "B", "text": "Równość materialna zmierza do wyrównywania rzeczywistych szans lub faktycznych warunków życiowych (np. przez progresję podatkową lub wsparcie grup słabszych)."},
+      {"key": "C", "text": "Równość formalna i równość materialna nigdy nie wchodzą ze sobą w konflikt i zawsze wymagają identycznych rozstrzygnięć legislacyjnych."},
+      {"key": "D", "text": "Zasada równości wobec prawa zabrania ustawodawcy jakiegokolwiek różnicowania sytuacji prawnej obywateli, nawet ze względu na wiek lub niepełnosprawność."}
+    ],
+    "correct": ["A", "B"],
+    "explanation": "Równość formalna i materialna mogą pozostawać w napięciu (np. działania wyrównawcze różnicują formalnie sytuację podmiotów w imię wyrównania szans). Zasada równości nie wyklucza różnicowania opartego na kryteriach istotnych, racjonalnych i proporcjonalnych."
+  },
+  {
+    "id": "r05_015",
+    "chapter": 5,
+    "question": "Zasada sprawiedliwości społecznej (wyrażona m.in. w art. 2 Konstytucji RP) polega w szczególności na:",
+    "options": [
+      {"key": "A", "text": "bezwzględnym zakazie jakiejkolwiek polityki socjalnej i redystrybucyjnej państwa,"},
+      {"key": "B", "text": "zniesieniu własności prywatnej i wprowadzeniu jednakowych wynagrodzeń dla wszystkich obywateli,"},
+      {"key": "C", "text": "nakazie dążenia do proporcjonalnego rozkładu dóbr i ciężarów, ochrony grup słabszych oraz równoważenia interesu jednostki z dobrem wspólnym,"},
+      {"key": "D", "text": "przyznaniu sądom powszechnym prawa do dowolnego pomijania każdej ustawy na podstawie osobistych przekonań sędziego."}
+    ],
+    "correct": ["C"],
+    "explanation": "Sprawiedliwość społeczna w demokratycznym państwie prawnym łączy poszanowanie wolności i własności z solidarnością społeczną, równoważeniem interesów różnych grup oraz przeciwdziałaniem rażącym nierównościom i wykluczeniu."
+  },
+  {
+    "id": "r05_016",
+    "chapter": 5,
+    "question": "Klasyczna rzymska definicja sprawiedliwości przypisywana Ulpianowi — „iustitia est constans et perpetua voluntas ius suum cuique tribuendi” — określa sprawiedliwość jako:",
+    "options": [
+      {"key": "A", "text": "stałą i niezmienną wolę oddania każdemu tego, co mu się należy (jego prawa),"},
+      {"key": "B", "text": "absolutną równość majątkową wszystkich członków wspólnoty politycznej,"},
+      {"key": "C", "text": "wyłącznie formalną zgodność wyroku z procedurą sądową bez względu na jego treść,"},
+      {"key": "D", "text": "każdą decyzję podjętą większością głosów przez zgromadzenie ustawodawcze."}
+    ],
+    "correct": ["A"],
+    "explanation": "Słynna formuła Ulpiana z Digestów definiuje sprawiedliwość jako stałą i niezmienną wolę oddawania każdemu tego, co mu się słusznie należy (suum cuique tribuere)."
+  },
+  {
+    "id": "r05_017",
+    "chapter": 5,
+    "question": "W rozważaniach o sprawiedliwości w wymiarze sprawiedliwości (zwłaszcza w prawie karnym):",
+    "options": [
+      {"key": "A", "text": "Sprawiedliwość naprawcza (restoratywna) wyklucza udział pokrzywdzonego w procesie, oddając spór wyłącznie organom ścigania."},
+      {"key": "B", "text": "Sprawiedliwość retrybutywna (odpłatna) zakłada rezygnację z wymierzania jakiejkolwiek kary sprawcy przestępstwa."},
+      {"key": "C", "text": "Sprawiedliwość retrybutywna (odpłatna) kładzie nacisk na sprawiedliwą, proporcjonalną odpłatę (karę) wymierzaną sprawcy odpowiednio do wagi czynu i stopnia winy."},
+      {"key": "D", "text": "Sprawiedliwość naprawcza (restoratywna) koncentruje się na naprawieniu krzywdy i szkody wyrządzonej ofierze, pojednaniu stron (np. przez mediację) oraz odbudowie naruszonych więzi społecznych."}
+    ],
+    "correct": ["C", "D"],
+    "explanation": "Sprawiedliwość retrybutywna akcentuje zasłużoną i proporcjonalną karę za popełniony czyn, natomiast sprawiedliwość naprawcza (restoratywna) stawia w centrum pokrzywdzonego, zadośćuczynienie szkodzie oraz pojednanie (mediację)."
+  },
+  {
+    "id": "r05_018",
+    "chapter": 5,
+    "question": "Które z poniższych instytucji prawnych ilustrują prymat pewności prawa i bezpieczeństwa prawnego nad dążeniem do bezwzględnej sprawiedliwości materialnej w każdym pojedynczym przypadku?",
+    "options": [
+      {"key": "A", "text": "Przedawnienie roszczeń cywilnych oraz przedawnienie karalności przestępstw."},
+      {"key": "B", "text": "Zasada powagi rzeczy osądzonej (res iudicata), chroniąca stabilność prawomocnych orzeczeń sądowych."},
+      {"key": "C", "text": "Zakaz działania prawa wstecz (lex retro non agit), chroniący zaufanie obywateli do stabilności reguł nawet wówczas, gdy uniemożliwia wsteczne korygowanie dawnych rozstrzygnięć ocenianych dziś jako niesprawiedliwe."},
+      {"key": "D", "text": "Instytucja zasiedzenia, pozwalająca na nabycie własności na skutek długotrwałego samoistnego posiadania."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Wszystkie wymienione instytucje (przedawnienie, res iudicata, lex retro non agit, zasiedzenie) służą stabilizacji stosunków prawnych, przewidywalności i bezpieczeństwu prawnemu, nawet jeśli w indywidualnym przypadku mogą ograniczać dochodzenie roszczeń lub karanie."
+  }
+]

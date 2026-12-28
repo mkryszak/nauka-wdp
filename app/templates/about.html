@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}Zasady i baza pytań — Testownik WdP{% endblock %}
+{% block breadcrumb %}<a href="{{ url_for('main.index') }}">Strona główna</a> &raquo; Zasady i rozbudowa bazy pytań{% endblock %}
+
+{% block content %}
+<h2>Zasady działania i rozbudowa bazy pytań</h2>
+
+<div class="panel">
+    <div class="panel-header"><span>Podręcznik i zasady punktacji</span></div>
+    <div class="panel-body">
+        <ul style="margin-top: 0;">
+            <li><strong>Podstawa merytoryczna:</strong> {{ textbook_name }} ({{ chapters_count }} rozdziałów w 3 częściach, program egzaminu na WPiA UW).</li>
+            <li><strong>Typ pytań:</strong> wyłącznie pytania zamknięte wielokrotnego wyboru.</li>
+            <li><strong>Punktacja 0/1 („wszystko albo nic”):</strong> 1 punkt przyznawany jest wyłącznie wtedy, gdy zaznaczono <em>wszystkie</em> poprawne odpowiedzi i <em>żadnej</em> błędnej. Brak choćby jednej poprawnej lub zaznaczenie jednej nadmiarowej daje 0 pkt.</li>
+            <li><strong>Powtórka błędów:</strong> każde pytanie, w którym w ostatnim podejściu uzyskano 0 pkt, trafia automatycznie na listę do powtórki aż do momentu poprawnego rozwiązania (1 pkt).</li>
+        </ul>
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-header"><span>Jak dopisywać własne pytania do bazy (JSON)</span></div>
+    <div class="panel-body">
+        <p style="margin-top: 0;">
+            Każdy rozdział ma własny plik JSON w katalogu <code>data/questions/</code>
+            (np. <code>01_podstawowe_koncepcje_prawa.json</code> ... <code>17_odpowiedzialnosc_prawna.json</code>).
+            Wystarczy dopisać kolejny obiekt w poniższym formacie i uruchomić skrypt walidujący
+            <code>python3 scripts/validate_questions.py</code>:
+        </p>
+        <pre class="json-sample">{
+  "id": "r08_005",
+  "chapter": 8,
+  "question": "Treść pytania wielokrotnego wyboru:",
+  "options": [
+    {"key": "A", "text": "Pierwsza odpowiedź"},
+    {"key": "B", "text": "Druga odpowiedź"},
+    {"key": "C", "text": "Trzecia odpowiedź"},
+    {"key": "D", "text": "Czwarta odpowiedź"}
+  ],
+  "correct": ["A", "C"],
+  "explanation": "Krótkie uzasadnienie z odniesieniem do podręcznika Chauvin/Stawecki/Winczorek."
+}</pre>
+        <p style="margin-bottom: 0;" class="muted">
+            Wskazówka: pole <code>correct</code> może zawierać 1, 2, 3, wszystkie opcje, a nawet pustą listę <code>[]</code> (jeśli pytanie nie ma żadnej poprawnej odpowiedzi).
+        </p>
+    </div>
+</div>
+{% endblock %}

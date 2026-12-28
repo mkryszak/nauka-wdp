@@ -1,0 +1,108 @@
+{% extends "base.html" %}
+{% block title %}Egzamin próbny — Wstęp do prawoznawstwa (WPiA UW){% endblock %}
+{% block breadcrumb %}<a href="{{ url_for('main.index') }}">Strona główna</a> &raquo; Konfiguracja egzaminu próbnego{% endblock %}
+
+{% block content %}
+<h2>Konfiguracja egzaminu próbnego (WPiA UW)</h2>
+
+<div class="flash">
+    <strong>Zasady egzaminu:</strong> Każde pytanie jest pytaniem wielokrotnego wyboru. Za wskazanie
+    <strong>wszystkich i wyłącznie poprawnych odpowiedzi</strong> otrzymujesz <strong>1 pkt</strong>,
+    w przeciwnym razie <strong>0 pkt</strong>. Wynik i wyjaśnienia zobaczysz dopiero po zakończeniu egzaminu.
+</div>
+
+<form action="{{ url_for('main.exam_config') }}" method="post">
+    <div class="panel">
+        <div class="panel-header">
+            <span>1. Parametry egzaminu</span>
+        </div>
+        <div class="panel-body">
+            <table class="classic-table" style="margin-bottom: 0;">
+                <tbody>
+                    <tr>
+                        <th style="width: 240px;">Liczba pytań</th>
+                        <td>
+                            <select name="question_count">
+                                <option value="10">10 pytań (szybka kartkówka)</option>
+                                <option value="20">20 pytań (krótki test)</option>
+                                <option value="30" selected>30 pytań (standard)</option>
+                                <option value="40">40 pytań (symulacja egzaminu)</option>
+                                <option value="50">50 pytań (pełny egzamin WPiA UW)</option>
+                                <option value="60">60 pytań (egzamin rozszerzony)</option>
+                                <option value="{{ total_questions }}">Wszystkie dostępne z wybranych działów ({{ total_questions }} maks.)</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Limit czasu</th>
+                        <td>
+                            <select name="time_limit">
+                                <option value="0">Bez limitu czasu</option>
+                                <option value="15">15 minut</option>
+                                <option value="30" selected>30 minut</option>
+                                <option value="45">45 minut</option>
+                                <option value="60">60 minut</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Kolejność odpowiedzi</th>
+                        <td>
+                            <label>
+                                <input type="checkbox" name="shuffle_options" value="1" checked>
+                                Losuj kolejność opcji A–D w każdym pytaniu (zalecane)
+                            </label>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="panel">
+        <div class="panel-header">
+            <span>2. Zakres materiału (rozdziały podręcznika)</span>
+            <div>
+                <button type="button" class="btn btn-sm" onclick="toggleAllChapters(true)">Zaznacz wszystkie</button>
+                <button type="button" class="btn btn-sm" onclick="toggleAllChapters(false)">Odznacz wszystkie</button>
+            </div>
+        </div>
+        <div class="panel-body" style="padding: 0;">
+            <table class="classic-table" style="margin: 0; border: none;">
+                <tbody>
+                    {% for part in parts %}
+                        <tr class="part-row">
+                            <td colspan="3">CZĘŚĆ {{ part.roman }}. {{ part.title }}</td>
+                        </tr>
+                        {% for ch in part.chapters %}
+                            <tr>
+                                <td class="text-center" style="width: 36px;">
+                                    <input type="checkbox" name="chapters" value="{{ ch.id }}" class="ch-box" checked>
+                                </td>
+                                <td>
+                                    <strong>Rozdział {{ ch.roman }}.</strong> {{ ch.title }}
+                                </td>
+                                <td class="text-right muted" style="width: 90px;">{{ ch.total }} pyt.</td>
+                            </tr>
+                        {% endfor %}
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="toolbar">
+        <a href="{{ url_for('main.index') }}" class="btn">&laquo; Wróć do spisu</a>
+        <button type="submit" class="btn btn-primary">Rozpocznij egzamin próbny &raquo;</button>
+    </div>
+</form>
+
+<script>
+function toggleAllChapters(state) {
+    var boxes = document.querySelectorAll('.ch-box');
+    for (var i = 0; i < boxes.length; i++) {
+        boxes[i].checked = state;
+    }
+}
+</script>
+{% endblock %}

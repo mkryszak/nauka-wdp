@@ -1,0 +1,262 @@
+[
+  {
+    "id": "r02_001",
+    "chapter": 2,
+    "question": "Które z poniższych stwierdzeń prawidłowo charakteryzują rozróżnienie na prawo przedmiotowe i prawo podmiotowe?",
+    "options": [
+      {"key": "A", "text": "Prawo przedmiotowe to ogół norm prawnych obowiązujących w danym państwie lub wspólnocie."},
+      {"key": "B", "text": "Prawo podmiotowe to zespół uprawnień przysługujących określonemu podmiotowi na podstawie prawa przedmiotowego."},
+      {"key": "C", "text": "Prawo podmiotowe jest pojęciem szerszym i obejmuje całość ustawodawstwa obowiązującego w państwie."},
+      {"key": "D", "text": "W języku angielskim rozróżnieniu temu odpowiada z grubsza para pojęć „law” (przedmiotowe) i „right” (podmiotowe)."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "Prawo przedmiotowe (ang. law, niem. objektives Recht) to zbiór norm prawnych, natomiast prawo podmiotowe (ang. right) to sfera możności postępowania (uprawnień) przyznana podmiotowi przez normy prawa przedmiotowego."
+  },
+  {
+    "id": "r02_002",
+    "chapter": 2,
+    "question": "Do podstawowych cech prawa w znaczeniu prawniczym (prawa pozytywnego) zalicza się jego:",
+    "options": [
+      {"key": "A", "text": "społeczny charakter — reguluje ono relacje między ludźmi i grupami społecznymi,"},
+      {"key": "B", "text": "heteronomiczność — normy pochodzą zasadniczo z zewnątrz, niezależnie od wewnętrznej akceptacji adresata,"},
+      {"key": "C", "text": "wyłącznie autonomiczny charakter — obowiązuje tylko tych, którzy osobiście uznali je za słuszne,"},
+      {"key": "D", "text": "zabezpieczenie zinstytucjonalizowanym przymusem państwowym."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "Prawo ma charakter społeczny, normatywny, sformalizowany, heteronomiczny (narzucony z zewnątrz przez autorytet publiczny) oraz zabezpieczony możliwością użycia przymusu państwowego."
+  },
+  {
+    "id": "r02_003",
+    "chapter": 2,
+    "question": "W odniesieniu do tradycji (kultury) prawnej common law prawdziwe są twierdzenia, że:",
+    "options": [
+      {"key": "A", "text": "Istotną rolę odgrywają w niej precedensy sądowe oraz zasada stare decisis."},
+      {"key": "B", "text": "Wiążącą częścią precedensu jest wyłącznie obiter dicta, a nie ratio decidendi."},
+      {"key": "C", "text": "Prawo stanowione (statute law) w ogóle w krajach common law nie istnieje."},
+      {"key": "D", "text": "Historycznie ukształtował się w niej dualizm prawa powszechnego (common law) i prawa słuszności (equity)."}
+    ],
+    "correct": ["A", "D"],
+    "explanation": "Wiążącą częścią precedensu jest ratio decidendi (podstawa rozstrzygnięcia), podczas gdy obiter dicta to uwagi marginesowe niemające mocy wiążącej. Współcześnie w państwach common law prawo stanowione (statute law) odgrywa bardzo ważną rolę."
+  },
+  {
+    "id": "r02_004",
+    "chapter": 2,
+    "question": "Które zdania poprawnie odnoszą się do podziału na prawo materialne i prawo formalne (procesowe)?",
+    "options": [
+      {"key": "A", "text": "Prawo materialne określa treść praw i obowiązków podmiotów oraz sankcje za ich naruszenie."},
+      {"key": "B", "text": "Prawo formalne reguluje tryb postępowania przed organami władzy publicznej w celu realizacji norm prawa materialnego."},
+      {"key": "C", "text": "Kodeks postępowania karnego jest przykładem aktu należącego przede wszystkim do prawa materialnego."},
+      {"key": "D", "text": "Prawo formalne pełni funkcję służebną (instrumentalną) wobec prawa materialnego."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "Prawo materialne wyznacza prawa i obowiązki (np. Kodeks cywilny, Kodeks karny), a prawo procesowe/formalne (np. KPC, KPK, KPA) określa procedury ich dochodzenia i egzekwowania."
+  },
+  {
+    "id": "r02_005",
+    "chapter": 2,
+    "question": "W porównaniu prawa w znaczeniu prawniczym (prawa pozytywnego) z prawami przyrody (np. prawem grawitacji) prawdziwe jest, że:",
+    "options": [
+      {"key": "A", "text": "Prawa przyrody opisują obiektywne prawidłowości świata fizycznego, natomiast prawo w znaczeniu prawniczym ustanawia powinności (wzory zachowań)."},
+      {"key": "B", "text": "Prawa przyrody mogą być uchylane lub zmieniane w drodze uchwały parlamentu."},
+      {"key": "C", "text": "Norma prawna może zostać naruszona przez adresata bez utraty swej mocy obowiązującej, podczas gdy fakt sprzeczny z prawem przyrody podważa jego prawdziwość jako twierdzenia naukowego."},
+      {"key": "D", "text": "Prawo pozytywne nie jest wytworem kultury ani decyzji ludzi, lecz wyłącznie odkryciem fizyki."}
+    ],
+    "correct": ["A", "C"],
+    "explanation": "Termin „prawo” jest wieloznaczny. Prawa przyrody mają charakter opisowy (zdania prawdziwe lub fałszywe opisujące konieczne zależności w naturze), natomiast normy prawne mają charakter powinnościowy (preskryptywny) — można je naruszać, a mimo to nadal obowiązują."
+  },
+  {
+    "id": "r02_006",
+    "chapter": 2,
+    "question": "Obok społecznego charakteru i przymusu państwowego do istotnych cech prawa pozytywnego należą:",
+    "options": [
+      {"key": "A", "text": "normatywność — prawo składa się z reguł wyznaczających wzory powinnego zachowania,"},
+      {"key": "B", "text": "formalizacja — normy prawne powstają i są wyrażane w określonych, uregulowanych formach i procedurach,"},
+      {"key": "C", "text": "całkowita jednostronność — prawo nakłada wyłącznie obowiązki, nigdy nie przyznając uprawnień ani roszczeń,"},
+      {"key": "D", "text": "dwustronność (korelatywność) — uprawnieniu jednego podmiotu odpowiada co do zasady obowiązek innego podmiotu lub podmiotów."}
+    ],
+    "correct": ["A", "B", "D"],
+    "explanation": "Prawo pozytywne jest zbiorem norm (normatywność), odznacza się sformalizowanym sposobem tworzenia i ogłaszania (formalizacja) oraz strukturą dwustronną/korelatywną (powiązanie uprawnień z obowiązkami)."
+  },
+  {
+    "id": "r02_007",
+    "chapter": 2,
+    "question": "W podziale praw podmiotowych na bezwzględne i względne prawdziwe są stwierdzenia, że:",
+    "options": [
+      {"key": "A", "text": "Prawa podmiotowe bezwzględne są skuteczne wobec wszystkich (erga omnes), a odpowiadający im obowiązek polega zazwyczaj na nieingerowaniu w sferę uprawnionego."},
+      {"key": "B", "text": "Prawa podmiotowe względne są skuteczne jedynie wobec indywidualnie oznaczonych podmiotów (inter partes), np. wierzytelność wobec dłużnika z umowy pożyczki."},
+      {"key": "C", "text": "Prawo własności jest klasycznym przykładem prawa podmiotowego względnego."},
+      {"key": "D", "text": "Prawa podmiotowe względne zawsze wykluczają możliwość dochodzenia ich na drodze sądowej."}
+    ],
+    "correct": ["A", "B"],
+    "explanation": "Prawa bezwzględne (np. prawo własności, prawa osobiste) działają erga omnes — każda inna osoba ma obowiązek ich nie naruszać. Prawa względne (np. wierzytelności ze stosunków zobowiązaniowych) wiążą określone strony (inter partes) i jak najbardziej podlegają ochronie sądowej."
+  },
+  {
+    "id": "r02_008",
+    "chapter": 2,
+    "question": "Wskaż zdanie prawdziwe dotyczące podziału praw podmiotowych na majątkowe i niemajątkowe oraz zbywalne i niezbywalne:",
+    "options": [
+      {"key": "A", "text": "Każde prawo podmiotowe o charakterze majątkowym jest z mocy samego pojęcia zbywalne."},
+      {"key": "B", "text": "Prawa niemajątkowe, takie jak dobra osobiste (np. cześć, nazwisko), można swobodnie sprzedać innej osobie."},
+      {"key": "C", "text": "Prawa niemajątkowe są co do zasady niezbywalne, a wśród praw majątkowych występują zarówno prawa zbywalne (np. własność), jak i niezbywalne (np. prawo do alimentów czy użytkowanie)."},
+      {"key": "D", "text": "Podział na prawa majątkowe i niemajątkowe pokrywa się w 100% z podziałem na prawa bezwzględne i względne."}
+    ],
+    "correct": ["C"],
+    "explanation": "Kryterium majątkowości (bezpośredni związek z interesem ekonomicznym) nie pokrywa się w pełni ze zbywalnością ani z bezwzględnością: prawa niemajątkowe (np. dobra osobiste) są co do zasady niezbywalne, natomiast niektóre prawa majątkowe również mają charakter niezbywalny (np. alimenty, użytkowanie, służebność osobista)."
+  },
+  {
+    "id": "r02_009",
+    "chapter": 2,
+    "question": "Prawa podmiotowe kształtujące (uprawnienia kształtujące):",
+    "options": [
+      {"key": "A", "text": "polegają na tym, że uprawniony może wyłącznie żądać od innej osoby określonego świadczenia, ale sam nie może zmienić treści stosunku prawnego,"},
+      {"key": "B", "text": "dają uprawnionemu kompetencję do jednostronnego doprowadzenia — przez złożenie oświadczenia woli — do powstania, zmiany lub ustania stosunku prawnego,"},
+      {"key": "C", "text": "występują wyłącznie w prawie karnym materialnym i są zastrzeżone dla prokuratora,"},
+      {"key": "D", "text": "znajdują przykład m.in. w uprawnieniu do wypowiedzenia umowy, odstąpienia od umowy czy uchylenia się od skutków prawnych oświadczenia woli złożonego pod wpływem błędu."}
+    ],
+    "correct": ["B", "D"],
+    "explanation": "Prawo podmiotowe kształtujące pozwala podmiotowi jednostronną czynnością prawną (bez potrzeby zgody drugiej strony) ukształtować sytuację prawną — np. rozwiązać umowę przez wypowiedzenie lub odstąpienie. Żądanie określonego zachowania od innej osoby charakteryzuje roszczenie."
+  },
+  {
+    "id": "r02_010",
+    "chapter": 2,
+    "question": "W odniesieniu do klasycznego podziału na prawo publiczne i prawo prywatne prawdziwe jest, że:",
+    "options": [
+      {"key": "A", "text": "Jego źródłem jest rzymska formuła Ulpiana odwołująca się do kryterium interesu (interes państwa vs interes poszczególnych jednostek)."},
+      {"key": "B", "text": "W stosunkach prawa publicznego strony są zawsze w pełni równorzędne i samodzielnie kształtują treść relacji na zasadzie pełnej swobody umów."},
+      {"key": "C", "text": "W stosunkach prawa publicznego występuje element władztwa i podporządkowania (nierównorzędność), a w prawie prywatnym dominuje równorzędność i autonomia woli podmiotów."},
+      {"key": "D", "text": "Do prawa publicznego zalicza się m.in. prawo konstytucyjne, administracyjne i karne, a do prawa prywatnego — prawo cywilne i handlowe."}
+    ],
+    "correct": ["A", "C", "D"],
+    "explanation": "Podział na prawo publiczne i prywatne wywodzi się z prawa rzymskiego (Ulpian). Współcześnie obok kryterium interesu podkreśla się kryterium metody regulacji: podporządkowanie i władztwo w prawie publicznym versus równorzędność i autonomię woli w prawie prywatnym."
+  },
+  {
+    "id": "r02_011",
+    "chapter": 2,
+    "question": "Które stwierdzenie trafnie opisuje współczesną granicę między prawem publicznym a prawem prywatnym?",
+    "options": [
+      {"key": "A", "text": "Granica ta ulega częściowemu zatarciu (tzw. publicyzacja prawa prywatnego i prywatyzacja zadań publicznych), a niektóre gałęzie — jak prawo pracy — mają charakter mieszany."},
+      {"key": "B", "text": "Granica ta jest absolutnie ostra i nie istnieje żadna gałąź prawa łącząca elementy publicznoprawne i prywatnoprawne."},
+      {"key": "C", "text": "Podział ten stanowi fundamentalną podstawę systematyki tradycyjnego angielskiego common law, natomiast w Europie kontynentalnej nie występuje."},
+      {"key": "D", "text": "Współczesne państwo całkowicie zrezygnowało z jakiejkolwiek regulacji publicznoprawnej w sferze gospodarki i ochrony konsumentów."}
+    ],
+    "correct": ["A"],
+    "explanation": "Podział na prawo publiczne i prywatne jest szczególnie ważny w kontynentalnej kulturze prawnej (civil law), jednak współcześnie granica między nimi jest płynna: państwo ingeruje w relacje prywatne (np. ochrona konsumentów, prawo pracy), a organy publiczne korzystają niekiedy z form prywatnoprawnych."
+  },
+  {
+    "id": "r02_012",
+    "chapter": 2,
+    "question": "W porównaniu z prawem wewnętrznym (krajowym), klasyczne prawo międzynarodowe publiczne odznacza się tym, że:",
+    "options": [
+      {"key": "A", "text": "nie istnieje w nim jeden centralny ustawodawca stojący ponad suwerennymi państwami,"},
+      {"key": "B", "text": "podstawowymi jego źródłami są umowy międzynarodowe oraz zwyczaj międzynarodowy,"},
+      {"key": "C", "text": "opiera się na zasadzie suwerennej równości państw, a jego głównymi podmiotami są państwa i organizacje międzynarodowe,"},
+      {"key": "D", "text": "system sankcji jest w znacznym stopniu zdecentralizowany (np. środki odwetowe, retorsje, sankcje organizacji międzynarodowych)."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Prawo międzynarodowe publiczne różni się od prawa krajowego brakiem scentralizowanego ustawodawcy i sądownictwa o powszechnej, przymusowej jurysdykcji, oparciem na zgodzie suwerennych państw (umowy, zwyczaj) oraz zdecentralizowanym charakterem sankcji."
+  },
+  {
+    "id": "r02_013",
+    "chapter": 2,
+    "question": "Do cech wyróżniających prawo ponadnarodowe (prawo Unii Europejskiej) w zestawieniu z klasycznym prawem międzynarodowym należą:",
+    "options": [
+      {"key": "A", "text": "autonomia porządku prawnego UE oraz zasady pierwszeństwa prawa unijnego przed prawem krajowym i jego bezpośredniego skutku,"},
+      {"key": "B", "text": "fakt, że adresatami norm prawa UE mogą być wyłącznie rządy państw członkowskich, nigdy zaś obywatele ani przedsiębiorstwa,"},
+      {"key": "C", "text": "całkowity brak organów tworzących prawo pochodne oraz brak wspólnego sądu stojącego na straży jednolitej wykładni,"},
+      {"key": "D", "text": "podział na prawo pierwotne (m.in. traktaty założycielskie) i prawo pochodne (m.in. rozporządzenia, dyrektywy i decyzje stanowione przez instytucje UE)."}
+    ],
+    "correct": ["A", "D"],
+    "explanation": "Prawo UE tworzy autonomiczny porządek ponadnarodowy o cechach bezpośredniego obowiązywania/skutku i pierwszeństwa, skierowany także bezpośrednio do jednostek, z własnymi instytucjami prawodawczymi oraz Trybunałem Sprawiedliwości UE."
+  },
+  {
+    "id": "r02_014",
+    "chapter": 2,
+    "question": "Ze względu na sposób powstawania norm (formy tworzenia prawa) wyróżnia się:",
+    "options": [
+      {"key": "A", "text": "prawo stanowione — tworzone celowo przez uprawnione organy w sformalizowanych aktach normatywnych,"},
+      {"key": "B", "text": "prawo precedensowe — kształtowane przez rozstrzygnięcia sądów wiążące przy orzekaniu w późniejszych podobnych sprawach,"},
+      {"key": "C", "text": "prawo zwyczajowe — wyrosłe z długotrwałej praktyki społecznej połączonej z przekonaniem o jej mocy prawnej i sankcjonowanej przez państwo,"},
+      {"key": "D", "text": "wyłącznie prawo stanowione, ponieważ precedens i zwyczaj nigdy w historii nie stanowiły źródeł prawa."}
+    ],
+    "correct": ["A", "B", "C"],
+    "explanation": "W prawoznawstwie podstawowymi historycznymi i współczesnymi formami powstawania prawa są stanowienie (prawo stanowione), praktyka sądowa (prawo precedensowe) oraz przekształcenie zwyczaju w prawo (prawo zwyczajowe), a także umowa."
+  },
+  {
+    "id": "r02_015",
+    "chapter": 2,
+    "question": "Wskaż cechę właściwą dla kontynentalnej (romańsko-germańskiej) kultury prawnej (civil law):",
+    "options": [
+      {"key": "A", "text": "Brak kodeksów i ustaw jako podstawowych źródeł prawa."},
+      {"key": "B", "text": "Obowiązywanie formalnej zasady stare decisis nakazującej sądom bezwzględne wiązanie się pojedynczym precedensem sądowym."},
+      {"key": "C", "text": "Pełne odrzucenie tradycji prawa rzymskiego oraz podziału na prawo publiczne i prywatne."},
+      {"key": "D", "text": "Prymat prawa stanowionego (zwłaszcza ustaw i wielkich kodyfikacji), zakorzenienie w tradycji prawa rzymskiego oraz wyraźny podział na prawo publiczne i prywatne."}
+    ],
+    "correct": ["D"],
+    "explanation": "Kultura prawa kontynentalnego (civil law, m.in. Francja, Niemcy, Polska) opiera się na prymacie prawa stanowionego i kodyfikacji, dziedzictwie prawa rzymskiego, rozróżnieniu prawa publicznego i prywatnego oraz braku formalnego związania precedensem (stare decisis)."
+  },
+  {
+    "id": "r02_016",
+    "chapter": 2,
+    "question": "W praktyce orzeczniczej państw systemu common law dotyczącej precedensów:",
+    "options": [
+      {"key": "A", "text": "Technika distinguishing polega na bezkrytycznym rozciągnięciu precedensu na wszystkie sprawy niezależnie od różnic faktycznych."},
+      {"key": "B", "text": "Technika distinguishing pozwala sądowi nie zastosować precedensu poprzez wykazanie istotnych różnic między stanem faktycznym sprawy obecnej i precedensowej."},
+      {"key": "C", "text": "Overruling oznacza uchylenie (odrzucenie) wcześniejszego precedensu i zastąpienie go nową regułą, co należy co do zasady do sądu wyższej instancji lub sądu najwyższego."},
+      {"key": "D", "text": "Raz wydany precedens nigdy nie może zostać zmieniony ani uchylony przez żaden sąd ani przez ustawodawcę."}
+    ],
+    "correct": ["B", "C"],
+    "explanation": "Elastyczność systemu precedensowego zapewniają m.in. distinguishing (odróżnienie spraw ze względu na istotne okoliczności faktyczne) oraz overruling (odstąpienie od precedensu przez sąd wyższy lub najwyższy); ponadto regułę precedensową może zmienić parlament w drodze ustawy (statute)."
+  },
+  {
+    "id": "r02_017",
+    "chapter": 2,
+    "question": "Które stwierdzenie prawdziwie opisuje genezę i rolę prawa słuszności (equity) w angielskiej kulturze prawnej?",
+    "options": [
+      {"key": "A", "text": "Equity było zbiorem ustaw uchwalanych przez parlament europejski w celu zastąpienia prawa rzymskiego."},
+      {"key": "B", "text": "Equity ukształtowało się w praktyce Sądu Kanclerskiego jako środek łagodzenia sformalizowanych i sztywnych reguł common law, a z czasem zostało połączone z nimi w jednej strukturze sądów."},
+      {"key": "C", "text": "Equity polegało wyłącznie na zakazie wydawania jakichkolwiek orzeczeń odwołujących się do zasad sprawiedliwości."},
+      {"key": "D", "text": "Equity wyeliminowało całkowicie common law już w średniowieczu i od tego czasu w Anglii nie stosuje się precedensów."}
+    ],
+    "correct": ["B"],
+    "explanation": "Prawo słuszności (equity) rozwinęło się w Anglii w orzecznictwie Lorda Kanclerza (Sądu Kanclerskiego), gdy sztywne procedury sądów common law nie zapewniały sprawiedliwego rozstrzygnięcia (z niego wywodzi się m.in. instytucja trustu). W XIX w. (Judicature Acts) połączono sądownictwo common law i equity."
+  },
+  {
+    "id": "r02_018",
+    "chapter": 2,
+    "question": "Dla kultur (systemów) prawa religijnego — takich jak prawo islamu (szariat) czy prawo żydowskie (halacha) — charakterystyczne jest, że:",
+    "options": [
+      {"key": "A", "text": "Źródłem i ostatecznym uzasadnieniem norm jest objawienie religijne oraz związana z nim tradycja i interpretacja uczonych religijnych."},
+      {"key": "B", "text": "Występuje w nich pełny, rygorystyczny rozdział norm prawnych od norm religijnych i moralnych."},
+      {"key": "C", "text": "Wiele ich norm ma charakter personalny (wiąże wyznawców danej religii) i reguluje łącznie sferę kultu, życia rodzinnego oraz relacji społecznych."},
+      {"key": "D", "text": "Współcześnie żaden system prawny na świecie nie zawiera już elementów prawa religijnego."}
+    ],
+    "correct": ["A", "C"],
+    "explanation": "Systemy prawa religijnego (np. szariat w wielu państwach muzułmańskich, prawo kanoniczne, halacha w sferze prawa osobowego w Izraelu) wywodzą moc norm z autorytetu religijnego, silnie łączą prawo z moralnością i religią oraz często wiążą adresatów na zasadzie personalnej."
+  },
+  {
+    "id": "r02_019",
+    "chapter": 2,
+    "question": "Tradycyjna kultura prawna Dalekiego Wschodu (zwłaszcza w kręgu oddziaływania konfucjanizmu w Chinach i Japonii) charakteryzuje się historycznie:",
+    "options": [
+      {"key": "A", "text": "przekonaniem, że jak najczęstsze prowadzenie sporów sądowych jest najdoskonalszym wyrazem cnoty obywatelskiej,"},
+      {"key": "B", "text": "wyłącznym oparciem porządku społecznego na precedensach Sądu Kanclerskiego,"},
+      {"key": "C", "text": "bezwzględnym prymatem sformalizowanego prawa stanowionego nad normami obyczajowymi i moralnymi w rozwiązywaniu konfliktów,"},
+      {"key": "D", "text": "wysoką wartością przypisywaną harmonii społecznej, normom moralno-obyczajowym (li) oraz polubownemu rozstrzyganiu sporów (koncyliacji, mediacji) kosztem formalnego procesu sądowego."}
+    ],
+    "correct": ["D"],
+    "explanation": "W tradycji konfucjańskiej formalne prawo stanowione (fa) i proces sądowy traktowano jako ostateczność, dowodzącą zakłócenia harmonii społecznej; preferowano natomiast normy moralno-obyczajowe (li) i polubowne załagodzenie sporu."
+  },
+  {
+    "id": "r02_020",
+    "chapter": 2,
+    "question": "O współczesnym zbliżaniu się (konwergencji) kultur prawnych civil law i common law świadczą następujące zjawiska:",
+    "options": [
+      {"key": "A", "text": "rosnąca liczba i znaczenie aktów prawa stanowionego (statute law) w państwach tradycji common law,"},
+      {"key": "B", "text": "duże praktyczne znaczenie orzecznictwa sądów najwyższych i trybunałów w państwach prawa stanowionego (civil law),"},
+      {"key": "C", "text": "oddziaływanie prawa międzynarodowego, konwencji praw człowieka oraz integracji regionalnej (np. prawa Unii Europejskiej),"},
+      {"key": "D", "text": "globalizacja obrotu gospodarczego sprzyjająca ujednolicaniu instytucji prawnych i standardów kontraktowych."}
+    ],
+    "correct": ["A", "B", "C", "D"],
+    "explanation": "Współcześnie granice między civil law a common law łagodnieją: kraje common law intensywnie rozwijają ustawodawstwo, w krajach civil law wzrasta praktyczny autorytet linii orzeczniczych, a globalizacja i prawo międzynarodowe/unijne sprzyjają konwergencji rozwiązań."
+  }
+]
